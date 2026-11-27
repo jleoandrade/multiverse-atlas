@@ -1,0 +1,1 @@
+(function(){var a=document.getElementById("atlas");if(!a)return;var s="choose";try{if(JSON.parse(localStorage.getItem("atlas:v1:model")))s="view"}catch(e){}if(/[?&]view=/.test(location.search))s="view";a.setAttribute("data-state",s)})();

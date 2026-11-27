@@ -1,0 +1,27 @@
+{
+  "name": "Multiverse Atlas",
+  "short_name": "Atlas",
+  "description": "Interactive map of every Marvel movie and series — MCU, X-Men, Spider-Man, Fantastic Four — with the exact route to Avengers: Doomsday. Verified facts, no rumors.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070912",
+  "theme_color": "#070912",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

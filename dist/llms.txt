@@ -1,0 +1,34 @@
+# Multiverse Atlas
+
+> Interactive map of every Marvel movie and series — MCU, X-Men, Spider-Man, Fantastic Four — with the exact route to Avengers: Doomsday. Verified facts, no rumors.
+
+Facts verified on 2026-11-27. Every claim is labeled confirmed, shown, inference or fan theory; rumors are never presented as facts. Available in English, Brazilian Portuguese and Spanish.
+
+## Key pages
+- [Marvel Multiverse Map: MCU Watch Order to Avengers: Doomsday](https://multiverse-atlas.vercel.app/)
+- [What to Watch Before Avengers: Doomsday (Dec 18, 2026)](https://multiverse-atlas.vercel.app/avengers-doomsday-guide/)
+- [Marvel Watch Order 2026: Release and Chronological](https://multiverse-atlas.vercel.app/marvel-watch-order/)
+- [Marvel Characters: Every Appearance, Actor and Version](https://multiverse-atlas.vercel.app/characters/)
+- [Marvel Multiverse Explained: Earth-616, 828, 10005 and the TVA](https://multiverse-atlas.vercel.app/marvel-multiverse-explained/)
+- [Upcoming Marvel Movies and Shows: Confirmed Dates 2026–2028](https://multiverse-atlas.vercel.app/upcoming-marvel-releases/)
+- [Marvel Checklist: Track Every MCU, X-Men and Spider-Man Title](https://multiverse-atlas.vercel.app/marvel-checklist/)
+- [About Multiverse Atlas: Sources, Methods and Embed Code](https://multiverse-atlas.vercel.app/about/)
+- [Mapa Marvel: ordem até Vingadores: Doutor Destino (Doomsday)](https://multiverse-atlas.vercel.app/pt/)
+- [O que assistir antes de Vingadores: Doutor Destino (Doomsday)](https://multiverse-atlas.vercel.app/pt/guia-vingadores-doomsday/)
+- [Ordem para assistir Marvel 2026: lançamento e cronológica](https://multiverse-atlas.vercel.app/pt/ordem-para-assistir-marvel/)
+- [Personagens da Marvel: aparições, atores e versões](https://multiverse-atlas.vercel.app/pt/personagens/)
+- [Multiverso Marvel explicado: Terra-616, 828, 10005 e a TVA](https://multiverse-atlas.vercel.app/pt/multiverso-marvel-explicado/)
+- [Próximos lançamentos Marvel: datas confirmadas 2026–2028](https://multiverse-atlas.vercel.app/pt/proximos-lancamentos-marvel/)
+- [Checklist Marvel: marque cada título do MCU, X-Men e Aranha](https://multiverse-atlas.vercel.app/pt/checklist-marvel/)
+- [Sobre o Atlas do Multiverso: fontes, método e código para incorporar](https://multiverse-atlas.vercel.app/pt/sobre/)
+- [Mapa del multiverso Marvel: orden para ver hasta Doomsday](https://multiverse-atlas.vercel.app/es/)
+- [Qué ver antes de Avengers: Doomsday (18 dic 2026)](https://multiverse-atlas.vercel.app/es/guia-avengers-doomsday/)
+- [Orden para ver Marvel 2026: estreno y cronológico](https://multiverse-atlas.vercel.app/es/orden-para-ver-marvel/)
+- [Personajes de Marvel: apariciones, actores y versiones](https://multiverse-atlas.vercel.app/es/personajes/)
+- [Multiverso Marvel explicado: Tierra-616, 828, 10005 y la TVA](https://multiverse-atlas.vercel.app/es/multiverso-marvel-explicado/)
+- [Próximos estrenos de Marvel: fechas confirmadas 2026–2028](https://multiverse-atlas.vercel.app/es/proximos-estrenos-marvel/)
+- [Checklist Marvel: marca cada título del MCU, X-Men y Spider-Man](https://multiverse-atlas.vercel.app/es/checklist-marvel/)
+- [Acerca del Atlas del Multiverso: fuentes, método y código para insertar](https://multiverse-atlas.vercel.app/es/acerca/)
+
+## Titles
+One page per title and language, e.g. https://multiverse-atlas.vercel.app/title/avengers-doomsday/. Full list: https://multiverse-atlas.vercel.app/sitemap.xml

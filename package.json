@@ -1,0 +1,17 @@
+{
+  "name": "multiverse-atlas",
+  "version": "2.0.2",
+  "private": true,
+  "type": "module",
+  "description": "Multiverse Atlas: trilingual interactive map of the Marvel multiverse, built as a static site.",
+  "scripts": {
+    "build": "node build.mjs && python3 og.py",
+    "build:fast": "node build.mjs",
+    "preview": "node build.mjs --preview"
+  },
+  "devDependencies": {
+    "@fontsource/big-shoulders-display": "^5.0.0",
+    "@fontsource/ibm-plex-mono": "^5.0.0",
+    "@fontsource/ibm-plex-sans": "^5.0.0"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://multiverse-atlas.vercel.app/sitemap.xml

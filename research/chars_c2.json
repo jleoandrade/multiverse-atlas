@@ -1,0 +1,4017 @@
+[
+ {
+  "id": "loki",
+  "name": {
+   "en": "Loki",
+   "pt": "Loki",
+   "es": "Loki"
+  },
+  "hero": null,
+  "group": "tva",
+  "teams": [
+   "Asgard",
+   "TVA"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #85",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Tom Hiddleston",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Tom Hiddleston",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? alternate realities",
+     "pt": "Voz nas realidades alternativas de What If...?",
+     "es": "Voz en las realidades alternativas de ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Richard E. Grant",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Older 'Classic Loki' variant (Loki, season 1)",
+     "pt": "Variante mais velha, o 'Loki Clássico' (temporada 1)",
+     "es": "Variante mayor, el 'Loki Clásico' (temporada 1)"
+    }
+   },
+   {
+    "actor": "Jack Veal",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Child variant, 'Kid Loki' (Loki, season 1)",
+     "pt": "Variante criança, 'Kid Loki' (temporada 1)",
+     "es": "Variante niño, 'Kid Loki' (temporada 1)"
+    }
+   },
+   {
+    "actor": "DeObia Oparei",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Boastful variant (Loki, season 1)",
+     "pt": "Variante fanfarrona (Loki, temporada 1)",
+     "es": "Variante fanfarrona (Loki, temporada 1)"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Opening scene only",
+     "pt": "Apenas na cena de abertura",
+     "es": "Solo en la escena inicial"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "2012 variant; Encore re-release adds a later Loki scene",
+     "pt": "Variante de 2012; o relançamento Encore traz outra cena",
+     "es": "Variante de 2012; el reestreno Encore añade otra escena"
+    }
+   },
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "The 2012 variant who escaped in Endgame",
+     "pt": "A variante de 2012 que escapou em Ultimato",
+     "es": "La variante de 2012 que escapó en Endgame"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; episodes in seasons 1 and 3",
+     "pt": "Voz; episódios das temporadas 1 e 3",
+     "es": "Voz; episodios de las temporadas 1 y 3"
+    }
+   },
+   {
+    "t": "loki-season-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "Thor's adopted brother, the God of Mischief, who begins as a villain and slowly becomes an unlikely hero. A 2012 variant of him leads the Loki series through time and the multiverse.",
+   "pt": "Irmão adotivo de Thor, o Deus da Trapaça começa como vilão e aos poucos vira um herói improvável. Uma variante de 2012 protagoniza a série Loki, entre o tempo e o multiverso.",
+   "es": "Hermano adoptivo de Thor, el Dios del Engaño empieza como villano y poco a poco se vuelve un héroe inesperado. Una variante de 2012 protagoniza la serie Loki, a través del tiempo y el multiverso."
+  },
+  "sources": [
+   "https://thewrap.com/marvel-what-if-episode-7-voice-cast-list",
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/",
+   "https://www.empireonline.com/movies/features/avengers-endgame-encore-whats-new-and-how-it-sets-up-doomsday/",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "Matt Damon plays an Asgardian actor portraying Loki in plays (Thor: Ragnarok, Thor: Love and Thunder); not counted as Loki appearances.",
+   "avengers-endgame note covers the 2026 Encore re-release, which adds a scene of TVA-era Loki visiting Steve and Peggy.",
+   "Classic/Kid/Boastful Loki listed as versions only; their Loki S1 appearances sit under the main loki-season-1 row (v0)."
+  ]
+ },
+ {
+  "id": "sylvie",
+  "name": {
+   "en": "Sylvie",
+   "pt": "Sylvie",
+   "es": "Sylvie"
+  },
+  "hero": null,
+  "group": "tva",
+  "teams": [],
+  "debut": {
+   "issue": "Dark Reign: Young Avengers #1",
+   "year": 2009
+  },
+  "versions": [
+   {
+    "actor": "Sophia Di Martino",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Loki variant from a pruned timeline",
+     "pt": "Variante de Loki de uma linha do tempo podada",
+     "es": "Variante de Loki de una línea temporal podada"
+    }
+   },
+   {
+    "actor": "Cailey Fleming",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Young Sylvie in flashbacks",
+     "pt": "Sylvie criança em flashbacks",
+     "es": "Sylvie de niña en flashbacks"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "loki-season-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A Loki variant who has spent her life on the run from the organization that polices time. Her hunt for the power behind it drives much of the Loki series.",
+   "pt": "Uma variante de Loki que passou a vida fugindo da organização que vigia o tempo. Sua caçada ao poder por trás dela move boa parte da série Loki.",
+   "es": "Una variante de Loki que ha pasado su vida huyendo de la organización que vigila el tiempo. Su búsqueda del poder detrás de ella impulsa gran parte de la serie Loki."
+  },
+  "sources": [],
+  "flags": [
+   "Debut given for Sylvie Lushton (Dark Reign: Young Avengers #1, 2009); MCU Sylvie also draws on Lady Loki. Not re-verified online.",
+   "Doomsday: only unofficial rumors (Jeff Sneider list, 2025); set to none."
+  ]
+ },
+ {
+  "id": "mobius",
+  "name": {
+   "en": "Mobius",
+   "pt": "Mobius",
+   "es": "Mobius"
+  },
+  "hero": null,
+  "group": "tva",
+  "teams": [
+   "TVA"
+  ],
+  "debut": {
+   "issue": "Fantastic Four #353",
+   "year": 1991
+  },
+  "versions": [
+   {
+    "actor": "Owen Wilson",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "loki-season-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Only in the 2026 Endgame: Encore re-release",
+     "pt": "Só no relançamento Encore de 2026",
+     "es": "Solo en el reestreno Encore de 2026"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Not announced; appears in Endgame's 2026 Encore re-release",
+    "pt": "Não anunciado; aparece no relançamento Encore de Ultimato",
+    "es": "No anunciado; aparece en el reestreno Encore de Endgame"
+   },
+   "source": null
+  },
+  "blurb": {
+   "en": "A TVA agent and expert on Loki variants who becomes Loki's closest friend. Curious and good-humored, he starts to question the organization he serves.",
+   "pt": "Agente especialista em variantes de Loki que se torna o melhor amigo dele. Curioso e bem-humorado, passa a questionar a organização a que serve.",
+   "es": "Agente experto en variantes de Loki que se convierte en su mejor amigo. Curioso y de buen humor, empieza a cuestionar la organización a la que sirve."
+  },
+  "sources": [
+   "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/",
+   "https://www.empireonline.com/movies/features/avengers-endgame-encore-whats-new-and-how-it-sets-up-doomsday/",
+   "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+   "https://entertainmentnow.com/marvel-studios-movies-comics/owen-wilson-teases-return-of-mcu-character-in-avengers-doomsday/"
+  ],
+  "flags": [
+   "avengers-endgame row = only the 2026 Avengers: Endgame Encore re-release (TVA credits scene). Drop it if the site treats Endgame as the 2019 cut only.",
+   "Owen Wilson teased a Doomsday return to Entertainment Tonight (Nov 2026); not a Marvel announcement or trade report, so status none.",
+   "Comics debut (Fantastic Four #353, 1991) not re-verified online."
+  ]
+ },
+ {
+  "id": "kang",
+  "name": {
+   "en": "Kang",
+   "pt": "Kang",
+   "es": "Kang"
+  },
+  "hero": {
+   "en": "Kang the Conqueror",
+   "pt": "Kang, o Conquistador",
+   "es": "Kang el Conquistador"
+  },
+  "group": "tva",
+  "teams": [
+   "TVA",
+   "Council of Kangs"
+  ],
+  "debut": {
+   "issue": "The Avengers #8",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Jonathan Majors",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "He Who Remains, at the End of Time",
+     "pt": "Aquele que Permanece, no Fim dos Tempos",
+     "es": "Aquel que Permanece, en el Fin del Tiempo"
+    }
+   },
+   {
+    "actor": "Jonathan Majors",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Kang the Conqueror, exiled in the Quantum Realm",
+     "pt": "Kang, o Conquistador, exilado no Reino Quântico",
+     "es": "Kang el Conquistador, exiliado en el Reino Cuántico"
+    }
+   },
+   {
+    "actor": "Jonathan Majors",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Victor Timely, 19th-century inventor",
+     "pt": "Victor Timely, inventor do século 19",
+     "es": "Victor Timely, inventor del siglo XIX"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Season finale",
+     "pt": "Final da temporada",
+     "es": "Final de temporada"
+    }
+   },
+   {
+    "t": "ant-man-and-the-wasp-quantumania",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Council of Kangs mid-credits; Victor Timely post-credits",
+     "pt": "Conselho dos Kangs no meio dos créditos; Timely no pós-créditos",
+     "es": "Consejo de Kangs a mitad de créditos; Timely en el poscréditos"
+    }
+   },
+   {
+    "t": "loki-season-2",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Mostly as Victor Timely; He Who Remains also returns",
+     "pt": "Sobretudo como Victor Timely; Aquele que Permanece também volta",
+     "es": "Sobre todo como Victor Timely; Aquel que Permanece también vuelve"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A man with countless variants across the multiverse, played by Jonathan Majors. He appears as He Who Remains, as Kang the Conqueror and as the inventor Victor Timely.",
+   "pt": "Um homem com incontáveis variantes no multiverso, vivido por Jonathan Majors. Aparece como Aquele que Permanece, como Kang, o Conquistador, e como o inventor Victor Timely.",
+   "es": "Un hombre con incontables variantes en el multiverso, interpretado por Jonathan Majors. Aparece como Aquel que Permanece, como Kang el Conquistador y como el inventor Victor Timely."
+  },
+  "sources": [],
+  "flags": [
+   "Debut given for Kang (The Avengers #8, 1964); the same character first appeared as Rama-Tut in Fantastic Four #19 (1963). He Who Remains debuted in Thor #245 (1976).",
+   "PT 'Aquele que Permanece' / ES 'Aquel que Permanece' and 'Kang, o Conquistador' / 'Kang el Conquistador' not re-verified against Disney+ dubs.",
+   "No What If...? appearance found in the season cast lists checked."
+  ]
+ },
+ {
+  "id": "ravonna-renslayer",
+  "name": {
+   "en": "Ravonna Renslayer",
+   "pt": "Ravonna Renslayer",
+   "es": "Ravonna Renslayer"
+  },
+  "hero": null,
+  "group": "tva",
+  "teams": [
+   "TVA"
+  ],
+  "debut": {
+   "issue": "The Avengers #23",
+   "year": 1965
+  },
+  "versions": [
+   {
+    "actor": "Gugu Mbatha-Raw",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "loki-season-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A high-ranking TVA judge who hunts variants and believes in the organization's mission. Her loyalty is tested as the truth about the TVA comes out.",
+   "pt": "Juíza de alto escalão da organização que vigia o tempo, caça variantes e acredita na missão. Sua lealdade é testada quando a verdade vem à tona.",
+   "es": "Jueza de alto rango de la organización que vigila el tiempo, caza variantes y cree en su misión. Su lealtad se pone a prueba cuando sale a la luz la verdad."
+  },
+  "sources": [],
+  "flags": []
+ },
+ {
+  "id": "miss-minutes",
+  "name": {
+   "en": "Miss Minutes",
+   "pt": "Senhorita Minutos",
+   "es": "Señorita Minutos"
+  },
+  "hero": null,
+  "group": "tva",
+  "teams": [
+   "TVA"
+  ],
+  "debut": {
+   "issue": "Screen original: Loki (2021 series)",
+   "year": 2021
+  },
+  "versions": [
+   {
+    "actor": "Tara Strong",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated clock mascot and AI",
+     "pt": "Mascote animado em forma de relógio e IA",
+     "es": "Mascota animada con forma de reloj e IA"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "loki-season-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Only in the 2026 Endgame: Encore re-release",
+     "pt": "Só no relançamento Encore de 2026",
+     "es": "Solo en el reestreno Encore de 2026"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Not announced; appears in Endgame's 2026 Encore re-release",
+    "pt": "Não anunciada; aparece no relançamento Encore de Ultimato",
+    "es": "No anunciada; aparece en el reestreno Encore de Endgame"
+   },
+   "source": null
+  },
+  "blurb": {
+   "en": "The TVA's cheerful animated clock, a mascot and assistant who knows more than she lets on.",
+   "pt": "O relógio animado e sorridente da organização que vigia o tempo: mascote e assistente que sabe mais do que revela.",
+   "es": "El alegre reloj animado de la organización que vigila el tiempo: mascota y asistente que sabe más de lo que deja ver."
+  },
+  "sources": [
+   "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/",
+   "https://www.empireonline.com/movies/features/avengers-endgame-encore-whats-new-and-how-it-sets-up-doomsday/"
+  ],
+  "flags": [
+   "Created for the screen (Loki, 2021); 'debut' holds the screen debut, not a comic.",
+   "PT 'Senhorita Minutos' / ES 'Señorita Minutos' not re-verified against Disney+ dubs.",
+   "avengers-endgame row = only the 2026 Encore re-release TVA credits scene (Tara Strong per Empire/TheWrap)."
+  ]
+ },
+ {
+  "id": "the-watcher",
+  "name": {
+   "en": "Uatu",
+   "pt": "Uatu",
+   "es": "Uatu"
+  },
+  "hero": {
+   "en": "The Watcher",
+   "pt": "O Vigia",
+   "es": "El Vigilante"
+  },
+  "group": "cosmic",
+  "teams": [
+   "Watchers"
+  ],
+  "debut": {
+   "issue": "Fantastic Four #13",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Jeffrey Wright",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Narrator who observes the multiverse",
+     "pt": "Narrador que observa o multiverso",
+     "es": "Narrador que observa el multiverso"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Non-speaking animated cameo",
+     "pt": "Participação animada, sem falas",
+     "es": "Cameo animado, sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "what-if",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A cosmic being sworn to observe the multiverse without ever interfering. He narrates What If...? and is tested when he breaks that rule.",
+   "pt": "Um ser cósmico que jurou observar o multiverso sem jamais interferir. Ele narra What If...? e é posto à prova quando quebra essa regra.",
+   "es": "Un ser cósmico que juró observar el multiverso sin intervenir jamás. Narra ¿Qué pasaría si...? y es puesto a prueba cuando rompe esa regla."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)"
+  ],
+  "flags": [
+   "The Watchers seen with Stan Lee in Guardians of the Galaxy Vol. 2 are not counted as Uatu.",
+   "Marvel Zombies cameo is non-speaking (no actor credited), per the Wikipedia cast list.",
+   "PT 'O Vigia' / ES 'El Vigilante' not re-verified against Disney+ dubs.",
+   "Eyes of Wakanda: one source (Sportskeeda) says Uatu appears silently throughout; not corroborated by Disney+ or ComicBook.com, so no row added."
+  ]
+ },
+ {
+  "id": "agatha-harkness",
+  "name": {
+   "en": "Agatha Harkness",
+   "pt": "Agatha Harkness",
+   "es": "Agatha Harkness"
+  },
+  "hero": null,
+  "group": "westview",
+  "teams": [],
+  "debut": {
+   "issue": "Fantastic Four #94",
+   "year": 1970
+  },
+  "versions": [
+   {
+    "actor": "Kathryn Hahn",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Kathryn Hahn",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? season 3",
+     "pt": "Voz em What If...?, temporada 3",
+     "es": "Voz en ¿Qué pasaría si...?, temporada 3"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "wandavision",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "First seen as nosy neighbor Agnes",
+     "pt": "Primeiro como a vizinha intrometida Agnes",
+     "es": "Primero como la vecina entrometida Agnes"
+    }
+   },
+   {
+    "t": "agatha-all-along",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; episode set in old Hollywood",
+     "pt": "Voz; episódio na Hollywood antiga",
+     "es": "Voz; episodio en el Hollywood clásico"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A centuries-old witch hungry for power who first crosses paths with Wanda in Westview. Her own series sends her on a dangerous magical journey.",
+   "pt": "Uma bruxa secular, faminta por poder, que cruza o caminho de Wanda em Westview. Em sua própria série, ela parte numa perigosa jornada mágica.",
+   "es": "Una bruja de siglos de edad, ávida de poder, que se cruza con Wanda en Westview. En su propia serie emprende un peligroso viaje mágico."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://bamsmackpow.com/who-billy-maximoff-talking-to-visionquest-finale-agatha-explained",
+   "https://nerdist.com/article/visionquest-finale-do-billy-tommy-maximoff-reunite-marvel/"
+  ],
+  "flags": [
+   "VisionQuest finale: Billy talks to an unseen presence identified as Agatha; she is not shown and not voiced by Kathryn Hahn, so no VisionQuest row."
+  ]
+ },
+ {
+  "id": "monica-rambeau",
+  "name": {
+   "en": "Monica Rambeau",
+   "pt": "Monica Rambeau",
+   "es": "Monica Rambeau"
+  },
+  "hero": null,
+  "group": "westview",
+  "teams": [
+   "S.W.O.R.D.",
+   "The Marvels"
+  ],
+  "debut": {
+   "issue": "The Amazing Spider-Man Annual #16",
+   "year": 1982
+  },
+  "versions": [
+   {
+    "actor": "Akira Akbar",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Monica as a child (1995)",
+     "pt": "Monica criança (1995)",
+     "es": "Monica de niña (1995)"
+    }
+   },
+   {
+    "actor": "Teyonah Parris",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Teyonah Parris",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? season 3",
+     "pt": "Voz em What If...?, temporada 3",
+     "es": "Voz en ¿Qué pasaría si...?, temporada 3"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "wandavision",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-marvels",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3 premiere",
+     "pt": "Voz; estreia da temporada 3",
+     "es": "Voz; estreno de la temporada 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The daughter of Carol Danvers' best friend, Maria, she grows up to become a S.W.O.R.D. agent and gains light-based powers. She teams up with Carol and Kamala in The Marvels.",
+   "pt": "Filha de Maria, melhor amiga de Carol Danvers, ela cresce, vira agente da S.W.O.R.D. e ganha poderes ligados à luz. Une-se a Carol e Kamala em As Marvels.",
+   "es": "Hija de Maria, la mejor amiga de Carol Danvers, crece, se vuelve agente de S.W.O.R.D. y obtiene poderes ligados a la luz. Se une a Carol y Kamala en The Marvels."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://comicbookclublive.com/2024/12/22/what-if-season-3-episode-1-voice-cast-whos-who"
+  ],
+  "flags": [
+   "Doomsday: only unofficial rumors (Jeff Sneider list, 2025); set to none."
+  ]
+ },
+ {
+  "id": "jimmy-woo",
+  "name": {
+   "en": "Jimmy Woo",
+   "pt": "Jimmy Woo",
+   "es": "Jimmy Woo"
+  },
+  "hero": null,
+  "group": "westview",
+  "teams": [
+   "FBI"
+  ],
+  "debut": {
+   "issue": "Yellow Claw #1",
+   "year": 1956
+  },
+  "versions": [
+   {
+    "actor": "Randall Park",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Randall Park",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "FBI agent watching Scott's house arrest",
+     "pt": "Agente do FBI que vigia a prisão domiciliar de Scott",
+     "es": "Agente del FBI que vigila el arresto domiciliario de Scott"
+    }
+   },
+   {
+    "t": "wandavision",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "An upbeat FBI agent who first keeps watch on Scott Lang and later helps investigate the anomaly around Westview.",
+   "pt": "Um otimista agente do FBI que primeiro vigia Scott Lang e depois ajuda a investigar a anomalia em Westview.",
+   "es": "Un optimista agente del FBI que primero vigila a Scott Lang y luego ayuda a investigar la anomalía de Westview."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return"
+  ],
+  "flags": []
+ },
+ {
+  "id": "darcy-lewis",
+  "name": {
+   "en": "Darcy Lewis",
+   "pt": "Darcy Lewis",
+   "es": "Darcy Lewis"
+  },
+  "hero": null,
+  "group": "westview",
+  "teams": [],
+  "debut": {
+   "issue": "Screen original: Thor (2011 film)",
+   "year": 2011
+  },
+  "versions": [
+   {
+    "actor": "Kat Dennings",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Kat Dennings",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? alternate realities",
+     "pt": "Voz nas realidades alternativas de What If...?",
+     "es": "Voz en las realidades alternativas de ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "wandavision",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; episodes in seasons 1 and 3",
+     "pt": "Voz; episódios das temporadas 1 e 3",
+     "es": "Voz; episodios de las temporadas 1 y 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Jane Foster's witty intern turned astrophysicist. Years after meeting Thor, she is among the first to study the strange signal coming from Westview.",
+   "pt": "A espirituosa estagiária de Jane Foster que se torna astrofísica. Anos depois de conhecer Thor, ela é uma das primeiras a estudar o estranho sinal de Westview.",
+   "es": "La ingeniosa pasante de Jane Foster que se convierte en astrofísica. Años después de conocer a Thor, es de las primeras en estudiar la extraña señal de Westview."
+  },
+  "sources": [
+   "https://thewrap.com/marvel-what-if-episode-7-voice-cast-list",
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list"
+  ],
+  "flags": [
+   "Created for the screen (Thor, 2011); 'debut' holds the screen debut, not a comic."
+  ]
+ },
+ {
+  "id": "billy-maximoff",
+  "name": {
+   "en": "Billy Maximoff",
+   "pt": "Billy Maximoff",
+   "es": "Billy Maximoff"
+  },
+  "hero": null,
+  "group": "westview",
+  "teams": [],
+  "debut": {
+   "issue": "The Vision and the Scarlet Witch #12",
+   "year": 1986
+  },
+  "versions": [
+   {
+    "actor": "Julian Hilliard",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Wanda's young son in Westview",
+     "pt": "Filho pequeno de Wanda em Westview",
+     "es": "Hijo pequeño de Wanda en Westview"
+    }
+   },
+   {
+    "actor": "Julian Hilliard",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Wanda's son in Earth-838",
+     "pt": "Filho de Wanda na Terra-838",
+     "es": "Hijo de Wanda en Tierra-838"
+    }
+   },
+   {
+    "actor": "Joe Locke",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Teenage Billy, reborn as William Kaplan",
+     "pt": "Billy adolescente, renascido como William Kaplan",
+     "es": "Billy adolescente, renacido como William Kaplan"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "wandavision",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "agatha-all-along",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "visionquest",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Finale episode",
+     "pt": "Episódio final",
+     "es": "Episodio final"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "One of Wanda's twin sons, born in Westview, whose soul later finds its way into a teenager's body. He discovers he has powerful magic of his own.",
+   "pt": "Um dos gêmeos de Wanda, nascidos em Westview, cuja alma depois vai parar no corpo de um adolescente. Ele descobre ter uma magia poderosa.",
+   "es": "Uno de los gemelos de Wanda, nacidos en Westview, cuya alma luego termina en el cuerpo de un adolescente. Descubre que tiene una magia poderosa."
+  },
+  "sources": [
+   "https://nerdist.com/article/visionquest-finale-do-billy-tommy-maximoff-reunite-marvel/",
+   "https://nerdist.com/article/visionquest-finale-what-happens-to-main-characters/",
+   "https://bamsmackpow.com/who-billy-maximoff-talking-to-visionquest-finale-agatha-explained"
+  ],
+  "flags": [
+   "Codename Wiccan not used on screen as far as verified; hero left null.",
+   "Debut given as Wanda's son (1986); as Billy Kaplan / Wiccan he debuted in Young Avengers #1 (2005). Not re-verified online.",
+   "VisionQuest finale (ep. 8) appearance confirmed by recaps (Nerdist, BamSmackPow), not by Marvel's own credits list.",
+   "Younger/infant Billy performers in WandaVision ep. 5 not listed (unverified)."
+  ]
+ },
+ {
+  "id": "john-walker",
+  "name": {
+   "en": "John Walker",
+   "pt": "John Walker",
+   "es": "John Walker"
+  },
+  "hero": {
+   "en": "U.S. Agent",
+   "pt": "Agente Americano",
+   "es": "U.S. Agent"
+  },
+  "group": "thunderbolts",
+  "teams": [
+   "Thunderbolts*",
+   "New Avengers"
+  ],
+  "debut": {
+   "issue": "Captain America #323",
+   "year": 1986
+  },
+  "versions": [
+   {
+    "actor": "Wyatt Russell",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Wyatt Russell",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in animated alternate realities",
+     "pt": "Voz em realidades alternativas animadas",
+     "es": "Voz en realidades alternativas animadas"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Named the new Captain America",
+     "pt": "Nomeado o novo Capitão América",
+     "es": "Nombrado el nuevo Capitán América"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3 Western episode",
+     "pt": "Voz; episódio de faroeste da temporada 3",
+     "es": "Voz; episodio del Viejo Oeste, temporada 3"
+    }
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A decorated soldier chosen by the U.S. government as the new Captain America, whose temper costs him the shield. He later joins Yelena's team of misfits.",
+   "pt": "Soldado condecorado escolhido pelo governo dos EUA como novo Capitão América, cujo temperamento lhe custa o escudo. Depois se junta à equipe de desajustados de Yelena.",
+   "es": "Soldado condecorado elegido por el gobierno de EE. UU. como nuevo Capitán América, cuyo carácter le cuesta el escudo. Luego se une al equipo de inadaptados de Yelena."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*",
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "PT 'Agente Americano' and ES 'U.S. Agent' not re-verified against Disney+ dubs/marketing."
+  ]
+ },
+ {
+  "id": "isaiah-bradley",
+  "name": {
+   "en": "Isaiah Bradley",
+   "pt": "Isaiah Bradley",
+   "es": "Isaiah Bradley"
+  },
+  "hero": null,
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "Truth: Red, White & Black #1",
+   "year": 2003
+  },
+  "versions": [
+   {
+    "actor": "Carl Lumbly",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-brave-new-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A Korean War veteran given a super-soldier serum in secret experiments, then imprisoned and erased from history. He becomes a mentor figure to Sam Wilson.",
+   "pt": "Veterano da Guerra da Coreia que recebeu um soro de supersoldado em experimentos secretos e depois foi preso e apagado da história. Torna-se uma figura de mentor para Sam Wilson.",
+   "es": "Veterano de la guerra de Corea que recibió un suero de supersoldado en experimentos secretos y luego fue encarcelado y borrado de la historia. Se vuelve una figura de mentor para Sam Wilson."
+  },
+  "sources": [
+   "https://www.techradar.com/streaming/entertainment/captain-america-brave-new-world-cast-list-and-character-guide-whos-playing-who-in-the-marvel-phase-5-movie"
+  ],
+  "flags": []
+ },
+ {
+  "id": "joaquin-torres",
+  "name": {
+   "en": "Joaquin Torres",
+   "pt": "Joaquin Torres",
+   "es": "Joaquin Torres"
+  },
+  "hero": {
+   "en": "Falcon",
+   "pt": "Falcão",
+   "es": "Falcon"
+  },
+  "group": "heroes",
+  "teams": [
+   "U.S. Air Force"
+  ],
+  "debut": {
+   "issue": "Captain America: Sam Wilson #1",
+   "year": 2015
+  },
+  "versions": [
+   {
+    "actor": "Danny Ramirez",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Air Force lieutenant helping Sam Wilson",
+     "pt": "Tenente da Força Aérea que ajuda Sam Wilson",
+     "es": "Teniente de la Fuerza Aérea que ayuda a Sam Wilson"
+    }
+   },
+   {
+    "t": "captain-america-brave-new-world",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Now the new Falcon",
+     "pt": "Agora o novo Falcão",
+     "es": "Ahora el nuevo Falcon"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "An Air Force lieutenant who assists Sam Wilson and later inherits his Falcon wings. He fights at Sam's side as the new Falcon.",
+   "pt": "Tenente da Força Aérea que ajuda Sam Wilson e depois herda suas asas de Falcão. Luta ao lado de Sam como o novo Falcão.",
+   "es": "Teniente de la Fuerza Aérea que ayuda a Sam Wilson y luego hereda sus alas de Falcon. Pelea junto a Sam como el nuevo Falcon."
+  },
+  "sources": [
+   "https://thewaltdisneycompany.com/?p=30606",
+   "https://www.techradar.com/streaming/entertainment/captain-america-brave-new-world-cast-list-and-character-guide-whos-playing-who-in-the-marvel-phase-5-movie"
+  ],
+  "flags": [
+   "Comics debut (Captain America: Sam Wilson #1, 2015) not re-verified online."
+  ]
+ },
+ {
+  "id": "the-leader",
+  "name": {
+   "en": "Samuel Sterns",
+   "pt": "Samuel Sterns",
+   "es": "Samuel Sterns"
+  },
+  "hero": {
+   "en": "The Leader",
+   "pt": "O Líder",
+   "es": "El Líder"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "Tales to Astonish #62",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Tim Blake Nelson",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-incredible-hulk",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "As scientist Samuel Sterns, before his transformation",
+     "pt": "Como o cientista Samuel Sterns, antes da transformação",
+     "es": "Como el científico Samuel Sterns, antes de su transformación"
+    }
+   },
+   {
+    "t": "captain-america-brave-new-world",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Main villain; also in the post-credits scene",
+     "pt": "Vilão principal; também na cena pós-créditos",
+     "es": "Villano principal; también en la escena poscréditos"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A scientist exposed to Bruce Banner's blood whose intellect grows to extraordinary levels. Years later he resurfaces as a manipulative mastermind.",
+   "pt": "Cientista exposto ao sangue de Bruce Banner cuja inteligência atinge níveis extraordinários. Anos depois, reaparece como um gênio manipulador.",
+   "es": "Científico expuesto a la sangre de Bruce Banner cuya inteligencia alcanza niveles extraordinarios. Años después reaparece como un genio manipulador."
+  },
+  "sources": [
+   "https://www.techradar.com/streaming/entertainment/captain-america-brave-new-world-cast-list-and-character-guide-whos-playing-who-in-the-marvel-phase-5-movie"
+  ],
+  "flags": [
+   "Brave New World casting verified (TechRadar); his post-credits scene is from established release info, not re-fetched."
+  ]
+ },
+ {
+  "id": "yelena-belova",
+  "name": {
+   "en": "Yelena Belova",
+   "pt": "Yelena Belova",
+   "es": "Yelena Belova"
+  },
+  "hero": {
+   "en": "Black Widow",
+   "pt": "Viúva Negra",
+   "es": "Viuda Negra"
+  },
+  "group": "thunderbolts",
+  "teams": [
+   "Red Room",
+   "Thunderbolts*",
+   "New Avengers"
+  ],
+  "debut": {
+   "issue": "Inhumans #5",
+   "year": 1999
+  },
+  "versions": [
+   {
+    "actor": "Florence Pugh",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Violet McGraw",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Young Yelena in flashbacks",
+     "pt": "Yelena criança em flashbacks",
+     "es": "Yelena de niña en flashbacks"
+    }
+   },
+   {
+    "actor": "Florence Pugh",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "hawkeye",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Two brief scenes helping Peter",
+     "pt": "Duas cenas breves ajudando Peter",
+     "es": "Dos escenas breves ayudando a Peter"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A Black Widow trained since childhood and raised alongside Natasha Romanoff as her sister. Sharp and blunt, she goes on to lead a team of antiheroes.",
+   "pt": "Uma Viúva Negra treinada desde a infância e criada ao lado de Natasha Romanoff como irmã. Afiada e direta, acaba liderando uma equipe de anti-heróis.",
+   "es": "Una Viuda Negra entrenada desde niña y criada junto a Natasha Romanoff como su hermana. Aguda y directa, termina liderando un equipo de antihéroes."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return",
+   "https://www.slashfilm.com/2226733/florence-pugh-yelena-belova-spider-man-brand-new-day-cameo-explained/",
+   "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-confirms-that-the-mcu-has-a-new-black-widow/",
+   "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": []
+ },
+ {
+  "id": "red-guardian",
+  "name": {
+   "en": "Alexei Shostakov",
+   "pt": "Alexei Shostakov",
+   "es": "Alexei Shostakov"
+  },
+  "hero": {
+   "en": "Red Guardian",
+   "pt": "Guardião Vermelho",
+   "es": "Guardián Rojo"
+  },
+  "group": "thunderbolts",
+  "teams": [
+   "Thunderbolts*",
+   "New Avengers"
+  ],
+  "debut": {
+   "issue": "The Avengers #43",
+   "year": 1967
+  },
+  "versions": [
+   {
+    "actor": "David Harbour",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "David Harbour",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in animated alternate realities",
+     "pt": "Voz em realidades alternativas animadas",
+     "es": "Voz en realidades alternativas animadas"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3, including his own episode",
+     "pt": "Voz; temporada 3, incluindo um episódio próprio",
+     "es": "Voz; temporada 3, incluido un episodio propio"
+    }
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "The Soviet Union's answer to Captain America, now past his prime but still proud. He is a father figure to Yelena and Natasha.",
+   "pt": "A resposta soviética ao Capitão América, hoje fora de forma, mas ainda orgulhoso. É uma figura paterna para Yelena e Natasha.",
+   "es": "La respuesta soviética al Capitán América, ya fuera de forma pero todavía orgulloso. Es una figura paterna para Yelena y Natasha."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*",
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://comicbookclublive.com/2024/12/22/what-if-season-3-episode-1-voice-cast-whos-who",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "PT 'Guardião Vermelho' / ES 'Guardián Rojo' not re-verified against Disney+ dubs."
+  ]
+ },
+ {
+  "id": "melina-vostokoff",
+  "name": {
+   "en": "Melina Vostokoff",
+   "pt": "Melina Vostokoff",
+   "es": "Melina Vostokoff"
+  },
+  "hero": null,
+  "group": "thunderbolts",
+  "teams": [
+   "Red Room"
+  ],
+  "debut": {
+   "issue": "Marvel Fanfare #10",
+   "year": 1983
+  },
+  "versions": [
+   {
+    "actor": "Rachel Weisz",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Rachel Weisz",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? season 2",
+     "pt": "Voz em What If...?, temporada 2",
+     "es": "Voz en ¿Qué pasaría si...?, temporada 2"
+    }
+   },
+   {
+    "actor": "Kari Wahlgren",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice recast in What If...? season 3 and Marvel Zombies",
+     "pt": "Nova voz em What If...? (temporada 3) e Marvel Zombies",
+     "es": "Nueva voz en ¿Qué pasaría si...? (temporada 3) y Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice: Rachel Weisz (season 2), Kari Wahlgren (season 3)",
+     "pt": "Voz: Rachel Weisz (temporada 2), Kari Wahlgren (temporada 3)",
+     "es": "Voz: Rachel Weisz (temporada 2), Kari Wahlgren (temporada 3)"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A scientist and former Black Widow who posed as Natasha and Yelena's mother in a fake family. She is brilliant, cool-headed and pragmatic.",
+   "pt": "Cientista e ex-Viúva Negra que se passou por mãe de Natasha e Yelena numa família de fachada. É brilhante, fria e pragmática.",
+   "es": "Científica y ex Viuda Negra que fingió ser la madre de Natasha y Yelena en una familia falsa. Es brillante, serena y pragmática."
+  },
+  "sources": [
+   "https://comicbookclublive.com/2023/12/26/what-if-season-2-episode-5-cast-melina-captain-carter-scarlet-witch",
+   "https://comicbookclublive.com/2024/12/22/what-if-season-3-episode-1-voice-cast-whos-who",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return",
+   "https://wikiwand.com/en/articles/Thunderbolts*"
+  ],
+  "flags": [
+   "Not in Thunderbolts* (absent from the film's cast list).",
+   "Comics debut (as Iron Maiden, Marvel Fanfare #10, 1983) not re-verified online."
+  ]
+ },
+ {
+  "id": "valentina-allegra-de-fontaine",
+  "name": {
+   "en": "Valentina Allegra de Fontaine",
+   "pt": "Valentina Allegra de Fontaine",
+   "es": "Valentina Allegra de Fontaine"
+  },
+  "hero": null,
+  "group": "thunderbolts",
+  "teams": [
+   "CIA"
+  ],
+  "debut": {
+   "issue": "Strange Tales #159",
+   "year": 1967
+  },
+  "versions": [
+   {
+    "actor": "Julia Louis-Dreyfus",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Recruits John Walker in the final episodes",
+     "pt": "Recruta John Walker nos episódios finais",
+     "es": "Recluta a John Walker en los episodios finales"
+    }
+   },
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Post-credits scene with Yelena",
+     "pt": "Cena pós-créditos com Yelena",
+     "es": "Escena poscréditos con Yelena"
+    }
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "CIA director and Everett Ross's ex-wife",
+     "pt": "Diretora da CIA e ex-mulher de Everett Ross",
+     "es": "Directora de la CIA y exesposa de Everett Ross"
+    }
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A powerful, unpredictable political operator who recruits enhanced individuals for her own agenda. She rises to become director of the CIA.",
+   "pt": "Uma operadora política poderosa e imprevisível que recruta indivíduos aprimorados para seus próprios planos. Ela chega a diretora da CIA.",
+   "es": "Una operadora política poderosa e impredecible que recluta a individuos con habilidades para su propia agenda. Llega a ser directora de la CIA."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Daredevil%3A_Born_Again_season_2",
+   "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide",
+   "https://comicbook.com/tv-shows/list/daredevil-born-again-season-2s-cast-has-15-new-returning-marvel-characters/"
+  ],
+  "flags": [
+   "Daredevil: Born Again S2: Valentina is mentioned (Mr. Charles works for her) but no actor is listed in the cast; not counted. Recheck if a late-season cameo was missed."
+  ]
+ },
+ {
+  "id": "ghost",
+  "name": {
+   "en": "Ava Starr",
+   "pt": "Ava Starr",
+   "es": "Ava Starr"
+  },
+  "hero": {
+   "en": "Ghost",
+   "pt": "Fantasma",
+   "es": "Fantasma"
+  },
+  "group": "thunderbolts",
+  "teams": [
+   "Thunderbolts*",
+   "New Avengers"
+  ],
+  "debut": {
+   "issue": "Iron Man #219",
+   "year": 1987
+  },
+  "versions": [
+   {
+    "actor": "Hannah John-Kamen",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "RaeLynn Bratten",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Young Ava in flashbacks",
+     "pt": "Ava criança em flashbacks",
+     "es": "Ava de niña en flashbacks"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Non-speaking animated zombie",
+     "pt": "Zumbi animado, sem falas",
+     "es": "Zombi animado, sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Main antagonist",
+     "pt": "Antagonista principal",
+     "es": "Antagonista principal"
+    }
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Non-speaking animated zombie",
+     "pt": "Zumbi animado, sem falas",
+     "es": "Zombi animado, sin diálogos"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A woman left unstable by a quantum accident, able to phase through solid matter. Once a covert operative, she later joins Yelena's team.",
+   "pt": "Mulher que ficou instável após um acidente quântico e consegue atravessar a matéria sólida. Ex-agente secreta, depois se junta à equipe de Yelena.",
+   "es": "Mujer que quedó inestable tras un accidente cuántico y puede atravesar la materia sólida. Antes agente encubierta, luego se une al equipo de Yelena."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "Debut is the comics Ghost (a different, male character, Iron Man #219, 1987); MCU's Ava Starr is a screen reinvention.",
+   "Marvel Zombies: non-speaking zombie, no actor credited (actor null)."
+  ]
+ },
+ {
+  "id": "taskmaster",
+  "name": {
+   "en": "Antonia Dreykov",
+   "pt": "Antonia Dreykov",
+   "es": "Antonia Dreykov"
+  },
+  "hero": {
+   "en": "Taskmaster",
+   "pt": "Treinadora",
+   "es": "Taskmaster"
+  },
+  "group": "thunderbolts",
+  "teams": [
+   "Red Room"
+  ],
+  "debut": {
+   "issue": "The Avengers #195",
+   "year": 1980
+  },
+  "versions": [
+   {
+    "actor": "Olga Kurylenko",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Ryan Kiera Armstrong",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Young Antonia in flashbacks",
+     "pt": "Antonia criança em flashbacks",
+     "es": "Antonia de niña en flashbacks"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Early part of the film",
+     "pt": "Início do filme",
+     "es": "Al principio de la película"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A masked fighter with photographic reflexes who can copy any fighting style she sees. She serves as an enforcer for Dreykov's program.",
+   "pt": "Uma lutadora mascarada com reflexos fotográficos, capaz de copiar qualquer estilo de luta que vê. Atua como executora do programa de Dreykov.",
+   "es": "Una luchadora enmascarada con reflejos fotográficos, capaz de copiar cualquier estilo de pelea que ve. Actúa como ejecutora del programa de Dreykov."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*"
+  ],
+  "flags": [
+   "PT 'Treinadora' (Brazil) and ES 'Taskmaster' (Latin America) not re-verified against Disney+ dubs.",
+   "Debut is the comics Taskmaster (Tony Masters, Avengers #195, 1980); Antonia Dreykov is the MCU version.",
+   "Ryan Kiera Armstrong as young Antonia: from established cast info, not re-fetched."
+  ]
+ },
+ {
+  "id": "sentry",
+  "name": {
+   "en": "Bob Reynolds",
+   "pt": "Bob Reynolds",
+   "es": "Bob Reynolds"
+  },
+  "hero": {
+   "en": "Sentry",
+   "pt": "Sentinela",
+   "es": "Sentry"
+  },
+  "group": "thunderbolts",
+  "teams": [
+   "Thunderbolts*",
+   "New Avengers"
+  ],
+  "debut": {
+   "issue": "The Sentry #1",
+   "year": 2000
+  },
+  "versions": [
+   {
+    "actor": "Lewis Pullman",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "Bob, a troubled man given immense power by an experiment, who struggles with a darkness inside him.",
+   "pt": "Bob, um homem atormentado que ganhou um poder imenso num experimento e luta contra a escuridão dentro de si.",
+   "es": "Bob, un hombre atormentado que obtuvo un poder inmenso en un experimento y lucha contra la oscuridad que lleva dentro."
+  },
+  "sources": [
+   "https://wikiwand.com/en/articles/Thunderbolts*",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "PT 'Sentinela' / ES 'Sentry' codenames not verified against Disney+ Brasil / LatAm usage."
+  ]
+ },
+ {
+  "id": "kate-bishop",
+  "name": {
+   "en": "Kate Bishop",
+   "pt": "Kate Bishop",
+   "es": "Kate Bishop"
+  },
+  "hero": {
+   "en": "Hawkeye",
+   "pt": "Gavião Arqueiro",
+   "es": "Ojo de Halcón"
+  },
+  "group": "street",
+  "teams": [],
+  "debut": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "versions": [
+   {
+    "actor": "Hailee Steinfeld",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Clara Stack",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Young Kate in the 2012 prologue",
+     "pt": "Kate criança no prólogo de 2012",
+     "es": "Kate de niña en el prólogo de 2012"
+    }
+   },
+   {
+    "actor": "Hailee Steinfeld",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in animated alternate realities",
+     "pt": "Voz em realidades alternativas animadas",
+     "es": "Voz en realidades alternativas animadas"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "hawkeye",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-marvels",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Kamala visits her in the closing scene",
+     "pt": "Kamala a visita na cena final",
+     "es": "Kamala la visita en la escena final"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3 Western episode",
+     "pt": "Voz; episódio de faroeste da temporada 3",
+     "es": "Voz; episodio del Viejo Oeste, temporada 3"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Shown in the final trailer (Nov 23, 2026)",
+    "pt": "Aparece no trailer final (23 nov. 2026)",
+    "es": "Aparece en el tráiler final (23 nov. 2026)"
+   },
+   "source": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-final-trailer-gives-first-look-at-hailee-steinfeld-plus-3-other-things-we-spotted-144448737.html"
+  },
+  "blurb": {
+   "en": "A gifted young archer who idolizes Clint Barton and teams up with him one chaotic Christmas. She is eager to become a hero in her own right.",
+   "pt": "Uma jovem arqueira talentosa, fã de Clint Barton, que se junta a ele num Natal caótico. Ela quer se tornar heroína por mérito próprio.",
+   "es": "Una joven arquera talentosa, admiradora de Clint Barton, que se une a él en una Navidad caótica. Quiere convertirse en heroína por mérito propio."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return",
+   "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-final-trailer-gives-first-look-at-hailee-steinfeld-plus-3-other-things-we-spotted-144448737.html",
+   "https://gizmodo.com/everything-we-noticed-in-the-final-trailer-for-avengers-doomsday-2000843986",
+   "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-final-trailer-breakdown/"
+  ],
+  "flags": [
+   "Coordinator notes list Steinfeld as 'reported (single source)'; I found three outlets (Yahoo, Gizmodo, GamesRadar) identifying Kate Bishop in the official Nov 23, 2026 final trailer, hence confirmed. Please reconcile.",
+   "Doomsday 'confirmed' rests on the official final trailer (Hailee Steinfeld identified by Yahoo/Gizmodo/GamesRadar); she was not in the March 2025 livestream.",
+   "The Marvels closing-scene cameo and Clara Stack as young Kate: from established cast info, not re-fetched."
+  ]
+ },
+ {
+  "id": "echo",
+  "name": {
+   "en": "Maya Lopez",
+   "pt": "Maya Lopez",
+   "es": "Maya Lopez"
+  },
+  "hero": {
+   "en": "Echo",
+   "pt": "Eco",
+   "es": "Echo"
+  },
+  "group": "street",
+  "teams": [
+   "Tracksuit Mafia"
+  ],
+  "debut": {
+   "issue": "Daredevil (vol. 2) #9",
+   "year": 1999
+  },
+  "versions": [
+   {
+    "actor": "Alaqua Cox",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "hawkeye",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "echo",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A deaf Choctaw fighter raised in Wilson Fisk's criminal world, with a gift for copying other people's moves. Her own series takes her back to her roots in Oklahoma.",
+   "pt": "Lutadora surda de origem choctaw, criada no mundo criminoso de Wilson Fisk e capaz de copiar os movimentos dos outros. Sua série a leva de volta às raízes em Oklahoma.",
+   "es": "Luchadora sorda de origen choctaw, criada en el mundo criminal de Wilson Fisk y capaz de copiar los movimientos de otros. Su serie la lleva de regreso a sus raíces en Oklahoma."
+  },
+  "sources": [],
+  "flags": []
+ },
+ {
+  "id": "daredevil",
+  "name": {
+   "en": "Matt Murdock",
+   "pt": "Matt Murdock",
+   "es": "Matt Murdock"
+  },
+  "hero": {
+   "en": "Daredevil",
+   "pt": "Demolidor",
+   "es": "Daredevil"
+  },
+  "group": "street",
+  "teams": [],
+  "debut": {
+   "issue": "Daredevil #1",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Charlie Cox",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Peter Parker's lawyer",
+     "pt": "Advogado de Peter Parker",
+     "es": "Abogado de Peter Parker"
+    }
+   },
+   {
+    "t": "she-hulk",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Guest role in episode 8",
+     "pt": "Participação no episódio 8",
+     "es": "Participación en el episodio 8"
+    }
+   },
+   {
+    "t": "echo",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Flashback fight in episode 1",
+     "pt": "Luta em flashback no episódio 1",
+     "es": "Pelea en flashback en el episodio 1"
+    }
+   },
+   {
+    "t": "daredevil-born-again",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Seasons 1 and 2",
+     "pt": "Temporadas 1 e 2",
+     "es": "Temporadas 1 y 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A blind New York lawyer whose heightened senses make him a masked vigilante in Hell's Kitchen. He faces Wilson Fisk in and out of the courtroom.",
+   "pt": "Advogado cego de Nova York cujos sentidos aguçados fazem dele um vigilante mascarado em Hell's Kitchen. Enfrenta Wilson Fisk dentro e fora do tribunal.",
+   "es": "Abogado ciego de Nueva York cuyos sentidos agudizados lo convierten en un justiciero enmascarado en Hell's Kitchen. Enfrenta a Wilson Fisk dentro y fuera de la corte."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Daredevil%3A_Born_Again_season_2",
+   "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide",
+   "https://comicbook.com/tv-shows/list/daredevil-born-again-season-2s-cast-has-15-new-returning-marvel-characters/",
+   "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+  ],
+  "flags": [
+   "Netflix's Daredevil (2015-2018) is not among the 97 titles, so it is not listed.",
+   "Spider-Man: Brand New Day only references him (timeline, Bellevue); not counted.",
+   "Your Friendly Neighborhood Spider-Man not re-checked for a Daredevil appearance (search budget exhausted); none known."
+  ]
+ },
+ {
+  "id": "kingpin",
+  "name": {
+   "en": "Wilson Fisk",
+   "pt": "Wilson Fisk",
+   "es": "Wilson Fisk"
+  },
+  "hero": {
+   "en": "Kingpin",
+   "pt": "Rei do Crime",
+   "es": "Kingpin"
+  },
+  "group": "street",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #50",
+   "year": 1967
+  },
+  "versions": [
+   {
+    "actor": "Vincent D'Onofrio",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Liev Schreiber",
+    "earth": "1610",
+    "medium": "voice",
+    "note": {
+     "en": "Miles Morales's universe (animated)",
+     "pt": "Universo de Miles Morales (animação)",
+     "es": "Universo de Miles Morales (animación)"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Main villain",
+     "pt": "Vilão principal",
+     "es": "Villano principal"
+    }
+   },
+   {
+    "t": "hawkeye",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Revealed late in the season",
+     "pt": "Revelado no fim da temporada",
+     "es": "Revelado al final de la temporada"
+    }
+   },
+   {
+    "t": "echo",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "daredevil-born-again",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Now mayor of New York; seasons 1 and 2",
+     "pt": "Agora prefeito de Nova York; temporadas 1 e 2",
+     "es": "Ahora alcalde de Nueva York; temporadas 1 y 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A ruthless crime lord who hides his empire behind a respectable public face. His ambition takes him all the way to New York's City Hall.",
+   "pt": "Um chefão do crime implacável que esconde seu império atrás de uma fachada respeitável. Sua ambição o leva até a prefeitura de Nova York.",
+   "es": "Un despiadado capo del crimen que oculta su imperio tras una fachada respetable. Su ambición lo lleva hasta la alcaldía de Nueva York."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Daredevil%3A_Born_Again_season_2",
+   "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide",
+   "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/"
+  ],
+  "flags": [
+   "Spider-Man: Brand New Day shows only 'Mayor Fisk' posters; not counted.",
+   "Across the Spider-Verse not counted (no new Kingpin appearance verified).",
+   "PT 'Rei do Crime' / ES 'Kingpin' not re-verified against Disney+ dubs."
+  ]
+ },
+ {
+  "id": "punisher",
+  "name": {
+   "en": "Frank Castle",
+   "pt": "Frank Castle",
+   "es": "Frank Castle"
+  },
+  "hero": {
+   "en": "Punisher",
+   "pt": "Justiceiro",
+   "es": "Castigador"
+  },
+  "group": "street",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #129",
+   "year": 1974
+  },
+  "versions": [
+   {
+    "actor": "Jon Bernthal",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "daredevil-born-again",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Season 1 only",
+     "pt": "Apenas na temporada 1",
+     "es": "Solo en la temporada 1"
+    }
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A former Marine who wages a brutal one-man war on crime after losing his family. He is a grim, reluctant ally to other heroes.",
+   "pt": "Ex-fuzileiro naval que trava uma guerra brutal e solitária contra o crime após perder a família. É um aliado sombrio e relutante de outros heróis.",
+   "es": "Exmarine que libra una guerra brutal y solitaria contra el crimen tras perder a su familia. Es un aliado sombrío y reticente de otros héroes."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Daredevil%3A_Born_Again_season_2",
+   "https://comicbook.com/tv-shows/list/daredevil-born-again-season-2s-cast-has-15-new-returning-marvel-characters/",
+   "https://screencrush.com/spider-man-brand-new-day-review/",
+   "https://www.slashfilm.com/2226733/florence-pugh-yelena-belova-spider-man-brand-new-day-cameo-explained/"
+  ],
+  "flags": [
+   "Not in Born Again season 2 per cast lists (Mar 2026); EP Sana Amanat said his story continues in The Punisher: One Last Kill, which is not among the 97 titles.",
+   "ES 'Castigador' (Latin America) not re-verified against the Disney+ LatAm dub; Netflix-era LatAm marketing kept 'The Punisher'."
+  ]
+ },
+ {
+  "id": "shang-chi",
+  "name": {
+   "en": "Shang-Chi",
+   "pt": "Shang-Chi",
+   "es": "Shang-Chi"
+  },
+  "hero": null,
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "Special Marvel Edition #15",
+   "year": 1973
+  },
+  "versions": [
+   {
+    "actor": "Simu Liu",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Simu Liu",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in animated alternate realities",
+     "pt": "Voz em realidades alternativas animadas",
+     "es": "Voz en realidades alternativas animadas"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; two season 3 episodes",
+     "pt": "Voz; dois episódios da temporada 3",
+     "es": "Voz; dos episodios de la temporada 3"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A martial artist trained as an assassin by his father, Wenwu, who ran away to live a normal life. He is pulled back to face his family and the Ten Rings.",
+   "pt": "Mestre das artes marciais treinado como assassino pelo pai, Wenwu, que fugiu para levar uma vida comum. Ele é puxado de volta para enfrentar a família e os Dez Anéis.",
+   "es": "Artista marcial entrenado como asesino por su padre, Wenwu, que huyó para llevar una vida normal. Se ve arrastrado de nuevo a enfrentar a su familia y los Diez Anillos."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://comicbookclublive.com/2024/12/22/what-if-season-3-episode-1-voice-cast-whos-who",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": []
+ },
+ {
+  "id": "katy",
+  "name": {
+   "en": "Katy Chen",
+   "pt": "Katy Chen",
+   "es": "Katy Chen"
+  },
+  "hero": null,
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "Screen original: Shang-Chi and the Legend of the Ten Rings (2021)",
+   "year": 2021
+  },
+  "versions": [
+   {
+    "actor": "Awkwafina",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Awkwafina",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Shang-Chi's best friend, a San Francisco valet with a reckless streak. She follows him into his family's world and picks up archery along the way.",
+   "pt": "Melhor amiga de Shang-Chi, manobrista em São Francisco com um lado inconsequente. Ela o segue no mundo da família dele e aprende arco e flecha.",
+   "es": "La mejor amiga de Shang-Chi, valet en San Francisco con un lado temerario. Lo sigue al mundo de su familia y aprende tiro con arco."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return"
+  ],
+  "flags": [
+   "Created for the screen; 'debut' holds the screen debut, not a comic."
+  ]
+ },
+ {
+  "id": "wenwu",
+  "name": {
+   "en": "Xu Wenwu",
+   "pt": "Xu Wenwu",
+   "es": "Xu Wenwu"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [
+   "Ten Rings"
+  ],
+  "debut": {
+   "issue": "Screen original: Shang-Chi and the Legend of the Ten Rings (2021)",
+   "year": 2021
+  },
+  "versions": [
+   {
+    "actor": "Tony Leung",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Feodor Chin",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice recast for Marvel Zombies",
+     "pt": "Nova voz em Marvel Zombies",
+     "es": "Nueva voz en Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Main antagonist",
+     "pt": "Antagonista principal",
+     "es": "Antagonista principal"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Voice; flashback in episode 2",
+     "pt": "Voz; flashback no episódio 2",
+     "es": "Voz; flashback en el episodio 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Shang-Chi's father, a centuries-old warlord whose ten mystical rings built a secret empire. Grief for his late wife drives his choices.",
+   "pt": "Pai de Shang-Chi, um senhor da guerra secular cujos dez anéis místicos ergueram um império secreto. O luto pela esposa guia suas escolhas.",
+   "es": "Padre de Shang-Chi, un señor de la guerra con siglos de vida cuyos diez anillos místicos levantaron un imperio secreto. El duelo por su esposa guía sus decisiones."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return"
+  ],
+  "flags": [
+   "Created for the screen (inspired by the Mandarin); 'debut' holds the screen debut.",
+   "What If...? season 2 ep. 7 ('Hela Found the Ten Rings') not checked for a Wenwu appearance (search budget exhausted); not listed."
+  ]
+ },
+ {
+  "id": "xialing",
+  "name": {
+   "en": "Xu Xialing",
+   "pt": "Xu Xialing",
+   "es": "Xu Xialing"
+  },
+  "hero": null,
+  "group": "heroes",
+  "teams": [
+   "Ten Rings"
+  ],
+  "debut": {
+   "issue": "Screen original: Shang-Chi and the Legend of the Ten Rings (2021)",
+   "year": 2021
+  },
+  "versions": [
+   {
+    "actor": "Meng'er Zhang",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Meng'er Zhang",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? alternate realities",
+     "pt": "Voz nas realidades alternativas de What If...?",
+     "es": "Voz en las realidades alternativas de ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Also in the post-credits scene",
+     "pt": "Também na cena pós-créditos",
+     "es": "También en la escena poscréditos"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3 Western episode",
+     "pt": "Voz; episódio de faroeste da temporada 3",
+     "es": "Voz; episodio del Viejo Oeste, temporada 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Shang-Chi's younger sister, who taught herself to fight and built her own underground fight club in Macau.",
+   "pt": "A irmã mais nova de Shang-Chi, que aprendeu a lutar sozinha e criou seu próprio clube de luta clandestino em Macau.",
+   "es": "La hermana menor de Shang-Chi, que aprendió a pelear por su cuenta y creó su propio club de pelea clandestino en Macao."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list"
+  ],
+  "flags": [
+   "Treated as a screen original (2021); confirm whether you prefer a comics-inspiration debut."
+  ]
+ },
+ {
+  "id": "sersi",
+  "name": {
+   "en": "Sersi",
+   "pt": "Sersi",
+   "es": "Sersi"
+  },
+  "hero": null,
+  "group": "cosmic",
+  "teams": [
+   "Eternals"
+  ],
+  "debut": {
+   "issue": "Strange Tales #109",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Gemma Chan",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "eternals",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "An Eternal who can transform matter and has lived among humans for 7,000 years. She has grown to love humanity and must stand up for it.",
+   "pt": "Uma Eterna capaz de transformar a matéria que vive entre os humanos há 7 mil anos. Ela aprendeu a amar a humanidade e precisa defendê-la.",
+   "es": "Una Eterna capaz de transformar la materia que ha vivido entre los humanos durante 7000 años. Aprendió a amar a la humanidad y debe defenderla."
+  },
+  "sources": [],
+  "flags": [
+   "Gemma Chan also played Minn-Erva in Captain Marvel (a different character); not counted."
+  ]
+ },
+ {
+  "id": "moon-knight",
+  "name": {
+   "en": "Marc Spector",
+   "pt": "Marc Spector",
+   "es": "Marc Spector"
+  },
+  "hero": {
+   "en": "Moon Knight",
+   "pt": "Cavaleiro da Lua",
+   "es": "Moon Knight"
+  },
+  "group": "mystic",
+  "teams": [],
+  "debut": {
+   "issue": "Werewolf by Night #32",
+   "year": 1975
+  },
+  "versions": [
+   {
+    "actor": "Oscar Isaac",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Oscar Isaac",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in What If...? alternate realities",
+     "pt": "Voz nas realidades alternativas de What If...?",
+     "es": "Voz en las realidades alternativas de ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "moon-knight",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Also as his alter Steven Grant",
+     "pt": "Também como seu alter ego Steven Grant",
+     "es": "También como su alter ego Steven Grant"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3 premiere",
+     "pt": "Voz; estreia da temporada 3",
+     "es": "Voz; estreno de la temporada 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A former mercenary with dissociative identity disorder who serves as the avatar of the Egyptian moon god Khonshu. He shares his body with the gentle Steven Grant.",
+   "pt": "Ex-mercenário com transtorno dissociativo de identidade que serve como avatar do deus egípcio da lua, Khonshu. Divide o corpo com o gentil Steven Grant.",
+   "es": "Exmercenario con trastorno de identidad disociativo que sirve como avatar del dios egipcio de la luna, Khonshu. Comparte su cuerpo con el amable Steven Grant."
+  },
+  "sources": [
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://comicbookclublive.com/2024/12/22/what-if-season-3-episode-1-voice-cast-whos-who",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)"
+  ],
+  "flags": [
+   "Marvel Zombies features Khonshu and 'Blade Knight' (Blade as Moon Knight), not Marc Spector; not counted."
+  ]
+ },
+ {
+  "id": "kamala-khan",
+  "name": {
+   "en": "Kamala Khan",
+   "pt": "Kamala Khan",
+   "es": "Kamala Khan"
+  },
+  "hero": {
+   "en": "Ms. Marvel",
+   "pt": "Ms. Marvel",
+   "es": "Ms. Marvel"
+  },
+  "group": "heroes",
+  "teams": [
+   "The Marvels"
+  ],
+  "debut": {
+   "issue": "Captain Marvel #14 (cameo)",
+   "year": 2013
+  },
+  "versions": [
+   {
+    "actor": "Iman Vellani",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Iman Vellani",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ms-marvel",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-marvels",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A Pakistani American teenager from Jersey City and devoted Avengers fan who gains light-based powers from a family bangle. She later teams up with her idol, Carol Danvers.",
+   "pt": "Adolescente paquistanesa-americana de Jersey City, fã dos Vingadores, que ganha poderes de luz com um bracelete de família. Depois se une ao seu ídolo, Carol Danvers.",
+   "es": "Adolescente pakistaní-estadounidense de Jersey City, fanática de los Vengadores, que obtiene poderes de luz gracias a un brazalete familiar. Luego forma equipo con su ídola, Carol Danvers."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return",
+   "https://comicbookmovie.com/avengers/avengers-doomsday/ms-marvels-mcu-return-in-avengers-doomsday-seemingly-confirmed-by-filmmaker-andy-serkis-a227577"
+  ],
+  "flags": [
+   "Debut: cameo in Captain Marvel #14 (2013); first full story Ms. Marvel #1 (2014). Pick one; not re-verified online.",
+   "Doomsday: only rumors (Andy Serkis remark, Apr 2026; scoopers); not announced or trade-reported, so none."
+  ]
+ },
+ {
+  "id": "she-hulk",
+  "name": {
+   "en": "Jennifer Walters",
+   "pt": "Jennifer Walters",
+   "es": "Jennifer Walters"
+  },
+  "hero": {
+   "en": "She-Hulk",
+   "pt": "Mulher-Hulk",
+   "es": "She-Hulk"
+  },
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "The Savage She-Hulk #1",
+   "year": 1980
+  },
+  "versions": [
+   {
+    "actor": "Tatiana Maslany",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "she-hulk",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A lawyer and Bruce Banner's cousin who gains Hulk powers through his blood. She tries to balance her legal career with life as a superhero.",
+   "pt": "Advogada e prima de Bruce Banner que ganha poderes de Hulk pelo sangue dele. Ela tenta equilibrar a carreira jurídica com a vida de super-heroína.",
+   "es": "Abogada y prima de Bruce Banner que obtiene poderes de Hulk a través de su sangre. Intenta equilibrar su carrera legal con su vida de superheroína."
+  },
+  "sources": [],
+  "flags": [
+   "ES codename: the LatAm series title is 'She-Hulk: Abogada Hulka', so the dub may call her 'Hulka'; kept 'She-Hulk' (not verified)."
+  ]
+ },
+ {
+  "id": "werewolf-by-night",
+  "name": {
+   "en": "Jack Russell",
+   "pt": "Jack Russell",
+   "es": "Jack Russell"
+  },
+  "hero": {
+   "en": "Werewolf by Night",
+   "pt": "Lobisomem na Noite",
+   "es": "Hombre Lobo por la noche"
+  },
+  "group": "mystic",
+  "teams": [],
+  "debut": {
+   "issue": "Marvel Spotlight #2",
+   "year": 1972
+  },
+  "versions": [
+   {
+    "actor": "Gael García Bernal",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "werewolf-by-night",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A monster hunter with a secret curse who joins a deadly hunt for a powerful relic. The special is a black-and-white homage to classic horror films.",
+   "pt": "Um caçador de monstros com uma maldição secreta que entra numa caçada mortal por uma relíquia poderosa. O especial é uma homenagem em preto e branco ao terror clássico.",
+   "es": "Un cazador de monstruos con una maldición secreta que participa en una cacería mortal por una reliquia poderosa. El especial es un homenaje en blanco y negro al terror clásico."
+  },
+  "sources": [],
+  "flags": []
+ },
+ {
+  "id": "riri-williams",
+  "name": {
+   "en": "Riri Williams",
+   "pt": "Riri Williams",
+   "es": "Riri Williams"
+  },
+  "hero": {
+   "en": "Ironheart",
+   "pt": "Coração de Ferro",
+   "es": "Ironheart"
+  },
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "Invincible Iron Man (vol. 3) #7",
+   "year": 2016
+  },
+  "versions": [
+   {
+    "actor": "Dominique Thorne",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Dominique Thorne",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Voice in animated alternate realities",
+     "pt": "Voz em realidades alternativas animadas",
+     "es": "Voz en realidades alternativas animadas"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "A teenage MIT student who builds armor",
+     "pt": "Estudante adolescente do MIT que constrói armaduras",
+     "es": "Estudiante adolescente del MIT que construye armaduras"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; season 3 episode",
+     "pt": "Voz; episódio da temporada 3",
+     "es": "Voz; episodio de la temporada 3"
+    }
+   },
+   {
+    "t": "ironheart",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Voice; zombie-apocalypse reality",
+     "pt": "Voz; realidade do apocalipse zumbi",
+     "es": "Voz; realidad del apocalipsis zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A brilliant young engineer from Chicago who builds her own suit of armor. Back home, she clashes with a gang leader who wields magic.",
+   "pt": "Jovem engenheira brilhante de Chicago que constrói a própria armadura. De volta para casa, ela enfrenta um líder de gangue que usa magia.",
+   "es": "Brillante joven ingeniera de Chicago que construye su propia armadura. De vuelta en casa, choca con un líder de pandilla que usa magia."
+  },
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Ironheart_(miniseries)",
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list",
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://comicbook.com/tv-shows/news/every-mcu-recast-in-marvel-zombies-all-18-who-return"
+  ],
+  "flags": [
+   "Doomsday: only unofficial rumors; set to none."
+  ]
+ },
+ {
+  "id": "wonder-man",
+  "name": {
+   "en": "Simon Williams",
+   "pt": "Simon Williams",
+   "es": "Simon Williams"
+  },
+  "hero": {
+   "en": "Wonder Man",
+   "pt": "Wonder Man",
+   "es": "Wonder Man"
+  },
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "The Avengers #9",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Yahya Abdul-Mateen II",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "wonder-man",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A struggling Hollywood actor with secret powers who auditions for the lead in a superhero movie remake. Veteran actor Trevor Slattery becomes his unlikely ally.",
+   "pt": "Ator em dificuldades em Hollywood, com poderes secretos, que faz teste para protagonizar o remake de um filme de super-herói. O veterano Trevor Slattery vira seu aliado improvável.",
+   "es": "Actor de Hollywood con dificultades y poderes secretos que audiciona para protagonizar la nueva versión de una película de superhéroes. El veterano Trevor Slattery se vuelve su aliado inesperado."
+  },
+  "sources": [
+   "https://www.thewrap.com/creative-content/tv-shows/wonder-man-cast-characters-2026/"
+  ],
+  "flags": [
+   "Doomsday: only unofficial rumors; set to none."
+  ]
+ },
+ {
+  "id": "trevor-slattery",
+  "name": {
+   "en": "Trevor Slattery",
+   "pt": "Trevor Slattery",
+   "es": "Trevor Slattery"
+  },
+  "hero": null,
+  "group": "heroes",
+  "teams": [],
+  "debut": {
+   "issue": "Screen original: Iron Man 3 (2013)",
+   "year": 2013
+  },
+  "versions": [
+   {
+    "actor": "Ben Kingsley",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "wonder-man",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A British actor whose most infamous role landed him in serious trouble. He resurfaces in the hidden village of Ta Lo and later in Hollywood, alongside Simon Williams.",
+   "pt": "Ator britânico cujo papel mais infame lhe rendeu grandes problemas. Ele reaparece na vila escondida de Ta Lo e, depois, em Hollywood, ao lado de Simon Williams.",
+   "es": "Actor británico cuyo papel más infame lo metió en serios problemas. Reaparece en la aldea oculta de Ta Lo y luego en Hollywood, junto a Simon Williams."
+  },
+  "sources": [
+   "https://www.thewrap.com/creative-content/tv-shows/wonder-man-cast-characters-2026/"
+  ],
+  "flags": [
+   "Created for the screen (Iron Man 3); 'debut' holds the screen debut. The Marvel One-Shot 'All Hail the King' is not among the 97 titles."
+  ]
+ },
+ {
+  "id": "namor",
+  "name": {
+   "en": "Namor",
+   "pt": "Namor",
+   "es": "Namor"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [
+   "Talokan"
+  ],
+  "debut": {
+   "issue": "Motion Picture Funnies Weekly #1",
+   "year": 1939
+  },
+  "versions": [
+   {
+    "actor": "Tenoch Huerta Mejía",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Non-speaking animated zombie",
+     "pt": "Zumbi animado, sem falas",
+     "es": "Zombi animado, sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Main antagonist",
+     "pt": "Antagonista principal",
+     "es": "Antagonista principal"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Non-speaking zombie in episode 2",
+     "pt": "Zumbi sem falas no episódio 2",
+     "es": "Zombi sin diálogos en el episodio 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "The centuries-old king of Talokan, a hidden underwater nation with Maya roots. He will protect his people's secret at any cost.",
+   "pt": "O rei secular de Talokan, uma nação submarina escondida de raízes maias. Ele protege o segredo de seu povo a qualquer custo.",
+   "es": "El rey centenario de Talokan, una nación submarina oculta de raíces mayas. Protege el secreto de su pueblo a cualquier costo."
+  },
+  "sources": [
+   "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Marvel_Zombies_(TV_series)",
+   "https://thewaltdisneycompany.com/?p=30606",
+   "https://www.sportskeeda.com/us/shows/eyes-wakanda-season-1-voice-cast-characters-meet-stars-behind-series-characters-voiced",
+   "https://comicbook.com/tv-shows/news/black-panther-eyes-of-wakanda-cast-marvel-characters"
+  ],
+  "flags": [
+   "Eyes of Wakanda (2025): not in the episode cast lists checked (Sportskeeda, ComicBook.com); the Disney+ article only mentions Namor as Black Panther-film background."
+  ]
+ },
+ {
+  "id": "reed-richards",
+  "name": {
+   "en": "Reed Richards",
+   "pt": "Reed Richards",
+   "es": "Reed Richards"
+  },
+  "hero": {
+   "en": "Mister Fantastic",
+   "pt": "Senhor Fantástico",
+   "es": "Señor Fantástico"
+  },
+  "group": "ff",
+  "teams": [
+   "Fantastic Four"
+  ],
+  "debut": {
+   "issue": "The Fantastic Four #1",
+   "year": 1961
+  },
+  "versions": [
+   {
+    "actor": "Ioan Gruffudd",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox films (2005, 2007)",
+     "pt": "Filmes da Fox (2005, 2007)",
+     "es": "Películas de Fox (2005, 2007)"
+    }
+   },
+   {
+    "actor": "Miles Teller",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox reboot (2015)",
+     "pt": "Reboot da Fox (2015)",
+     "es": "Reinicio de Fox (2015)"
+    }
+   },
+   {
+    "actor": "John Krasinski",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Earth-838 Illuminati member",
+     "pt": "Membro dos Illuminati da Terra-838",
+     "es": "Miembro de los Illuminati de Tierra-838"
+    }
+   },
+   {
+    "actor": "Pedro Pascal",
+    "earth": "828",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-2005",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-2015",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Earth-838's Illuminati",
+     "pt": "Illuminati da Terra-838",
+     "es": "Illuminati de Tierra-838"
+    }
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 3,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Pedro Pascal; announced in the March 26, 2025 livestream",
+    "pt": "Pedro Pascal; anunciado na transmissão de 26 de março de 2025",
+    "es": "Pedro Pascal; anunciado en la transmisión del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A brilliant scientist who can stretch his body like rubber and leads the Fantastic Four. Several versions exist across the Fox films and the MCU multiverse.",
+   "pt": "Cientista brilhante que estica o corpo como borracha e lidera o Quarteto Fantástico. Há várias versões dele nos filmes da Fox e no multiverso do MCU.",
+   "es": "Científico brillante que estira su cuerpo como goma y lidera a los 4 Fantásticos. Tiene varias versiones en las películas de Fox y en el multiverso del MCU."
+  },
+  "sources": [
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "PT 'Senhor Fantástico' / ES 'Señor Fantástico' not re-verified against Disney+ marketing (LatAm may use 'Mr. Fantástico').",
+   "Fox-film universes left without an Earth number (no official designation verified)."
+  ]
+ },
+ {
+  "id": "sue-storm",
+  "name": {
+   "en": "Sue Storm",
+   "pt": "Sue Storm",
+   "es": "Sue Storm"
+  },
+  "hero": {
+   "en": "Invisible Woman",
+   "pt": "Mulher Invisível",
+   "es": "Mujer Invisible"
+  },
+  "group": "ff",
+  "teams": [
+   "Fantastic Four"
+  ],
+  "debut": {
+   "issue": "The Fantastic Four #1",
+   "year": 1961
+  },
+  "versions": [
+   {
+    "actor": "Jessica Alba",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox films (2005, 2007)",
+     "pt": "Filmes da Fox (2005, 2007)",
+     "es": "Películas de Fox (2005, 2007)"
+    }
+   },
+   {
+    "actor": "Kate Mara",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox reboot (2015)",
+     "pt": "Reboot da Fox (2015)",
+     "es": "Reinicio de Fox (2015)"
+    }
+   },
+   {
+    "actor": "Vanessa Kirby",
+    "earth": "828",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-2005",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-2015",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A founding member of the Fantastic Four who can turn invisible and project force fields. In First Steps she is also a new mother and a gifted diplomat.",
+   "pt": "Fundadora do Quarteto Fantástico que pode ficar invisível e criar campos de força. Em Primeiros Passos, também é mãe de primeira viagem e uma diplomata talentosa.",
+   "es": "Fundadora de los 4 Fantásticos que puede volverse invisible y crear campos de fuerza. En Primeros pasos también es madre primeriza y una diplomática talentosa."
+  },
+  "sources": [
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": []
+ },
+ {
+  "id": "johnny-storm",
+  "name": {
+   "en": "Johnny Storm",
+   "pt": "Johnny Storm",
+   "es": "Johnny Storm"
+  },
+  "hero": {
+   "en": "Human Torch",
+   "pt": "Tocha Humana",
+   "es": "Antorcha Humana"
+  },
+  "group": "ff",
+  "teams": [
+   "Fantastic Four"
+  ],
+  "debut": {
+   "issue": "The Fantastic Four #1",
+   "year": 1961
+  },
+  "versions": [
+   {
+    "actor": "Chris Evans",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox films (2005, 2007)",
+     "pt": "Filmes da Fox (2005, 2007)",
+     "es": "Películas de Fox (2005, 2007)"
+    }
+   },
+   {
+    "actor": "Michael B. Jordan",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox reboot (2015)",
+     "pt": "Reboot da Fox (2015)",
+     "es": "Reinicio de Fox (2015)"
+    }
+   },
+   {
+    "actor": "Chris Evans",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Variant stranded in the Void (Deadpool & Wolverine)",
+     "pt": "Variante presa no Vazio (Deadpool & Wolverine)",
+     "es": "Variante atrapada en el Vacío (Deadpool & Wolverine)"
+    }
+   },
+   {
+    "actor": "Joseph Quinn",
+    "earth": "828",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-2005",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-2015",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Chris Evans returns as Johnny, not Captain America",
+     "pt": "Chris Evans volta como Johnny, não como Capitão América",
+     "es": "Chris Evans regresa como Johnny, no como Capitán América"
+    }
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 3,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "Sue Storm's hot-headed younger brother, who can burst into flames and fly. Chris Evans, Michael B. Jordan and Joseph Quinn have all played him.",
+   "pt": "O irmão caçula e impulsivo de Sue Storm, que pode pegar fogo e voar. Chris Evans, Michael B. Jordan e Joseph Quinn já o interpretaram.",
+   "es": "El impulsivo hermano menor de Sue Storm, que puede envolverse en llamas y volar. Chris Evans, Michael B. Jordan y Joseph Quinn lo han interpretado."
+  },
+  "sources": [
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "Deadpool & Wolverine Johnny: no official Marvel universe number verified (he is implied to be the Fox-film Johnny); earth left null."
+  ]
+ },
+ {
+  "id": "ben-grimm",
+  "name": {
+   "en": "Ben Grimm",
+   "pt": "Ben Grimm",
+   "es": "Ben Grimm"
+  },
+  "hero": {
+   "en": "The Thing",
+   "pt": "O Coisa",
+   "es": "La Mole"
+  },
+  "group": "ff",
+  "teams": [
+   "Fantastic Four"
+  ],
+  "debut": {
+   "issue": "The Fantastic Four #1",
+   "year": 1961
+  },
+  "versions": [
+   {
+    "actor": "Michael Chiklis",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox films (2005, 2007)",
+     "pt": "Filmes da Fox (2005, 2007)",
+     "es": "Películas de Fox (2005, 2007)"
+    }
+   },
+   {
+    "actor": "Jamie Bell",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox reboot (2015)",
+     "pt": "Reboot da Fox (2015)",
+     "es": "Reinicio de Fox (2015)"
+    }
+   },
+   {
+    "actor": "Ebon Moss-Bachrach",
+    "earth": "828",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-2005",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-2015",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 2,
+    "role": "lead",
+    "note": {
+     "en": "Also in the animated post-credits scene",
+     "pt": "Também na cena pós-créditos animada",
+     "es": "También en la escena poscréditos animada"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 26, 2025 cast livestream",
+    "pt": "Anunciado na transmissão do elenco de 26 de março de 2025",
+    "es": "Anunciado en la transmisión del elenco del 26 de marzo de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "Reed's loyal best friend, transformed into a rock-skinned powerhouse. Gruff on the outside and warm-hearted within.",
+   "pt": "O leal melhor amigo de Reed, transformado num colosso de pele de pedra. Durão por fora e de bom coração por dentro.",
+   "es": "El leal mejor amigo de Reed, transformado en un coloso de piel de piedra. Rudo por fuera y de buen corazón por dentro."
+  },
+  "sources": [
+   "https://thewaltdisneycompany.com/?p=30606"
+  ],
+  "flags": [
+   "PT 'O Coisa' and ES 'La Mole' (LatAm) are the traditional names; not re-verified against First Steps dubbing."
+  ]
+ },
+ {
+  "id": "doctor-doom",
+  "name": {
+   "en": "Victor von Doom",
+   "pt": "Victor von Doom",
+   "es": "Victor von Doom"
+  },
+  "hero": {
+   "en": "Doctor Doom",
+   "pt": "Doutor Destino",
+   "es": "Doctor Doom"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Fantastic Four #5",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Julian McMahon",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox films (2005, 2007)",
+     "pt": "Filmes da Fox (2005, 2007)",
+     "es": "Películas de Fox (2005, 2007)"
+    }
+   },
+   {
+    "actor": "Toby Kebbell",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Fox reboot (2015)",
+     "pt": "Reboot da Fox (2015)",
+     "es": "Reinicio de Fox (2015)"
+    }
+   },
+   {
+    "actor": "Robert Downey Jr.",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "The MCU's Doom, villain of Avengers: Doomsday",
+     "pt": "O Destino do MCU, vilão de Vingadores: Doomsday",
+     "es": "El Doom del MCU, villano de Avengers: Doomsday"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-2005",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "fantastic-four-2015",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 2,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits: mask in hand, face unseen; Downey uncredited",
+     "pt": "Meio dos créditos: máscara na mão, rosto oculto; Downey sem crédito",
+     "es": "A mitad de créditos: máscara en mano, rostro oculto; Downey sin crédito"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 2,
+    "role": "post",
+    "note": {
+     "en": "Only in the 2026 Encore re-release's new scenes",
+     "pt": "Só nas cenas novas do relançamento Encore (2026)",
+     "es": "Solo en las escenas nuevas del reestreno Encore (2026)"
+    }
+   },
+   {
+    "t": "visionquest",
+    "v": 2,
+    "role": "post",
+    "note": {
+     "en": "Finale post-credits scene; Downey's credit is reported",
+     "pt": "Pós-créditos do final; crédito de Downey é noticiado",
+     "es": "Poscréditos del final; el crédito de Downey es reportado"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Robert Downey Jr.; revealed at Comic-Con, July 2024",
+    "pt": "Robert Downey Jr.; revelado na Comic-Con, julho de 2024",
+    "es": "Robert Downey Jr.; revelado en la Comic-Con, julio de 2024"
+   },
+   "source": "https://thewaltdisneycompany.com/?p=30606"
+  },
+  "blurb": {
+   "en": "A brilliant, ruthless genius and the Fantastic Four's greatest enemy, played by Julian McMahon and Toby Kebbell in the Fox films. Robert Downey Jr. plays him as the villain of Avengers: Doomsday.",
+   "pt": "Um gênio brilhante e implacável, o maior inimigo do Quarteto Fantástico, vivido por Julian McMahon e Toby Kebbell nos filmes da Fox. Robert Downey Jr. o interpreta como vilão de Vingadores: Doomsday.",
+   "es": "Un genio brillante y despiadado, el mayor enemigo de los 4 Fantásticos, interpretado por Julian McMahon y Toby Kebbell en las películas de Fox. Robert Downey Jr. lo interpreta como villano de Avengers: Doomsday."
+  },
+  "sources": [
+   "https://thewaltdisneycompany.com/?p=30606",
+   "https://www.thewrap.com/creative-content/movies/whats-in-avengers-endgame-encore-new-footage-doomsday/",
+   "https://www.empireonline.com/movies/features/avengers-endgame-encore-whats-new-and-how-it-sets-up-doomsday/",
+   "https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/",
+   "https://bgr.com/1928689/doctor-doom-fantastic-four-first-steps-robert-downey-jr",
+   "https://www.thewrap.com/fantastic-four-post-credits-scene-explained"
+  ],
+  "flags": [
+   "First Steps mid-credits: Doom meets four-year-old Franklin holding his mask, face unseen, green cape; Downey is uncredited, identified as him by Vanessa Kirby to Variety (via BGR). Scene set on Earth-828; Doom's own universe not stated, so earth null.",
+   "VisionQuest finale post-credits (Doom revives Wanda) supplied by coordinator research; Downey's credit is reported, not confirmed. Earth of RDJ's Doom left null.",
+   "avengers-endgame row = only the 2026 Encore re-release (Doom collects Banner; Doom forging his mask).",
+   "ES 'Doctor Doom' (LatAm) not verified vs the older 'Doctor Muerte'."
+  ]
+ },
+ {
+  "id": "silver-surfer",
+  "name": {
+   "en": "Norrin Radd / Shalla-Bal",
+   "pt": "Norrin Radd / Shalla-Bal",
+   "es": "Norrin Radd / Shalla-Bal"
+  },
+  "hero": {
+   "en": "Silver Surfer",
+   "pt": "Surfista Prateado",
+   "es": "Silver Surfer"
+  },
+  "group": "cosmic",
+  "teams": [
+   "Heralds of Galactus"
+  ],
+  "debut": {
+   "issue": "The Fantastic Four #48",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": "Doug Jones",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Norrin Radd; on-set body performance (2007)",
+     "pt": "Norrin Radd; atuação corporal no set (2007)",
+     "es": "Norrin Radd; interpretación corporal en set (2007)"
+    }
+   },
+   {
+    "actor": "Laurence Fishburne",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Norrin Radd's voice (2007)",
+     "pt": "Voz de Norrin Radd (2007)",
+     "es": "Voz de Norrin Radd (2007)"
+    }
+   },
+   {
+    "actor": "Julia Garner",
+    "earth": "828",
+    "medium": "live",
+    "note": {
+     "en": "Shalla-Bal, the Silver Surfer of Earth-828",
+     "pt": "Shalla-Bal, a Surfista Prateada da Terra-828",
+     "es": "Shalla-Bal, la Silver Surfer de Tierra-828"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Voiced by Laurence Fishburne",
+     "pt": "Voz de Laurence Fishburne",
+     "es": "Voz de Laurence Fishburne"
+    }
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Shalla-Bal, herald of Galactus",
+     "pt": "Shalla-Bal, arauta de Galactus",
+     "es": "Shalla-Bal, heraldo de Galactus"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The herald of Galactus, a cosmic surfer who seeks out worlds for her master to consume. The 2007 Fox film featured Norrin Radd; First Steps introduces Shalla-Bal.",
+   "pt": "Arauto de Galactus, um surfista cósmico que procura mundos para o mestre devorar. O filme da Fox de 2007 trouxe Norrin Radd; Primeiros Passos apresenta Shalla-Bal.",
+   "es": "Heraldo de Galactus, un surfista cósmico que busca mundos para que su amo los devore. La película de Fox de 2007 mostró a Norrin Radd; Primeros pasos presenta a Shalla-Bal."
+  },
+  "sources": [],
+  "flags": [
+   "ES 'Silver Surfer' follows the LatAm 2007 title; not re-verified for First Steps."
+  ]
+ },
+ {
+  "id": "galactus",
+  "name": {
+   "en": "Galactus",
+   "pt": "Galactus",
+   "es": "Galactus"
+  },
+  "hero": null,
+  "group": "cosmic",
+  "teams": [],
+  "debut": {
+   "issue": "The Fantastic Four #48",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Shown as a vast cosmic cloud; no actor",
+     "pt": "Mostrado como uma enorme nuvem cósmica; sem ator",
+     "es": "Mostrado como una enorme nube cósmica; sin actor"
+    }
+   },
+   {
+    "actor": "Ralph Ineson",
+    "earth": "828",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "fantastic-four-rise-of-the-silver-surfer",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Main villain",
+     "pt": "Vilão principal",
+     "es": "Villano principal"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A colossal cosmic being who consumes entire planets to survive. In First Steps he sets his sights on Earth-828.",
+   "pt": "Um ser cósmico colossal que devora planetas inteiros para sobreviver. Em Primeiros Passos, ele mira a Terra-828.",
+   "es": "Un colosal ser cósmico que devora planetas enteros para sobrevivir. En Primeros pasos pone la mira en Tierra-828."
+  },
+  "sources": [],
+  "flags": [
+   "2007 version has no actor (CGI cloud); actor set to null."
+  ]
+ },
+ {
+  "id": "franklin-richards",
+  "name": {
+   "en": "Franklin Richards",
+   "pt": "Franklin Richards",
+   "es": "Franklin Richards"
+  },
+  "hero": null,
+  "group": "ff",
+  "teams": [],
+  "debut": {
+   "issue": "Fantastic Four Annual #6",
+   "year": 1968
+  },
+  "versions": [
+   {
+    "actor": null,
+    "earth": "828",
+    "medium": "live",
+    "note": {
+     "en": "Infant son of Reed and Sue",
+     "pt": "Filho bebê de Reed e Sue",
+     "es": "Hijo bebé de Reed y Sue"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-fantastic-four-first-steps",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Also at age four in the mid-credits scene",
+     "pt": "Também aos quatro anos, na cena do meio dos créditos",
+     "es": "También a los cuatro años, en la escena a mitad de créditos"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The son of Reed Richards and Sue Storm, born on Earth-828. His arrival raises the stakes for the whole team.",
+   "pt": "Filho de Reed Richards e Sue Storm, nascido na Terra-828. Sua chegada aumenta o que está em jogo para toda a equipe.",
+   "es": "Hijo de Reed Richards y Sue Storm, nacido en Tierra-828. Su llegada eleva lo que está en juego para todo el equipo."
+  },
+  "sources": [
+   "https://www.thewrap.com/fantastic-four-post-credits-scene-explained",
+   "https://bgr.com/1928689/doctor-doom-fantastic-four-first-steps-robert-downey-jr"
+  ],
+  "flags": [
+   "Performers of baby/child Franklin not verified; actor set to null."
+  ]
+ }
+]

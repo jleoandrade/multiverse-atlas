@@ -1,0 +1,5099 @@
+[
+ {
+  "id": "peter-parker",
+  "name": {
+   "en": "Peter Parker",
+   "pt": "Peter Parker",
+   "es": "Peter Parker"
+  },
+  "hero": {
+   "en": "Spider-Man",
+   "pt": "Homem-Aranha",
+   "es": "Spider-Man"
+  },
+  "group": "spider",
+  "teams": [
+   "Avengers",
+   "Spider-Society"
+  ],
+  "debut": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Tobey Maguire",
+    "earth": "96283",
+    "medium": "live",
+    "note": {
+     "en": "Sam Raimi's trilogy; returns in No Way Home.",
+     "pt": "Trilogia de Sam Raimi; volta em Sem Volta para Casa.",
+     "es": "Trilogía de Sam Raimi; regresa en Sin camino a casa."
+    }
+   },
+   {
+    "actor": "Andrew Garfield",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Marc Webb's Amazing films; returns in No Way Home.",
+     "pt": "Filmes de Marc Webb; volta em Sem Volta para Casa.",
+     "es": "Películas de Marc Webb; regresa en Sin camino a casa."
+    }
+   },
+   {
+    "actor": "Tom Holland",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "The MCU's Spider-Man, mentored by Tony Stark.",
+     "pt": "O Homem-Aranha do MCU, orientado por Tony Stark.",
+     "es": "El Spider-Man del MCU, guiado por Tony Stark."
+    }
+   },
+   {
+    "actor": "Max Favreau",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Child Peter, confirmed retroactively in 2017.",
+     "pt": "Peter criança, confirmado retroativamente em 2017.",
+     "es": "Peter de niño, confirmado retroactivamente en 2017."
+    }
+   },
+   {
+    "actor": "Hudson Thames",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Alternate Peter of Your Friendly Neighborhood Spider-Man.",
+     "pt": "Peter alternativo de Seu Amigão da Vizinhança: Homem-Aranha.",
+     "es": "Peter alternativo de Tu amigable vecino Spider-Man."
+    }
+   },
+   {
+    "actor": "Hudson Thames",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie-hunting Peter from What If...? and Marvel Zombies.",
+     "pt": "Peter caçador de zumbis de What If...? e Marvel Zombies.",
+     "es": "Peter cazazombis de ¿Qué pasaría si...? y Marvel Zombies."
+    }
+   },
+   {
+    "actor": "Chris Pine",
+    "earth": "1610",
+    "medium": "voice",
+    "note": {
+     "en": "The original Spider-Man of Miles's world.",
+     "pt": "O Homem-Aranha original do mundo de Miles.",
+     "es": "El Spider-Man original del mundo de Miles."
+    }
+   },
+   {
+    "actor": "Jake Johnson",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Peter B. Parker, Miles's weary mentor.",
+     "pt": "Peter B. Parker, o mentor cansado de Miles.",
+     "es": "Peter B. Parker, el mentor cansado de Miles."
+    }
+   },
+   {
+    "actor": "Jorma Taccone",
+    "earth": "67",
+    "medium": "voice",
+    "note": {
+     "en": "The 1967 cartoon Spider-Man.",
+     "pt": "O Homem-Aranha do desenho de 1967.",
+     "es": "El Spider-Man de la caricatura de 1967."
+    }
+   },
+   {
+    "actor": "Uncredited infant",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Newborn Peter, implied in Madame Web.",
+     "pt": "Peter recém-nascido, sugerido em Madame Teia.",
+     "es": "Peter recién nacido, insinuado en Madame Web."
+    }
+   },
+   {
+    "actor": "Uncredited",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Peter from the 1990s animated series.",
+     "pt": "Peter da série animada dos anos 1990.",
+     "es": "Peter de la serie animada de los años noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "iron-man-2",
+    "v": 3,
+    "role": "cameo",
+    "note": {
+     "en": "Masked boy saved by Iron Man at the Expo.",
+     "pt": "Menino mascarado salvo pelo Homem de Ferro na Expo.",
+     "es": "Niño enmascarado salvado por Iron Man en la Expo."
+    }
+   },
+   {
+    "t": "the-amazing-spider-man",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Young Peter played by Max Charles.",
+     "pt": "Peter criança vivido por Max Charles.",
+     "es": "Peter de niño interpretado por Max Charles."
+    }
+   },
+   {
+    "t": "the-amazing-spider-man-2",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "MCU debut, recruited by Tony Stark.",
+     "pt": "Estreia no MCU, recrutado por Tony Stark.",
+     "es": "Debut en el MCU, reclutado por Tony Stark."
+    }
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 6,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 7,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 8,
+    "role": "post",
+    "note": {
+     "en": "Post-credits scene with Miguel O'Hara.",
+     "pt": "Cena pós-créditos com Miguel O'Hara.",
+     "es": "Escena poscréditos con Miguel O'Hara."
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 5,
+    "role": "support",
+    "note": {
+     "en": "Season 1 zombie episode.",
+     "pt": "Episódio de zumbis da 1ª temporada.",
+     "es": "Episodio de zombis de la temporada 1."
+    }
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 7,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "madame-web",
+    "v": 9,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 10,
+    "role": "cameo",
+    "note": {
+     "en": "Season 1 finale cameo with Mary Jane.",
+     "pt": "Participação no final da 1ª temporada com Mary Jane.",
+     "es": "Cameo en el final de la temporada 1 con Mary Jane."
+    }
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 4,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 5,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Not in Marvel's cast reveals or trailers; rumors only.",
+    "pt": "Fora dos anúncios e trailers da Marvel; só rumores.",
+    "es": "Fuera de los anuncios y avances de Marvel; solo rumores."
+   },
+   "source": null
+  },
+  "blurb": {
+   "en": "A Queens teenager bitten by a spider who becomes Spider-Man and learns that great power brings great responsibility. Tobey Maguire, Andrew Garfield and Tom Holland have played him in live action, alongside many animated versions.",
+   "pt": "Um adolescente do Queens picado por uma aranha que se torna o Homem-Aranha e aprende que grandes poderes trazem grandes responsabilidades. Tobey Maguire, Andrew Garfield e Tom Holland o viveram em live-action, além de várias versões animadas.",
+   "es": "Un adolescente de Queens picado por una araña que se convierte en Spider-Man y aprende que un gran poder conlleva una gran responsabilidad. Tobey Maguire, Andrew Garfield y Tom Holland lo han interpretado en acción real, junto a muchas versiones animadas."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Peter_Parker_(Marvel_Cinematic_Universe)",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1",
+   "https://en.wikipedia.org/wiki/What_If..._Zombies%3F!",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
+   "https://gizmodo.com/x-men-97-finale-spider-man-mary-jane-cameo-explained-1851484759",
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe",
+   "https://en.wikipedia.org/wiki/Spider-Man_Noir",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "Venom: Let There Be Carnage mid-credits: Holland appears only inside the Far From Home broadcast footage, so treated as archive and excluded.",
+   "Iron Man 2 boy (Max Favreau) counted per the 2017 Holland/Feige retcon; the film never names him.",
+   "Madame Web newborn is uncredited and only implied to be Peter.",
+   "X-Men '97 cameo is the uncredited 1990s-series Peter; whether he speaks is unverified.",
+   "Across the Spider-Verse also uses archival Maguire/Garfield shots (excluded) and many variant cameos not itemized; whether Taccone's 1967 Spider-Man reappears there is unverified.",
+   "Earth designations: 96283 per brief; Garfield left null (120703 often cited, unverified); MCU = 616 per Marvel Studios; Peter B. Parker left null.",
+   "Doomsday: per coordinator rumor/none for Holland and Maguire; an Oct 2024 THR item called a Holland stop 'likely'. Andrew Garfield has denied appearing."
+  ]
+ },
+ {
+  "id": "miles-morales",
+  "name": {
+   "en": "Miles Morales",
+   "pt": "Miles Morales",
+   "es": "Miles Morales"
+  },
+  "hero": {
+   "en": "Spider-Man",
+   "pt": "Homem-Aranha",
+   "es": "Spider-Man"
+  },
+  "group": "spiderverse",
+  "teams": [],
+  "debut": {
+   "issue": "Ultimate Fallout #4",
+   "year": 2011
+  },
+  "versions": [
+   {
+    "actor": "Shameik Moore",
+    "earth": "1610",
+    "medium": "voice",
+    "note": null
+   },
+   {
+    "actor": "Jharrel Jerome",
+    "earth": "42",
+    "medium": "voice",
+    "note": {
+     "en": "Miles G. Morales, an alternate Miles from Earth-42.",
+     "pt": "Miles G. Morales, um Miles alternativo da Terra-42.",
+     "es": "Miles G. Morales, un Miles alternativo de la Tierra-42."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A Brooklyn teenager from Earth-1610 who becomes Spider-Man after a spider bite. He leads the animated Spider-Verse films.",
+   "pt": "Um adolescente do Brooklyn da Terra-1610 que se torna o Homem-Aranha após a picada de uma aranha. Ele protagoniza os filmes animados do Aranhaverso.",
+   "es": "Un adolescente de Brooklyn de la Tierra-1610 que se convierte en Spider-Man tras la picadura de una araña. Protagoniza las películas animadas del Spider-Verso."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film"
+  ],
+  "flags": [
+   "Beyond the Spider-Verse (June 18, 2027) is a future title and excluded.",
+   "Spider-Man: Homecoming only mentions Aaron Davis's nephew; not counted as an appearance."
+  ]
+ },
+ {
+  "id": "gwen-stacy",
+  "name": {
+   "en": "Gwen Stacy",
+   "pt": "Gwen Stacy",
+   "es": "Gwen Stacy"
+  },
+  "hero": {
+   "en": "Spider-Woman",
+   "pt": "Mulher-Aranha",
+   "es": "Spider-Woman"
+  },
+  "group": "spider",
+  "teams": [
+   "Spider-Society"
+  ],
+  "debut": {
+   "issue": "The Amazing Spider-Man #31",
+   "year": 1965
+  },
+  "versions": [
+   {
+    "actor": "Bryce Dallas Howard",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Emma Stone",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Hailee Steinfeld",
+    "earth": "65",
+    "medium": "voice",
+    "note": {
+     "en": "Spider-Woman of Earth-65, Miles's friend.",
+     "pt": "A Mulher-Aranha da Terra-65, amiga de Miles.",
+     "es": "La Spider-Woman de la Tierra-65, amiga de Miles."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-amazing-spider-man",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-amazing-spider-man-2",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Peter Parker's girlfriend in the Amazing Spider-Man films, also seen in Spider-Man 3. In the Spider-Verse films she is a hero herself: the Spider-Woman of Earth-65.",
+   "pt": "Namorada de Peter Parker nos filmes O Espetacular Homem-Aranha, também vista em Homem-Aranha 3. Nos filmes do Aranhaverso ela é uma heroína: a Mulher-Aranha da Terra-65.",
+   "es": "Novia de Peter Parker en las películas de El Sorprendente Hombre Araña, también vista en El Hombre Araña 3. En las películas del Spider-Verso es una heroína: la Spider-Woman de la Tierra-65."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_2"
+  ],
+  "flags": [
+   "Hero name PT 'Mulher-Aranha' / ES 'Spider-Woman' for Spider-Verse Gwen not verified against the BR/LatAm dubs.",
+   "No Way Home only mentions her; Your Friendly Neighborhood Spider-Man season 2 (Gwen) premieres Jan 2027, so excluded."
+  ]
+ },
+ {
+  "id": "mary-jane-watson",
+  "name": {
+   "en": "Mary Jane Watson",
+   "pt": "Mary Jane Watson",
+   "es": "Mary Jane Watson"
+  },
+  "hero": null,
+  "group": "spider",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #25",
+   "year": 1965
+  },
+  "versions": [
+   {
+    "actor": "Kirsten Dunst",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Zendaya",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Michelle Jones-Watson: new MCU character, not Mary Jane, nicknamed MJ.",
+     "pt": "Michelle Jones-Watson: personagem nova do MCU, não Mary Jane; apelido MJ.",
+     "es": "Michelle Jones-Watson: personaje nuevo del MCU, no Mary Jane; apodo MJ."
+    }
+   },
+   {
+    "actor": "Zoë Kravitz",
+    "earth": "1610",
+    "medium": "voice",
+    "note": {
+     "en": "MJ of Miles's world.",
+     "pt": "MJ do mundo de Miles.",
+     "es": "MJ del mundo de Miles."
+    }
+   },
+   {
+    "actor": "Uncredited",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "MJ from the 1990s animated series.",
+     "pt": "MJ da série animada dos anos 1990.",
+     "es": "MJ de la serie animada de los años noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Introduced as Michelle; reveals her nickname 'MJ'.",
+     "pt": "Apresentada como Michelle; revela o apelido 'MJ'.",
+     "es": "Presentada como Michelle; revela su apodo 'MJ'."
+    }
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Her full name, Michelle Jones-Watson, is revealed.",
+     "pt": "Revelado o nome completo: Michelle Jones-Watson.",
+     "es": "Se revela su nombre completo: Michelle Jones-Watson."
+    }
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "cameo",
+    "note": {
+     "en": "Season 1 finale cameo with Peter Parker.",
+     "pt": "Participação no final da 1ª temporada com Peter Parker.",
+     "es": "Cameo en el final de la temporada 1 con Peter Parker."
+    }
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Peter Parker's great love in Sam Raimi's trilogy. The MCU reinvents the role as Zendaya's Michelle 'MJ' Jones-Watson, a new character who shares the famous nickname.",
+   "pt": "O grande amor de Peter Parker na trilogia de Sam Raimi. O MCU reinventa o papel com Michelle 'MJ' Jones-Watson, vivida por Zendaya, uma nova personagem com o mesmo apelido famoso.",
+   "es": "El gran amor de Peter Parker en la trilogía de Sam Raimi. El MCU reinventa el papel con Michelle 'MJ' Jones-Watson, interpretada por Zendaya, un personaje nuevo que comparte el famoso apodo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://gizmodo.com/x-men-97-finale-spider-man-mary-jane-cameo-explained-1851484759"
+  ],
+  "flags": [
+   "Zendaya's MJ is officially a different character (Michelle Jones-Watson) kept here as a version per brief.",
+   "Shailene Woodley's MJ scenes were cut from The Amazing Spider-Man 2; excluded.",
+   "Wikipedia also lists Melissa Sturm as an MJ voice in the Spider-Verse films; film/universe unverified, omitted.",
+   "Debut ASM #25 (1965) has her face hidden; first full reveal ASM #42 (1966)."
+  ]
+ },
+ {
+  "id": "may-parker",
+  "name": {
+   "en": "May Parker",
+   "pt": "May Parker",
+   "es": "May Parker"
+  },
+  "hero": null,
+  "group": "spider",
+  "teams": [],
+  "debut": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Rosemary Harris",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Sally Field",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Marisa Tomei",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Lily Tomlin",
+    "earth": "1610",
+    "medium": "voice",
+    "note": null
+   },
+   {
+    "actor": "Kari Wahlgren",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Aunt May of Your Friendly Neighborhood Spider-Man.",
+     "pt": "Tia May de Seu Amigão da Vizinhança: Homem-Aranha.",
+     "es": "Tía May de Tu amigable vecino Spider-Man."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-amazing-spider-man",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-amazing-spider-man-2",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 3,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 4,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Appears in Peter's memories.",
+     "pt": "Aparece nas memórias de Peter.",
+     "es": "Aparece en los recuerdos de Peter."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Peter Parker's devoted aunt and moral compass, present in every live-action Spider-Man series and in animation.",
+   "pt": "A tia dedicada de Peter Parker e sua bússola moral, presente em todas as franquias live-action do Homem-Aranha e nas animações.",
+   "es": "La tía dedicada de Peter Parker y su brújula moral, presente en todas las sagas de acción real de Spider-Man y en animación."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-cameos-every-surprise-actor-and-character-in-the-movie-revealed---spoilers-a229120",
+   "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1"
+  ],
+  "flags": [
+   "Brand New Day: Tomei is credited and appears in flashback/dream sequences; not explicitly confirmed as newly shot, but treated as new (credited reprise).",
+   "Wikipedia also lists Elizabeth Perkins as a May voice in the Spider-Verse films; film/universe unverified, omitted."
+  ]
+ },
+ {
+  "id": "ben-parker",
+  "name": {
+   "en": "Ben Parker",
+   "pt": "Ben Parker",
+   "es": "Ben Parker"
+  },
+  "hero": null,
+  "group": "spider",
+  "teams": [],
+  "debut": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Cliff Robertson",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Martin Sheen",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Adam Scott",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Young Ben Parker in Madame Web.",
+     "pt": "Ben Parker jovem em Madame Teia.",
+     "es": "Ben Parker joven en Madame Web."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Appears in a vision to Peter.",
+     "pt": "Aparece numa visão de Peter.",
+     "es": "Aparece en una visión de Peter."
+    }
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "In flashbacks.",
+     "pt": "Em flashbacks.",
+     "es": "En flashbacks."
+    }
+   },
+   {
+    "t": "the-amazing-spider-man",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "madame-web",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Peter Parker's uncle, whose loss shapes Peter's sense of responsibility. The MCU never shows him on screen.",
+   "pt": "O tio de Peter Parker, cuja perda molda o senso de responsabilidade de Peter. O MCU nunca o mostra em cena.",
+   "es": "El tío de Peter Parker, cuya pérdida define el sentido de responsabilidad de Peter. El MCU nunca lo muestra en pantalla."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1"
+  ],
+  "flags": [
+   "Spider-Man 2 vision and Spider-Man 3 flashbacks with Cliff Robertson come from established filmography; not re-checked online.",
+   "Across the Spider-Verse uses archival Robertson/Sheen footage; excluded. Your Friendly Neighborhood Spider-Man only references him."
+  ]
+ },
+ {
+  "id": "harry-osborn",
+  "name": {
+   "en": "Harry Osborn",
+   "pt": "Harry Osborn",
+   "es": "Harry Osborn"
+  },
+  "hero": {
+   "en": "Green Goblin",
+   "pt": "Duende Verde",
+   "es": "Duende Verde"
+  },
+  "group": "spider",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #31",
+   "year": 1965
+  },
+  "versions": [
+   {
+    "actor": "James Franco",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Dane DeHaan",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Zeno Robinson",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Harry of Your Friendly Neighborhood Spider-Man.",
+     "pt": "Harry de Seu Amigão da Vizinhança: Homem-Aranha.",
+     "es": "Harry de Tu amigable vecino Spider-Man."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Becomes the New Goblin.",
+     "pt": "Torna-se o Novo Duende.",
+     "es": "Se convierte en el Nuevo Duende."
+    }
+   },
+   {
+    "t": "the-amazing-spider-man-2",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Becomes this universe's Green Goblin.",
+     "pt": "Torna-se o Duende Verde deste universo.",
+     "es": "Se convierte en el Duende Verde de este universo."
+    }
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Norman Osborn's son and Peter Parker's close friend, whose family legacy pulls him toward the Goblin mantle.",
+   "pt": "Filho de Norman Osborn e amigo próximo de Peter Parker, cujo legado familiar o empurra para o manto do Duende.",
+   "es": "Hijo de Norman Osborn y amigo cercano de Peter Parker, cuyo legado familiar lo arrastra hacia el manto del Duende."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_2"
+  ],
+  "flags": [
+   "Codename: Spider-Man 3 calls him the 'New Goblin' (BR 'Novo Duende', LatAm 'Nuevo Duende'); hero field uses Green Goblin as in TASM2/comics."
+  ]
+ },
+ {
+  "id": "norman-osborn",
+  "name": {
+   "en": "Norman Osborn",
+   "pt": "Norman Osborn",
+   "es": "Norman Osborn"
+  },
+  "hero": {
+   "en": "Green Goblin",
+   "pt": "Duende Verde",
+   "es": "Duende Verde"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #14",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Willem Dafoe",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Chris Cooper",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jorma Taccone",
+    "earth": "1610",
+    "medium": "voice",
+    "note": {
+     "en": "Monstrous Green Goblin of Miles's world.",
+     "pt": "O monstruoso Duende Verde do mundo de Miles.",
+     "es": "El monstruoso Duende Verde del mundo de Miles."
+    }
+   },
+   {
+    "actor": "Colman Domingo",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Norman of Your Friendly Neighborhood Spider-Man.",
+     "pt": "Norman de Seu Amigão da Vizinhança: Homem-Aranha.",
+     "es": "Norman de Tu amigable vecino Spider-Man."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Hallucination seen by Harry.",
+     "pt": "Alucinação vista por Harry.",
+     "es": "Alucinación que ve Harry."
+    }
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Hallucination seen by Harry.",
+     "pt": "Alucinação vista por Harry.",
+     "es": "Alucinación que ve Harry."
+    }
+   },
+   {
+    "t": "the-amazing-spider-man-2",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 3,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The brilliant, ruthless head of Oscorp who becomes the Green Goblin, Spider-Man's arch-enemy. Willem Dafoe's version returns in No Way Home.",
+   "pt": "O brilhante e implacável chefe da Oscorp que se torna o Duende Verde, arqui-inimigo do Homem-Aranha. A versão de Willem Dafoe volta em Sem Volta para Casa.",
+   "es": "El brillante y despiadado jefe de Oscorp que se convierte en el Duende Verde, archienemigo de Spider-Man. La versión de Willem Dafoe regresa en Sin camino a casa."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1"
+  ],
+  "flags": [
+   "Into the Spider-Verse's Green Goblin is never named Norman on screen; Wikipedia's Spider-Man in film table lists him under Norman Osborn.",
+   "Dafoe's hallucination cameos in Spider-Man 2 and 3 are from established filmography, not re-checked online."
+  ]
+ },
+ {
+  "id": "otto-octavius",
+  "name": {
+   "en": "Otto Octavius",
+   "pt": "Otto Octavius",
+   "es": "Otto Octavius"
+  },
+  "hero": {
+   "en": "Doctor Octopus",
+   "pt": "Doutor Octopus",
+   "es": "Doctor Octopus"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #3",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Alfred Molina",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Kathryn Hahn",
+    "earth": "1610",
+    "medium": "voice",
+    "note": {
+     "en": "Olivia 'Liv' Octavius, a female Doctor Octopus.",
+     "pt": "Olivia 'Liv' Octavius, uma Doutora Octopus.",
+     "es": "Olivia 'Liv' Octavius, una Doctora Octopus."
+    }
+   },
+   {
+    "actor": "Hugh Dancy",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Otto of Your Friendly Neighborhood Spider-Man.",
+     "pt": "Otto de Seu Amigão da Vizinhança: Homem-Aranha.",
+     "es": "Otto de Tu amigable vecino Spider-Man."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A visionary scientist fused to four mechanical tentacles who becomes Doctor Octopus. Alfred Molina's version returns in No Way Home.",
+   "pt": "Um cientista visionário fundido a quatro tentáculos mecânicos que se torna o Doutor Octopus. A versão de Alfred Molina volta em Sem Volta para Casa.",
+   "es": "Un científico visionario fusionado con cuatro tentáculos mecánicos que se convierte en Doctor Octopus. La versión de Alfred Molina regresa en Sin camino a casa."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1"
+  ],
+  "flags": [
+   "Into the Spider-Verse's Doc Ock is Olivia Octavius, a different person; kept as a version of this page.",
+   "Across the Spider-Verse uses archival Molina footage; excluded."
+  ]
+ },
+ {
+  "id": "electro",
+  "name": {
+   "en": "Max Dillon",
+   "pt": "Max Dillon",
+   "es": "Max Dillon"
+  },
+  "hero": {
+   "en": "Electro",
+   "pt": "Electro",
+   "es": "Electro"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #9",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Jamie Foxx",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-amazing-spider-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Max Dillon, an overlooked Oscorp electrician transformed into a living power source. Jamie Foxx plays him in The Amazing Spider-Man 2 and No Way Home.",
+   "pt": "Max Dillon, um eletricista ignorado da Oscorp transformado em uma fonte viva de energia. Jamie Foxx o interpreta em O Espetacular Homem-Aranha 2 e Sem Volta para Casa.",
+   "es": "Max Dillon, un electricista ignorado de Oscorp convertido en una fuente viviente de energía. Jamie Foxx lo interpreta en El Sorprendente Hombre Araña 2 y Sin camino a casa."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+  ],
+  "flags": [
+   "Webb-universe Earth designation left null (unverified)."
+  ]
+ },
+ {
+  "id": "sandman",
+  "name": {
+   "en": "Flint Marko",
+   "pt": "Flint Marko",
+   "es": "Flint Marko"
+  },
+  "hero": {
+   "en": "Sandman",
+   "pt": "Homem-Areia",
+   "es": "Hombre de Arena"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #4",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Thomas Haden Church",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jack Huston",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "1930s Flint Marko in the Spider-Noir series.",
+     "pt": "Flint Marko dos anos 1930 na série Spider-Noir.",
+     "es": "Flint Marko de los años treinta en la serie Spider-Noir."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Voice only; human form uses Spider-Man 3 footage.",
+     "pt": "Só voz; forma humana usa cenas de Homem-Aranha 3.",
+     "es": "Solo voz; su forma humana usa escenas de El Hombre Araña 3."
+    }
+   },
+   {
+    "t": "spider-noir",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Flint Marko, a small-time criminal whose body turns into living sand. Thomas Haden Church played him for Sam Raimi, and Jack Huston plays a 1930s version in Spider-Noir.",
+   "pt": "Flint Marko, um criminoso comum cujo corpo vira areia viva. Thomas Haden Church o viveu nos filmes de Sam Raimi, e Jack Huston interpreta uma versão dos anos 1930 em Spider-Noir.",
+   "es": "Flint Marko, un delincuente menor cuyo cuerpo se convierte en arena viviente. Thomas Haden Church lo interpretó con Sam Raimi y Jack Huston da vida a una versión de los años treinta en Spider-Noir."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/Spider-Noir",
+   "https://comicbook.com/tv-shows/list/spider-noir-brings-8-marvel-characters-to-screen-in-a-very-different-way/"
+  ],
+  "flags": [
+   "Spider-Noir: Jack Huston as Flint Marko / Sandman is listed in Wikipedia's main cast but counted as 'reported' by our research; whether he shows sand powers is unclear."
+  ]
+ },
+ {
+  "id": "lizard",
+  "name": {
+   "en": "Curt Connors",
+   "pt": "Curt Connors",
+   "es": "Curt Connors"
+  },
+  "hero": {
+   "en": "Lizard",
+   "pt": "Lagarto",
+   "es": "Lagarto"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #6",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Rhys Ifans",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Dylan Baker",
+    "earth": "96283",
+    "medium": "live",
+    "note": {
+     "en": "Dr. Curt Connors; never becomes the Lizard.",
+     "pt": "Dr. Curt Connors; nunca vira o Lagarto.",
+     "es": "Dr. Curt Connors; nunca se convierte en el Lagarto."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-3",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "the-amazing-spider-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Voice only; human form uses archive footage.",
+     "pt": "Só voz; forma humana usa cenas de arquivo.",
+     "es": "Solo voz; su forma humana usa material de archivo."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Dr. Curt Connors, a one-armed scientist whose regeneration serum turns him into the reptilian Lizard.",
+   "pt": "Dr. Curt Connors, um cientista sem um braço cujo soro de regeneração o transforma no réptil Lagarto.",
+   "es": "El Dr. Curt Connors, un científico manco cuyo suero de regeneración lo convierte en el reptiliano Lagarto."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+  ],
+  "flags": [
+   "Dylan Baker's Spider-Man 2/3 appearances are from established filmography.",
+   "Wikipedia's Spider-Man in film table marks Connors as 'appeared' in the Spider-Verse films without detail; unverified, omitted."
+  ]
+ },
+ {
+  "id": "vulture",
+  "name": {
+   "en": "Adrian Toomes",
+   "pt": "Adrian Toomes",
+   "es": "Adrian Toomes"
+  },
+  "hero": {
+   "en": "Vulture",
+   "pt": "Abutre",
+   "es": "Buitre"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #2",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Michael Keaton",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jorma Taccone",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Renaissance-style Vulture from another universe.",
+     "pt": "Abutre renascentista de outro universo.",
+     "es": "Buitre de estilo renacentista de otro universo."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "morbius",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scenes; pulled into another universe.",
+     "pt": "Cenas no meio dos créditos; levado a outro universo.",
+     "es": "Escenas a mitad de créditos; llevado a otro universo."
+    }
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Adrian Toomes, a winged criminal. Michael Keaton's MCU version builds his flight suit from salvaged alien technology.",
+   "pt": "Adrian Toomes, um criminoso alado. A versão de Michael Keaton no MCU constrói seu traje de voo com tecnologia alienígena recuperada.",
+   "es": "Adrian Toomes, un criminal alado. La versión de Michael Keaton en el MCU construye su traje de vuelo con tecnología alienígena recuperada."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+  ],
+  "flags": [
+   "Across the Spider-Verse's Vulture is not clearly named Adrian Toomes on screen; Wikipedia's Spider-Man in film table lists Jorma Taccone under Toomes."
+  ]
+ },
+ {
+  "id": "mysterio",
+  "name": {
+   "en": "Quentin Beck",
+   "pt": "Quentin Beck",
+   "es": "Quentin Beck"
+  },
+  "hero": {
+   "en": "Mysterio",
+   "pt": "Mysterio",
+   "es": "Mysterio"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #13",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Jake Gyllenhaal",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-far-from-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Quentin Beck, a master of special effects and illusion, played by Jake Gyllenhaal in Spider-Man: Far From Home.",
+   "pt": "Quentin Beck, mestre dos efeitos especiais e da ilusão, vivido por Jake Gyllenhaal em Homem-Aranha: Longe de Casa.",
+   "es": "Quentin Beck, maestro de los efectos especiales y la ilusión, interpretado por Jake Gyllenhaal en Spider-Man: Lejos de casa."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+  ],
+  "flags": [
+   "No Way Home uses only archival Far From Home footage of Mysterio; excluded."
+  ]
+ },
+ {
+  "id": "j-jonah-jameson",
+  "name": {
+   "en": "J. Jonah Jameson",
+   "pt": "J. Jonah Jameson",
+   "es": "J. Jonah Jameson"
+  },
+  "hero": null,
+  "group": "spider",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "J. K. Simmons",
+    "earth": "96283",
+    "medium": "live",
+    "note": {
+     "en": "Daily Bugle editor in Raimi's films.",
+     "pt": "Editor do Clarim Diário nos filmes de Raimi.",
+     "es": "Editor del Daily Bugle en las películas de Raimi."
+    }
+   },
+   {
+    "actor": "J. K. Simmons",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "TheDailyBugle.net host in the MCU.",
+     "pt": "Apresentador do TheDailyBugle.net no MCU.",
+     "es": "Presentador de TheDailyBugle.net en el MCU."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-2002",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene.",
+     "pt": "Cena no meio dos créditos.",
+     "es": "Escena a mitad de créditos."
+    }
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The loud, Spider-Man-hating newsman of the Daily Bugle, played by J. K. Simmons in both Sam Raimi's films and the MCU.",
+   "pt": "O jornalista escandaloso do Clarim Diário que odeia o Homem-Aranha, vivido por J. K. Simmons nos filmes de Sam Raimi e no MCU.",
+   "es": "El escandaloso periodista del Daily Bugle que odia a Spider-Man, interpretado por J. K. Simmons en las películas de Sam Raimi y en el MCU."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe",
+   "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-cameos-every-surprise-actor-and-character-in-the-movie-revealed---spoilers-a229120"
+  ],
+  "flags": [
+   "Venom: Let There Be Carnage mid-credits reuses the Far From Home broadcast; treated as archive and excluded.",
+   "Wikipedia lists J. K. Simmons and an uncredited Adam Brown voicing Jameson in the Spider-Verse films; film/universe unverified, omitted.",
+   "Not in Spider-Man: Brand New Day (per cameo round-ups).",
+   "PT note uses 'Clarim Diário', the usual Brazilian name for the Daily Bugle."
+  ]
+ },
+ {
+  "id": "ned-leeds",
+  "name": {
+   "en": "Ned Leeds",
+   "pt": "Ned Leeds",
+   "es": "Ned Leeds"
+  },
+  "hero": null,
+  "group": "spider",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #18",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Jacob Batalon",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Peter Parker's best friend and self-declared 'guy in the chair' in the MCU, played by Jacob Batalon.",
+   "pt": "O melhor amigo de Peter Parker e autodeclarado 'cara da cadeira' no MCU, vivido por Jacob Batalon.",
+   "es": "El mejor amigo de Peter Parker y autoproclamado 'el tipo de la silla' en el MCU, interpretado por Jacob Batalon."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-cameos-every-surprise-actor-and-character-in-the-movie-revealed---spoilers-a229120"
+  ],
+  "flags": [
+   "Infinity War and Endgame cameos are from established filmography, not re-checked online."
+  ]
+ },
+ {
+  "id": "venom",
+  "name": {
+   "en": "Eddie Brock",
+   "pt": "Eddie Brock",
+   "es": "Eddie Brock"
+  },
+  "hero": {
+   "en": "Venom",
+   "pt": "Venom",
+   "es": "Venom"
+  },
+  "group": "sony",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #300",
+   "year": 1988
+  },
+  "versions": [
+   {
+    "actor": "Topher Grace",
+    "earth": "96283",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Tom Hardy",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "venom",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "venom-let-there-be-carnage",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits bar scene in the MCU.",
+     "pt": "Cena de bar no meio dos créditos, no MCU.",
+     "es": "Escena de bar a mitad de créditos, en el MCU."
+    }
+   },
+   {
+    "t": "venom-the-last-dance",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Journalist Eddie Brock, bonded to an alien symbiote. Topher Grace played him in Spider-Man 3, and Tom Hardy leads Sony's Venom trilogy.",
+   "pt": "O jornalista Eddie Brock, unido a um simbionte alienígena. Topher Grace o viveu em Homem-Aranha 3, e Tom Hardy protagoniza a trilogia Venom da Sony.",
+   "es": "El periodista Eddie Brock, unido a un simbionte alienígena. Topher Grace lo interpretó en El Hombre Araña 3 y Tom Hardy protagoniza la trilogía de Venom de Sony."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe",
+   "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home"
+  ],
+  "flags": [
+   "Debut: Eddie Brock is first glimpsed in Web of Spider-Man #18 (1986); ASM #300 (1988) is Venom's first full appearance.",
+   "No Way Home mid-credits: Wikipedia says Jon Watts directed it during that film's production (treated as new footage).",
+   "Tom Hardy's universe has no verified official Earth number; left null."
+  ]
+ },
+ {
+  "id": "carnage",
+  "name": {
+   "en": "Cletus Kasady",
+   "pt": "Cletus Kasady",
+   "es": "Cletus Kasady"
+  },
+  "hero": {
+   "en": "Carnage",
+   "pt": "Carnificina",
+   "es": "Carnage"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #361",
+   "year": 1992
+  },
+  "versions": [
+   {
+    "actor": "Woody Harrelson",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "venom",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene introducing Cletus Kasady.",
+     "pt": "Cena no meio dos créditos apresenta Cletus Kasady.",
+     "es": "Escena a mitad de créditos presenta a Cletus Kasady."
+    }
+   },
+   {
+    "t": "venom-let-there-be-carnage",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Serial killer Cletus Kasady, host of a violent red symbiote, played by Woody Harrelson.",
+   "pt": "O assassino em série Cletus Kasady, hospedeiro de um violento simbionte vermelho, vivido por Woody Harrelson.",
+   "es": "El asesino serial Cletus Kasady, huésped de un violento simbionte rojo, interpretado por Woody Harrelson."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+  ],
+  "flags": [
+   "Venom: The Last Dance shows Harrelson only in archival footage; excluded.",
+   "Debut: Kasady first appears in ASM #344 (1991); ASM #361 (1992) is his first appearance as Carnage."
+  ]
+ },
+ {
+  "id": "morbius",
+  "name": {
+   "en": "Michael Morbius",
+   "pt": "Michael Morbius",
+   "es": "Michael Morbius"
+  },
+  "hero": {
+   "en": "Morbius",
+   "pt": "Morbius",
+   "es": "Morbius"
+  },
+  "group": "sony",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #101",
+   "year": 1971
+  },
+  "versions": [
+   {
+    "actor": "Jared Leto",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "morbius",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Dr. Michael Morbius, a brilliant biochemist whose cure for a rare blood disease turns him into a living vampire.",
+   "pt": "Dr. Michael Morbius, um bioquímico brilhante cuja cura para uma rara doença do sangue o transforma em um vampiro vivo.",
+   "es": "El Dr. Michael Morbius, un brillante bioquímico cuya cura para una rara enfermedad de la sangre lo convierte en un vampiro viviente."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+  ],
+  "flags": []
+ },
+ {
+  "id": "madame-web",
+  "name": {
+   "en": "Cassandra Webb",
+   "pt": "Cassandra Webb",
+   "es": "Cassandra Webb"
+  },
+  "hero": {
+   "en": "Madame Web",
+   "pt": "Madame Teia",
+   "es": "Madame Web"
+  },
+  "group": "sony",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #210",
+   "year": 1980
+  },
+  "versions": [
+   {
+    "actor": "Dakota Johnson",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "madame-web",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Cassandra Webb, a New York paramedic who discovers she can see the future, played by Dakota Johnson.",
+   "pt": "Cassandra Webb, uma paramédica de Nova York que descobre que pode ver o futuro, vivida por Dakota Johnson.",
+   "es": "Cassandra Webb, una paramédica de Nueva York que descubre que puede ver el futuro, interpretada por Dakota Johnson."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+  ],
+  "flags": []
+ },
+ {
+  "id": "kraven",
+  "name": {
+   "en": "Sergei Kravinoff",
+   "pt": "Sergei Kravinoff",
+   "es": "Sergei Kravinoff"
+  },
+  "hero": {
+   "en": "Kraven the Hunter",
+   "pt": "Kraven, o Caçador",
+   "es": "Kraven el Cazador"
+  },
+  "group": "sony",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #15",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Aaron Taylor-Johnson",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "kraven-the-hunter",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Sergei Kravinoff, a ruthless big-game hunter with animal-like abilities, played by Aaron Taylor-Johnson.",
+   "pt": "Sergei Kravinoff, um implacável caçador de grandes animais com habilidades animalescas, vivido por Aaron Taylor-Johnson.",
+   "es": "Sergei Kravinoff, un implacable cazador de grandes presas con habilidades animales, interpretado por Aaron Taylor-Johnson."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+  ],
+  "flags": []
+ },
+ {
+  "id": "spider-noir",
+  "name": {
+   "en": "Peter Parker / Ben Reilly",
+   "pt": "Peter Parker / Ben Reilly",
+   "es": "Peter Parker / Ben Reilly"
+  },
+  "hero": {
+   "en": "Spider-Man Noir",
+   "pt": "Homem-Aranha Noir",
+   "es": "Spider-Man Noir"
+  },
+  "group": "sony",
+  "teams": [],
+  "debut": {
+   "issue": "Spider-Man: Noir #1",
+   "year": 2009
+  },
+  "versions": [
+   {
+    "actor": "Nicolas Cage",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Peter Parker of a black-and-white 1930s world.",
+     "pt": "Peter Parker de um mundo dos anos 1930 em preto e branco.",
+     "es": "Peter Parker de un mundo de 1930 en blanco y negro."
+    }
+   },
+   {
+    "actor": "Nicolas Cage",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Ben Reilly, a different-universe take on the character.",
+     "pt": "Ben Reilly, versão do personagem em outro universo.",
+     "es": "Ben Reilly, versión del personaje en otro universo."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Non-speaking cameo.",
+     "pt": "Participação sem falas.",
+     "es": "Cameo sin diálogos."
+    }
+   },
+   {
+    "t": "spider-noir",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A hard-boiled Spider-Man from a black-and-white 1930s world, voiced by Nicolas Cage in the Spider-Verse films. Cage also plays a live-action take, private eye Ben Reilly, in the 2026 series Spider-Noir.",
+   "pt": "Um Homem-Aranha durão de um mundo dos anos 1930 em preto e branco, dublado por Nicolas Cage nos filmes do Aranhaverso. Cage também vive uma versão live-action, o detetive Ben Reilly, na série Spider-Noir (2026).",
+   "es": "Un Spider-Man duro de un mundo de los años treinta en blanco y negro, con la voz de Nicolas Cage en las películas del Spider-Verso. Cage también interpreta una versión de acción real, el detective Ben Reilly, en la serie Spider-Noir (2026)."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_Noir",
+   "https://en.wikipedia.org/wiki/Spider-Noir",
+   "https://www.gamesradar.com/entertainment/marvel-tv-shows/spider-noir-showrunner-says-the-goal-is-to-make-a-version-of-spider-man-that-no-one-had-seen-before-clarifying-its-the-same-character-different-universe-from-the-spider-verse-variant/",
+   "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+  ],
+  "flags": [
+   "Series link: showrunner Oren Uziel told Empire (Mar 2026) 'Same character, different universe' and 'not a continuation of Into the Spider-Verse'; Sony TV called it 'a reimagining'. Kept as a version, though it is not the same person (Peter Parker vs. Ben Reilly).",
+   "Name field combines Peter Parker (animated) and Ben Reilly (series); Earth designations not stated on screen, left null."
+  ]
+ },
+ {
+  "id": "miguel-ohara",
+  "name": {
+   "en": "Miguel O'Hara",
+   "pt": "Miguel O'Hara",
+   "es": "Miguel O'Hara"
+  },
+  "hero": {
+   "en": "Spider-Man 2099",
+   "pt": "Homem-Aranha 2099",
+   "es": "Spider-Man 2099"
+  },
+  "group": "spiderverse",
+  "teams": [
+   "Spider-Society"
+  ],
+  "debut": {
+   "issue": "The Amazing Spider-Man #365",
+   "year": 1992
+  },
+  "versions": [
+   {
+    "actor": "Oscar Isaac",
+    "earth": "928",
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Post-credits scene.",
+     "pt": "Cena pós-créditos.",
+     "es": "Escena poscréditos."
+    }
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Spider-Man 2099 from Nueva York (Earth-928), the intense leader of the Spider-Society, voiced by Oscar Isaac.",
+   "pt": "O Homem-Aranha 2099 de Nueva York (Terra-928), o intenso líder da Sociedade Aranha, dublado por Oscar Isaac.",
+   "es": "Spider-Man 2099 de Nueva York (Tierra-928), el intenso líder de la Sociedad Araña, con la voz de Oscar Isaac."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film"
+  ],
+  "flags": [
+   "Team name translations ('Sociedade Aranha' / 'Sociedad Araña') in the blurb not checked against the dubs."
+  ]
+ },
+ {
+  "id": "scorpion",
+  "name": {
+   "en": "Mac Gargan",
+   "pt": "Mac Gargan",
+   "es": "Mac Gargan"
+  },
+  "hero": {
+   "en": "Scorpion",
+   "pt": "Escorpião",
+   "es": "Escorpión"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Amazing Spider-Man #20",
+   "year": 1965
+  },
+  "versions": [
+   {
+    "actor": "Michael Mando",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Joaquín Cosío",
+    "earth": "1610",
+    "medium": "voice",
+    "note": null
+   },
+   {
+    "actor": "Jonathan Medina",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Mac Gargan of Your Friendly Neighborhood Spider-Man.",
+     "pt": "Mac Gargan de Seu Amigão da Vizinhança: Homem-Aranha.",
+     "es": "Mac Gargan de Tu amigable vecino Spider-Man."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "As Mac Gargan, before becoming the Scorpion.",
+     "pt": "Como Mac Gargan, antes de virar o Escorpião.",
+     "es": "Como Mac Gargan, antes de ser el Escorpión."
+    }
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Finally suited up as the Scorpion.",
+     "pt": "Finalmente com o traje de Escorpião.",
+     "es": "Por fin con el traje del Escorpión."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Mac Gargan, a criminal who becomes the Scorpion. Michael Mando introduced him in Homecoming and suits up in Brand New Day.",
+   "pt": "Mac Gargan, um criminoso que se torna o Escorpião. Michael Mando o apresentou em De Volta ao Lar e veste o traje em Um Novo Dia.",
+   "es": "Mac Gargan, un criminal que se convierte en el Escorpión. Michael Mando lo presentó en De regreso a casa y se pone el traje en Un nuevo día."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film",
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://www.gamesradar.com/entertainment/marvel-movies/spider-man-brand-new-day-easter-eggs-cameos/",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1"
+  ],
+  "flags": [
+   "Debut: Gargan first appears in ASM #19 (1964); ASM #20 (1965) is his first appearance as the Scorpion.",
+   "Role size in Your Friendly Neighborhood Spider-Man not verified."
+  ]
+ },
+ {
+  "id": "aaron-davis",
+  "name": {
+   "en": "Aaron Davis",
+   "pt": "Aaron Davis",
+   "es": "Aaron Davis"
+  },
+  "hero": {
+   "en": "Prowler",
+   "pt": "Gatuno",
+   "es": "Merodeador"
+  },
+  "group": "spiderverse",
+  "teams": [],
+  "debut": {
+   "issue": "Ultimate Comics: Spider-Man #1",
+   "year": 2011
+  },
+  "versions": [
+   {
+    "actor": "Donald Glover",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Mahershala Ali",
+    "earth": "1610",
+    "medium": "voice",
+    "note": {
+     "en": "Miles's uncle in Into the Spider-Verse.",
+     "pt": "Tio de Miles em Homem-Aranha no Aranhaverso.",
+     "es": "Tío de Miles en Spider-Man: Un nuevo universo."
+    }
+   },
+   {
+    "actor": "Donald Glover",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Live-action Prowler cameo inside an animated film.",
+     "pt": "Gatuno em live-action dentro de uma animação.",
+     "es": "Merodeador en acción real dentro de una animación."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-into-the-spider-verse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-across-the-spider-verse",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Miles Morales's uncle, whose alter ego is the Prowler. Donald Glover plays him in live action, and Mahershala Ali voices him in Into the Spider-Verse.",
+   "pt": "Tio de Miles Morales, cujo alter ego é o Gatuno. Donald Glover o interpreta em live-action, e Mahershala Ali o dubla em Homem-Aranha no Aranhaverso.",
+   "es": "Tío de Miles Morales, cuyo alter ego es el Merodeador. Donald Glover lo interpreta en acción real y Mahershala Ali le da voz en Spider-Man: Un nuevo universo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man_in_film"
+  ],
+  "flags": [
+   "Whether Across the Spider-Verse's live-action Prowler is the Homecoming Aaron is not officially stated; kept as a separate version, Earth null.",
+   "Hero names PT 'Gatuno' / ES 'Merodeador' follow comics usage; dubs not verified.",
+   "Wikipedia lists an archival SSU appearance; excluded."
+  ]
+ },
+ {
+  "id": "logan",
+  "name": {
+   "en": "Logan",
+   "pt": "Logan",
+   "es": "Logan"
+  },
+  "hero": {
+   "en": "Wolverine",
+   "pt": "Wolverine",
+   "es": "Wolverine"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The Incredible Hulk #180",
+   "year": 1974
+  },
+  "versions": [
+   {
+    "actor": "Hugh Jackman",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Hugh Jackman",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Wolverine variant from another universe in Deadpool & Wolverine.",
+     "pt": "Variante de Wolverine de outro universo em Deadpool & Wolverine.",
+     "es": "Variante de Wolverine de otro universo en Deadpool & Wolverine."
+    }
+   },
+   {
+    "actor": "Henry Cavill",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Brief Wolverine variant cameo.",
+     "pt": "Breve participação como variante de Wolverine.",
+     "es": "Breve cameo como variante de Wolverine."
+    }
+   },
+   {
+    "actor": "Cal Dodd",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97, reprising his 1990s role.",
+     "pt": "X-Men '97, retomando seu papel dos anos 1990.",
+     "es": "X-Men '97, retomando su papel de los noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Young James played by Troye Sivan.",
+     "pt": "James criança vivido por Troye Sivan.",
+     "es": "James de niño interpretado por Troye Sivan."
+    }
+   },
+   {
+    "t": "x-men-first-class",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Bar cameo turning down Charles and Erik.",
+     "pt": "Ponta no bar recusando Charles e Erik.",
+     "es": "Cameo en un bar rechazando a Charles y Erik."
+    }
+   },
+   {
+    "t": "the-wolverine",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "As the Weapon X experiment.",
+     "pt": "Como o experimento Arma X.",
+     "es": "Como el experimento Arma X."
+    }
+   },
+   {
+    "t": "logan",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Writing credit and D23 tease, but not announced by Marvel.",
+    "pt": "Crédito de roteiro e provocação na D23, mas sem anúncio da Marvel.",
+    "es": "Crédito de guion y guiño en D23, pero sin anuncio de Marvel."
+   },
+   "source": "https://www.joblo.com/?p=956375"
+  },
+  "blurb": {
+   "en": "A near-indestructible mutant with a healing factor and adamantium claws. Hugh Jackman played him for over two decades, from X-Men (2000) to Deadpool & Wolverine.",
+   "pt": "Um mutante quase indestrutível, com fator de cura e garras de adamantium. Hugh Jackman o interpretou por mais de duas décadas, de X-Men (2000) a Deadpool & Wolverine.",
+   "es": "Un mutante casi indestructible con factor de curación y garras de adamantium. Hugh Jackman lo interpretó durante más de dos décadas, de X-Men (2000) a Deadpool & Wolverine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday",
+   "https://www.joblo.com/?p=956375",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "Deadpool 2 shows Jackman only through archival X-Men Origins footage; excluded.",
+   "Doomsday: coordinator classes Jackman as rumor/none; EW/Variety (Nov 2026) did report his WGA 'additional literary material' credit. Switch to 'reported' if the site counts that.",
+   "Debut: Incredible Hulk #180 is a last-panel cameo; #181 (1974) is the first full appearance.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "charles-xavier",
+  "name": {
+   "en": "Charles Xavier",
+   "pt": "Charles Xavier",
+   "es": "Charles Xavier"
+  },
+  "hero": {
+   "en": "Professor X",
+   "pt": "Professor X",
+   "es": "Profesor X"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men",
+   "Illuminati"
+  ],
+  "debut": {
+   "issue": "The X-Men #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Patrick Stewart",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "James McAvoy",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Charles in the prequel films.",
+     "pt": "Charles jovem nos filmes prelúdio.",
+     "es": "Charles joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Patrick Stewart",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Earth-838 Charles, member of the Illuminati.",
+     "pt": "Charles da Terra-838, membro dos Illuminati.",
+     "es": "Charles de la Tierra-838, miembro de los Illuminati."
+    }
+   },
+   {
+    "actor": "Ross Marquand",
+    "earth": null,
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Digitally de-aged cameo.",
+     "pt": "Participação rejuvenescida digitalmente.",
+     "es": "Cameo rejuvenecido digitalmente."
+    }
+   },
+   {
+    "t": "x-men-first-class",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-wolverine",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene with Magneto.",
+     "pt": "Cena no meio dos créditos com Magneto.",
+     "es": "Escena a mitad de créditos con Magneto."
+    }
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "logan",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Brief X-Mansion cameo.",
+     "pt": "Breve aparição na Mansão X.",
+     "es": "Breve cameo en la Mansión X."
+    }
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Patrick Stewart announced March 26, 2025; the actor died in October 2026.",
+    "pt": "Patrick Stewart anunciado em 26/03/2025; o ator faleceu em outubro de 2026.",
+    "es": "Patrick Stewart anunciado el 26/03/2025; el actor falleció en octubre de 2026."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "The world's most powerful telepath and founder of the X-Men, played by Patrick Stewart and, in his younger years, by James McAvoy.",
+   "pt": "O telepata mais poderoso do mundo e fundador dos X-Men, vivido por Patrick Stewart e, na juventude, por James McAvoy.",
+   "es": "El telépata más poderoso del mundo y fundador de los X-Men, interpretado por Patrick Stewart y, en su juventud, por James McAvoy."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "Patrick Stewart's death (Oct 28, 2026) is per coordinator/AP; not independently checked here.",
+   "Christopher Abbott is listed as the MCU's Xavier for X-Men (2028), a future title; not included.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "magneto",
+  "name": {
+   "en": "Erik Lehnsherr",
+   "pt": "Erik Lehnsherr",
+   "es": "Erik Lehnsherr"
+  },
+  "hero": {
+   "en": "Magneto",
+   "pt": "Magneto",
+   "es": "Magneto"
+  },
+  "group": "xmen",
+  "teams": [
+   "Brotherhood of Mutants",
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Ian McKellen",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Michael Fassbender",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Erik in the prequel films.",
+     "pt": "Erik jovem nos filmes prelúdio.",
+     "es": "Erik joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Matthew Waterson",
+    "earth": null,
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Young Erik played by Brett Morris.",
+     "pt": "Erik criança vivido por Brett Morris.",
+     "es": "Erik de niño interpretado por Brett Morris."
+    }
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-first-class",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Young Erik played by Bill Milner.",
+     "pt": "Erik criança vivido por Bill Milner.",
+     "es": "Erik de niño interpretado por Bill Milner."
+    }
+   },
+   {
+    "t": "the-wolverine",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene with Charles Xavier.",
+     "pt": "Cena no meio dos créditos com Charles Xavier.",
+     "es": "Escena a mitad de créditos con Charles Xavier."
+    }
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Ian McKellen announced in the March 26, 2025 cast livestream.",
+    "pt": "Ian McKellen anunciado na live do elenco de 26/03/2025.",
+    "es": "Ian McKellen anunciado en la transmisión del elenco del 26/03/2025."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Erik Lehnsherr, a Holocaust survivor who controls magnetism and fights for mutantkind, often against the X-Men. Ian McKellen and Michael Fassbender share the role.",
+   "pt": "Erik Lehnsherr, sobrevivente do Holocausto que controla o magnetismo e luta pelos mutantes, muitas vezes contra os X-Men. Ian McKellen e Michael Fassbender dividem o papel.",
+   "es": "Erik Lehnsherr, sobreviviente del Holocausto que controla el magnetismo y lucha por los mutantes, a menudo contra los X-Men. Ian McKellen y Michael Fassbender comparten el papel."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday"
+  ],
+  "flags": [
+   "Child actors Brett Morris (X-Men) and Bill Milner (First Class) recorded in notes, not as separate versions.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "jean-grey",
+  "name": {
+   "en": "Jean Grey",
+   "pt": "Jean Grey",
+   "es": "Jean Grey"
+  },
+  "hero": {
+   "en": "Phoenix",
+   "pt": "Fênix",
+   "es": "Fénix"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Famke Janssen",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Sophie Turner",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Jean in the prequel films.",
+     "pt": "Jean jovem nos filmes prelúdio.",
+     "es": "Jean joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Jennifer Hale",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Also voices her clone, Madelyne Pryor.",
+     "pt": "Também dubla o clone Madelyne Pryor.",
+     "es": "También da voz a su clon, Madelyne Pryor."
+    }
+   },
+   {
+    "actor": "Sadie Sink",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "New MCU Jean Grey, a young telepath.",
+     "pt": "Nova Jean Grey do MCU, uma jovem telepata.",
+     "es": "Nueva Jean Grey del MCU, una joven telépata."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "As the Phoenix; young Jean by Haley Ramm.",
+     "pt": "Como Fênix; Jean jovem vivida por Haley Ramm.",
+     "es": "Como Fénix; Jean joven interpretada por Haley Ramm."
+    }
+   },
+   {
+    "t": "the-wolverine",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Appears in Logan's dreams.",
+     "pt": "Aparece nos sonhos de Logan.",
+     "es": "Aparece en los sueños de Logan."
+    }
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 3,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A powerful telepath and telekinetic linked to the cosmic Phoenix Force. Sadie Sink introduces a new MCU Jean Grey in Spider-Man: Brand New Day.",
+   "pt": "Uma poderosa telepata e telecinética ligada à cósmica Força Fênix. Sadie Sink apresenta uma nova Jean Grey do MCU em Homem-Aranha: Um Novo Dia.",
+   "es": "Una poderosa telépata y telequinética ligada a la cósmica Fuerza Fénix. Sadie Sink presenta una nueva Jean Grey del MCU en Spider-Man: Un nuevo día."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-says-sadie-sinks-jean-grey-has-immense-significance-in-the-marvel-universe-and-will-play-a-key-role-in-the-future-of-the-mcu/"
+  ],
+  "flags": [
+   "Sadie Sink's role was kept secret until release; identified as Jean Grey by Wikipedia and EW/Variety coverage (Aug 2026), not a Famke Janssen variant.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "cyclops",
+  "name": {
+   "en": "Scott Summers",
+   "pt": "Scott Summers",
+   "es": "Scott Summers"
+  },
+  "hero": {
+   "en": "Cyclops",
+   "pt": "Ciclope",
+   "es": "Cíclope"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "James Marsden",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Tim Pocock",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Teenage Scott in X-Men Origins: Wolverine.",
+     "pt": "Scott adolescente em X-Men Origens: Wolverine.",
+     "es": "Scott adolescente en X-Men orígenes: Wolverine."
+    }
+   },
+   {
+    "actor": "Tye Sheridan",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Scott in the prequel films.",
+     "pt": "Scott jovem nos filmes prelúdio.",
+     "es": "Scott joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Ray Chase",
+    "earth": null,
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Brief X-Mansion cameo.",
+     "pt": "Breve aparição na Mansão X.",
+     "es": "Breve cameo en la Mansión X."
+    }
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "James Marsden announced in the March 26, 2025 cast livestream.",
+    "pt": "James Marsden anunciado na live do elenco de 26/03/2025.",
+    "es": "James Marsden anunciado en la transmisión del elenco del 26/03/2025."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Scott Summers, the X-Men's field leader, who fires powerful optic blasts and must always wear a ruby visor.",
+   "pt": "Scott Summers, líder de campo dos X-Men, que dispara poderosas rajadas ópticas e precisa sempre usar um visor de rubi.",
+   "es": "Scott Summers, líder de campo de los X-Men, que dispara potentes ráfagas ópticas y siempre debe usar un visor de rubí."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday",
+   "https://thenerdsofcolor.org/2026/11/23/breaking-down-the-final-avengers-doomsday-trailer/",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "Kit Connor is listed as the MCU's Scott Summers for X-Men (2028), a future title; not included.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "storm",
+  "name": {
+   "en": "Ororo Munroe",
+   "pt": "Ororo Munroe",
+   "es": "Ororo Munroe"
+  },
+  "hero": {
+   "en": "Storm",
+   "pt": "Tempestade",
+   "es": "Tormenta"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "Giant-Size X-Men #1",
+   "year": 1975
+  },
+  "versions": [
+   {
+    "actor": "Halle Berry",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Alexandra Shipp",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Ororo in the prequel films.",
+     "pt": "Ororo jovem nos filmes prelúdio.",
+     "es": "Ororo joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Alison Sealy-Smith",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97, reprising her 1990s role.",
+     "pt": "X-Men '97, retomando seu papel dos anos 1990.",
+     "es": "X-Men '97, retomando su papel de los noventa."
+    }
+   },
+   {
+    "actor": "Alison Sealy-Smith",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Alternate MCU Storm in What If...? season 3.",
+     "pt": "Tempestade alternativa do MCU na 3ª temporada de What If...?",
+     "es": "Tormenta alternativa del MCU en la temporada 3 de ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Brief X-Mansion cameo.",
+     "pt": "Breve aparição na Mansão X.",
+     "es": "Breve cameo en la Mansión X."
+    }
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 3,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Ororo Munroe, an X-Man who commands the weather. Halle Berry and Alexandra Shipp played her in live action; Alison Sealy-Smith voices her in animation.",
+   "pt": "Ororo Munroe, uma X-Men que comanda o clima. Halle Berry e Alexandra Shipp a viveram em live-action; Alison Sealy-Smith a dubla nas animações.",
+   "es": "Ororo Munroe, una X-Men que domina el clima. Halle Berry y Alexandra Shipp la interpretaron en acción real; Alison Sealy-Smith le da voz en animación."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://thewrap.com/what-if-season-3-voice-cast-characters-episode-list"
+  ],
+  "flags": [
+   "What If...? season 3 Storm (episodes 7–8 per TheWrap's guide) is an MCU variant per Wikipedia; role size estimated.",
+   "Wikipedia lists Maya Boyd as the MCU's Storm for X-Men (2028), a future title; not included.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "mystique",
+  "name": {
+   "en": "Raven Darkhölme",
+   "pt": "Raven Darkhölme",
+   "es": "Raven Darkhölme"
+  },
+  "hero": {
+   "en": "Mystique",
+   "pt": "Mística",
+   "es": "Mística"
+  },
+  "group": "xmen",
+  "teams": [
+   "Brotherhood of Mutants",
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "Ms. Marvel #16",
+   "year": 1978
+  },
+  "versions": [
+   {
+    "actor": "Rebecca Romijn",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jennifer Lawrence",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Raven in the prequel films.",
+     "pt": "Raven jovem nos filmes prelúdio.",
+     "es": "Raven joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Randall Carpenter",
+    "earth": null,
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-first-class",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Brief cameo as an older Mystique.",
+     "pt": "Breve participação como Mística mais velha.",
+     "es": "Breve cameo como una Mística mayor."
+    }
+   },
+   {
+    "t": "x-men-first-class",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Rebecca Romijn announced in the March 26, 2025 cast livestream.",
+    "pt": "Rebecca Romijn anunciado na live do elenco de 26/03/2025.",
+    "es": "Rebecca Romijn anunciado en la transmisión del elenco del 26/03/2025."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Raven Darkhölme, a blue-skinned shapeshifter who can imitate anyone. Rebecca Romijn and Jennifer Lawrence share the role.",
+   "pt": "Raven Darkhölme, uma metamorfa de pele azul capaz de imitar qualquer pessoa. Rebecca Romijn e Jennifer Lawrence dividem o papel.",
+   "es": "Raven Darkhölme, una cambiaformas de piel azul que puede imitar a cualquiera. Rebecca Romijn y Jennifer Lawrence comparten el papel."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://thenerdsofcolor.org/2026/11/23/breaking-down-the-final-avengers-doomsday-trailer/"
+  ],
+  "flags": [
+   "X-Men '97: Randall Carpenter credited as Mystique; season and role size not verified.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "beast",
+  "name": {
+   "en": "Hank McCoy",
+   "pt": "Hank McCoy",
+   "es": "Hank McCoy"
+  },
+  "hero": {
+   "en": "Beast",
+   "pt": "Fera",
+   "es": "Bestia"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Kelsey Grammer",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Nicholas Hoult",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Hank in the prequel films.",
+     "pt": "Hank jovem nos filmes prelúdio.",
+     "es": "Hank joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Steve Bacic",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Human-form Dr. Hank McCoy seen on TV.",
+     "pt": "Dr. Hank McCoy em forma humana, visto na TV.",
+     "es": "Dr. Hank McCoy en forma humana, visto en TV."
+    }
+   },
+   {
+    "actor": "Kelsey Grammer",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Beast of another universe, glimpsed in The Marvels.",
+     "pt": "Fera de outro universo, visto em As Marvels.",
+     "es": "Bestia de otro universo, visto en The Marvels."
+    }
+   },
+   {
+    "actor": "George Buza",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97, reprising his 1990s role.",
+     "pt": "X-Men '97, retomando seu papel dos anos 1990.",
+     "es": "X-Men '97, retomando su papel de los noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x2",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-first-class",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Brief X-Mansion cameo.",
+     "pt": "Breve aparição na Mansão X.",
+     "es": "Breve cameo en la Mansión X."
+    }
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-marvels",
+    "v": 3,
+    "role": "post",
+    "note": {
+     "en": "Post-credits scene.",
+     "pt": "Cena pós-créditos.",
+     "es": "Escena poscréditos."
+    }
+   },
+   {
+    "t": "x-men-97",
+    "v": 4,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Kelsey Grammer announced in the March 26, 2025 cast livestream.",
+    "pt": "Kelsey Grammer anunciado na live do elenco de 26/03/2025.",
+    "es": "Kelsey Grammer anunciado en la transmisión del elenco del 26/03/2025."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Dr. Hank McCoy, a genius scientist with blue fur and great strength. Kelsey Grammer's Beast also surfaced in the MCU in The Marvels.",
+   "pt": "Dr. Hank McCoy, um cientista genial de pelo azul e grande força. O Fera de Kelsey Grammer também apareceu no MCU em As Marvels.",
+   "es": "El Dr. Hank McCoy, un científico genial de pelaje azul y gran fuerza. La Bestia de Kelsey Grammer también apareció en el MCU en The Marvels."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday"
+  ],
+  "flags": [
+   "X2: Steve Bacic's human-form Hank McCoy TV cameo is from memory; not verified online.",
+   "The Marvels' post-credits universe has no official Earth number; left null.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "nightcrawler",
+  "name": {
+   "en": "Kurt Wagner",
+   "pt": "Kurt Wagner",
+   "es": "Kurt Wagner"
+  },
+  "hero": {
+   "en": "Nightcrawler",
+   "pt": "Noturno",
+   "es": "Rondador Nocturno"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "Giant-Size X-Men #1",
+   "year": 1975
+  },
+  "versions": [
+   {
+    "actor": "Alan Cumming",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Kodi Smit-McPhee",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Kurt in the prequel films.",
+     "pt": "Kurt jovem nos filmes prelúdio.",
+     "es": "Kurt joven en las precuelas."
+    }
+   },
+   {
+    "actor": "Adrian Hough",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97, reprising his 1990s role.",
+     "pt": "X-Men '97, retomando seu papel dos anos 1990.",
+     "es": "X-Men '97, retomando su papel de los noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Brief X-Mansion cameo.",
+     "pt": "Breve aparição na Mansão X.",
+     "es": "Breve cameo en la Mansión X."
+    }
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Alan Cumming announced in the March 26, 2025 cast livestream.",
+    "pt": "Alan Cumming anunciado na live do elenco de 26/03/2025.",
+    "es": "Alan Cumming anunciado en la transmisión del elenco del 26/03/2025."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Kurt Wagner, a devout, blue-skinned mutant who teleports in a puff of smoke.",
+   "pt": "Kurt Wagner, um mutante devoto de pele azul que se teletransporta numa nuvem de fumaça.",
+   "es": "Kurt Wagner, un mutante devoto de piel azul que se teletransporta en una nube de humo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday",
+   "https://thenerdsofcolor.org/2026/11/23/breaking-down-the-final-avengers-doomsday-trailer/",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "rogue",
+  "name": {
+   "en": "Anna Marie",
+   "pt": "Anna Marie",
+   "es": "Anna Marie"
+  },
+  "hero": {
+   "en": "Rogue",
+   "pt": "Vampira",
+   "es": "Pícara"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "Avengers Annual #10",
+   "year": 1981
+  },
+  "versions": [
+   {
+    "actor": "Anna Paquin",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Lenore Zann",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97, reprising her 1990s role.",
+     "pt": "X-Men '97, retomando seu papel dos anos 1990.",
+     "es": "X-Men '97, retomando su papel de los noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Brief; larger role in The Rogue Cut.",
+     "pt": "Breve; papel maior na versão Rogue Cut.",
+     "es": "Breve; papel mayor en la versión Rogue Cut."
+    }
+   },
+   {
+    "t": "x-men-97",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A young mutant whose touch absorbs other people's life force, memories and powers, making closeness dangerous.",
+   "pt": "Uma jovem mutante cujo toque absorve a energia vital, as memórias e os poderes dos outros, tornando o contato perigoso.",
+   "es": "Una joven mutante cuyo toque absorbe la energía vital, los recuerdos y los poderes de otros, lo que vuelve peligroso el contacto."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://marvel.com/articles/tv-shows/x-men-97-season-2-trailer-july-1-2026-release-date-disney-plus"
+  ],
+  "flags": [
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "iceman",
+  "name": {
+   "en": "Bobby Drake",
+   "pt": "Bobby Drake",
+   "es": "Bobby Drake"
+  },
+  "hero": {
+   "en": "Iceman",
+   "pt": "Homem de Gelo",
+   "es": "Hombre de Hielo"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Shawn Ashmore",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Bobby Drake, a student at Xavier's school who can create and control ice, played by Shawn Ashmore.",
+   "pt": "Bobby Drake, aluno da escola de Xavier capaz de criar e controlar gelo, vivido por Shawn Ashmore.",
+   "es": "Bobby Drake, alumno de la escuela de Xavier capaz de crear y controlar hielo, interpretado por Shawn Ashmore."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "Not listed in X-Men '97's cast on Wikipedia; no animated version added.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "kitty-pryde",
+  "name": {
+   "en": "Kitty Pryde",
+   "pt": "Kitty Pryde",
+   "es": "Kitty Pryde"
+  },
+  "hero": {
+   "en": "Shadowcat",
+   "pt": "Lince Negra",
+   "es": "Gata Sombra"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #129",
+   "year": 1980
+  },
+  "versions": [
+   {
+    "actor": "Sumela Kay",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Katie Stuart",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Elliot Page",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Credited as Ellen Page in both films.",
+     "pt": "Creditado como Ellen Page nos dois filmes.",
+     "es": "Acreditado como Ellen Page en ambas películas."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A young X-Man who can phase through solid matter. In Days of Future Past she sends Logan's mind back in time.",
+   "pt": "Uma jovem X-Men capaz de atravessar matéria sólida. Em Dias de um Futuro Esquecido, ela envia a mente de Logan ao passado.",
+   "es": "Una joven X-Men capaz de atravesar la materia sólida. En Días del futuro pasado envía la mente de Logan al pasado."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand"
+  ],
+  "flags": [
+   "Codename Shadowcat is never used on screen; ES 'Gata Sombra' is the Spain/comics form, LatAm usage unverified.",
+   "Sumela Kay (X-Men) and Katie Stuart (X2) cameos are from memory.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "colossus",
+  "name": {
+   "en": "Piotr Rasputin",
+   "pt": "Piotr Rasputin",
+   "es": "Piotr Rasputin"
+  },
+  "hero": {
+   "en": "Colossus",
+   "pt": "Colossus",
+   "es": "Coloso"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "Giant-Size X-Men #1",
+   "year": 1975
+  },
+  "versions": [
+   {
+    "actor": "Donald MacKinnon",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Background cameo at Xavier's school.",
+     "pt": "Ponta ao fundo na escola de Xavier.",
+     "es": "Cameo de fondo en la escuela de Xavier."
+    }
+   },
+   {
+    "actor": "Daniel Cudmore",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Stefan Kapičić",
+    "earth": "10005",
+    "medium": "voice",
+    "note": {
+     "en": "Voice of the CGI Colossus in live-action films.",
+     "pt": "Voz do Colossus em CGI nos filmes live-action.",
+     "es": "Voz del Coloso en CGI en películas de acción real."
+    }
+   },
+   {
+    "actor": "Robert Cait",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97, reprising his 1990s role.",
+     "pt": "X-Men '97, retomando seu papel dos anos 1990.",
+     "es": "X-Men '97, retomando su papel de los noventa."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Piotr Rasputin, a gentle Russian mutant who turns his body into organic steel. In the Deadpool films he keeps trying to make Wade an X-Man.",
+   "pt": "Piotr Rasputin, um gentil mutante russo que transforma o corpo em aço orgânico. Nos filmes do Deadpool, ele insiste em fazer de Wade um X-Men.",
+   "es": "Piotr Rasputin, un amable mutante ruso que convierte su cuerpo en acero orgánico. En las películas de Deadpool insiste en convertir a Wade en un X-Men."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "X-Men (2000) background cameo by Donald MacKinnon is from memory; not verified online.",
+   "Deadpool films: Kapičić voices; the body/motion capture is by other performers.",
+   "Deadpool & Wolverine appearance confirmed by Wikipedia's MCU characters list (Kapičić, voice); size of role from memory.",
+   "X-Men '97: Robert Cait credited; role size estimated.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "william-stryker",
+  "name": {
+   "en": "William Stryker",
+   "pt": "William Stryker",
+   "es": "William Stryker"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "Marvel Graphic Novel #5",
+   "year": 1982
+  },
+  "versions": [
+   {
+    "actor": "Brian Cox",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Danny Huston",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Josh Helman",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Young Stryker in the 1970s and 1980s.",
+     "pt": "Stryker jovem nos anos 1970 e 1980.",
+     "es": "Stryker joven en los años setenta y ochenta."
+    }
+   },
+   {
+    "actor": "J. P. Karliak",
+    "earth": null,
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A military scientist obsessed with controlling mutants and the man behind the Weapon X program.",
+   "pt": "Um cientista militar obcecado em controlar mutantes e o homem por trás do programa Arma X.",
+   "es": "Un científico militar obsesionado con controlar a los mutantes y el hombre detrás del programa Arma X."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "Debut is the graphic novel X-Men: God Loves, Man Kills (Marvel Graphic Novel #5, 1982).",
+   "X-Men '97: J. P. Karliak credited as Stryker; season and role size not verified.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "sabretooth",
+  "name": {
+   "en": "Victor Creed",
+   "pt": "Victor Creed",
+   "es": "Victor Creed"
+  },
+  "hero": {
+   "en": "Sabretooth",
+   "pt": "Dentes-de-Sabre",
+   "es": "Dientes de Sable"
+  },
+  "group": "villain",
+  "teams": [
+   "Brotherhood of Mutants"
+  ],
+  "debut": {
+   "issue": "Iron Fist #14",
+   "year": 1977
+  },
+  "versions": [
+   {
+    "actor": "Tyler Mane",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Liev Schreiber",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Victor Creed, Logan's half-brother.",
+     "pt": "Victor Creed, meio-irmão de Logan.",
+     "es": "Victor Creed, medio hermano de Logan."
+    }
+   },
+   {
+    "actor": "Darin De Paul",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Named Graydon Creed Sr. in this continuity.",
+     "pt": "Chamado Graydon Creed Sr. nesta continuidade.",
+     "es": "Llamado Graydon Creed Sr. en esta continuidad."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Returns in the Void.",
+     "pt": "Retorna no Vazio.",
+     "es": "Regresa en el Vacío."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A feral mutant with claws and a healing factor, and one of Wolverine's fiercest enemies.",
+   "pt": "Um mutante selvagem com garras e fator de cura, e um dos inimigos mais ferozes de Wolverine.",
+   "es": "Un mutante salvaje con garras y factor de curación, y uno de los enemigos más feroces de Wolverine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "Deadpool & Wolverine: Tyler Mane's return is from established filmography.",
+   "X-Men '97: Darin De Paul credited as 'Graydon Creed Sr. / Sabretooth' (season 2 per earlier Wikipedia note); role size estimated.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "quicksilver",
+  "name": {
+   "en": "Pietro Maximoff",
+   "pt": "Pietro Maximoff",
+   "es": "Pietro Maximoff"
+  },
+  "hero": {
+   "en": "Quicksilver",
+   "pt": "Mercúrio",
+   "es": "Quicksilver"
+  },
+  "group": "xmen",
+  "teams": [
+   "Avengers",
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "The X-Men #4",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Aaron Taylor-Johnson",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "MCU's Pietro, Wanda Maximoff's twin brother.",
+     "pt": "Pietro do MCU, irmão gêmeo de Wanda Maximoff.",
+     "es": "Pietro del MCU, hermano gemelo de Wanda Maximoff."
+    }
+   },
+   {
+    "actor": "Evan Peters",
+    "earth": "10005",
+    "medium": "live",
+    "note": {
+     "en": "Fox's Peter Maximoff.",
+     "pt": "Peter Maximoff, da Fox.",
+     "es": "Peter Maximoff, de Fox."
+    }
+   },
+   {
+    "actor": "Evan Peters",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Ralph Bohner, a Westview man posing as Pietro.",
+     "pt": "Ralph Bohner, morador de Westview que se passa por Pietro.",
+     "es": "Ralph Bohner, vecino de Westview que se hace pasar por Pietro."
+    }
+   },
+   {
+    "actor": "Gabriel Gurevich",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Child Pietro in Sokovia flashbacks.",
+     "pt": "Pietro criança em flashbacks na Sokovia.",
+     "es": "Pietro de niño en flashbacks en Sokovia."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene in Baron Strucker's lab.",
+     "pt": "Cena no meio dos créditos no laboratório de Strucker.",
+     "es": "Escena a mitad de créditos en el laboratorio de Strucker."
+    }
+   },
+   {
+    "t": "x-men-days-of-future-past",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-apocalypse",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Brief X-Mansion cameo.",
+     "pt": "Breve aparição na Mansão X.",
+     "es": "Breve cameo en la Mansión X."
+    }
+   },
+   {
+    "t": "dark-phoenix",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "wandavision",
+    "v": 2,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "wandavision",
+    "v": 3,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A super-fast speedster. The MCU's Pietro (Aaron Taylor-Johnson) is Wanda's twin, while Fox's Peter Maximoff (Evan Peters) runs with the X-Men; in WandaVision, Peters plays an impostor 'Pietro'.",
+   "pt": "Um velocista supersônico. O Pietro do MCU (Aaron Taylor-Johnson) é gêmeo de Wanda, e o Peter Maximoff da Fox (Evan Peters) corre com os X-Men; em WandaVision, Peters vive um falso 'Pietro'.",
+   "es": "Un velocista supersónico. El Pietro del MCU (Aaron Taylor-Johnson) es gemelo de Wanda, y el Peter Maximoff de Fox (Evan Peters) corre con los X-Men; en WandaVision, Peters interpreta a un falso 'Pietro'."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "WandaVision's 'Pietro' is Ralph Bohner, a Westview resident controlled by Agatha Harkness, not Quicksilver; kept as a version per brief.",
+   "X-Men '97 shows him only in a Magneto vision and as Morph's disguise; excluded.",
+   "VisionQuest (Oct 2026) and Wonder Man (Jan 2026) not checked for a Pietro cameo (search budget).",
+   "ES hero name 'Quicksilver' (vs 'Mercurio') not verified against LatAm dubs.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "gambit",
+  "name": {
+   "en": "Remy LeBeau",
+   "pt": "Remy LeBeau",
+   "es": "Remy LeBeau"
+  },
+  "hero": {
+   "en": "Gambit",
+   "pt": "Gambit",
+   "es": "Gambito"
+  },
+  "group": "xmen",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "Uncanny X-Men #266",
+   "year": 1990
+  },
+  "versions": [
+   {
+    "actor": "Taylor Kitsch",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Channing Tatum",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Gambit stranded in the Void.",
+     "pt": "Gambit preso no Vazio.",
+     "es": "Gambito atrapado en el Vacío."
+    }
+   },
+   {
+    "actor": "A. J. LoCascio",
+    "earth": null,
+    "medium": "voice",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Channing Tatum announced in the March 26, 2025 cast livestream.",
+    "pt": "Channing Tatum anunciado na live do elenco de 26/03/2025.",
+    "es": "Channing Tatum anunciado en la transmisión del elenco del 26/03/2025."
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Remy LeBeau, a Cajun card-sharp who charges objects with explosive kinetic energy. Channing Tatum finally played him in Deadpool & Wolverine.",
+   "pt": "Remy LeBeau, um trapaceiro cajun que carrega objetos com energia cinética explosiva. Channing Tatum enfim o interpretou em Deadpool & Wolverine.",
+   "es": "Remy LeBeau, un tahúr cajún que carga objetos con energía cinética explosiva. Channing Tatum por fin lo interpretó en Deadpool & Wolverine."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday",
+   "https://thenerdsofcolor.org/2026/11/23/breaking-down-the-final-avengers-doomsday-trailer/"
+  ],
+  "flags": [
+   "Debut: Uncanny X-Men Annual #14 (July 1990) cameo precedes his first full appearance in #266 (Aug 1990).",
+   "ES 'Gambito' follows LatAm animated dubs; film dubs not verified.",
+   "Fox-era film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "deadpool",
+  "name": {
+   "en": "Wade Wilson",
+   "pt": "Wade Wilson",
+   "es": "Wade Wilson"
+  },
+  "hero": {
+   "en": "Deadpool",
+   "pt": "Deadpool",
+   "es": "Deadpool"
+  },
+  "group": "deadpool",
+  "teams": [
+   "X-Force"
+  ],
+  "debut": {
+   "issue": "The New Mutants #98",
+   "year": 1991
+  },
+  "versions": [
+   {
+    "actor": "Ryan Reynolds",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men-origins-wolverine",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "As Wade Wilson, later 'Weapon XI'.",
+     "pt": "Como Wade Wilson, depois 'Arma XI'.",
+     "es": "Como Wade Wilson, luego 'Arma XI'."
+    }
+   },
+   {
+    "t": "deadpool",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Also meets many Deadpool variants.",
+     "pt": "Também encontra muitas variantes de Deadpool.",
+     "es": "También conoce a muchas variantes de Deadpool."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "reported",
+   "note": {
+    "en": "Conflicting trade reports; Ryan Reynolds has a writing credit, unconfirmed.",
+    "pt": "Relatos conflitantes; Ryan Reynolds tem crédito de roteiro, sem confirmação.",
+    "es": "Reportes contradictorios; Ryan Reynolds tiene crédito de guion, sin confirmar."
+   },
+   "source": "https://www.joblo.com/?p=956375"
+  },
+  "blurb": {
+   "en": "Wade Wilson, a wisecracking mercenary with a healing factor who knows he is in a movie. Ryan Reynolds has played him since 2009.",
+   "pt": "Wade Wilson, um mercenário piadista com fator de cura que sabe que está em um filme. Ryan Reynolds o interpreta desde 2009.",
+   "es": "Wade Wilson, un mercenario bromista con factor de curación que sabe que está en una película. Ryan Reynolds lo interpreta desde 2009."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "https://en.wikipedia.org/wiki/Marketing_of_Avengers:_Doomsday",
+   "https://www.joblo.com/?p=956375",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z",
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "Deadpool & Wolverine variants (Nicepool, Ladypool, etc.) are not itemized as versions.",
+   "Doomsday 'reported': Aug 2025 trade reports conflicted; WGA 'additional literary material' credit reported Nov 2026; Reynolds appeared in costume at SDCC 2026. Not in Marvel's announcements.",
+   "Earth-10005 is named for Wade's universe in Deadpool & Wolverine.",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "cable",
+  "name": {
+   "en": "Nathan Summers",
+   "pt": "Nathan Summers",
+   "es": "Nathan Summers"
+  },
+  "hero": {
+   "en": "Cable",
+   "pt": "Cable",
+   "es": "Cable"
+  },
+  "group": "deadpool",
+  "teams": [
+   "X-Force"
+  ],
+  "debut": {
+   "issue": "The New Mutants #87",
+   "year": 1990
+  },
+  "versions": [
+   {
+    "actor": "Josh Brolin",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Chris Potter",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Leader of X-Force in X-Men '97.",
+     "pt": "Líder da X-Force em X-Men '97.",
+     "es": "Líder de X-Force en X-Men '97."
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "deadpool-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-97",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Nathan Summers, a battle-hardened cybernetic soldier from the future.",
+   "pt": "Nathan Summers, um soldado cibernético calejado vindo do futuro.",
+   "es": "Nathan Summers, un curtido soldado cibernético venido del futuro."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://filmspeak.net/tv-reviews/2026/8/12/x-men-97-season-2-episodes-7-9-recap-and-review-a-disappointing-second-season"
+  ],
+  "flags": [
+   "Debut: as baby Nathan in Uncanny X-Men #201 (1986); first appearance as Cable in New Mutants #87 (1990).",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "domino",
+  "name": {
+   "en": "Neena Thurman",
+   "pt": "Neena Thurman",
+   "es": "Neena Thurman"
+  },
+  "hero": {
+   "en": "Domino",
+   "pt": "Domino",
+   "es": "Domino"
+  },
+  "group": "deadpool",
+  "teams": [
+   "X-Force"
+  ],
+  "debut": {
+   "issue": "X-Force #8",
+   "year": 1992
+  },
+  "versions": [
+   {
+    "actor": "Zazie Beetz",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "deadpool-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Neena Thurman, a mercenary whose superpower is luck, played by Zazie Beetz in Deadpool 2.",
+   "pt": "Neena Thurman, uma mercenária cujo superpoder é a sorte, vivida por Zazie Beetz em Deadpool 2.",
+   "es": "Neena Thurman, una mercenaria cuyo superpoder es la suerte, interpretada por Zazie Beetz en Deadpool 2."
+  },
+  "sources": [],
+  "flags": [
+   "PT/ES hero name kept as 'Domino'; whether dubs/marketing used 'Dominó' is unverified.",
+   "Debut: Copycat posed as Domino in New Mutants #98 (1991); the real Neena Thurman debuts in X-Force #8 (1992).",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "negasonic-teenage-warhead",
+  "name": {
+   "en": "Ellie Phimister",
+   "pt": "Ellie Phimister",
+   "es": "Ellie Phimister"
+  },
+  "hero": {
+   "en": "Negasonic Teenage Warhead",
+   "pt": "Míssil Adolescente Megassônico",
+   "es": "Negasonic Teenage Warhead"
+  },
+  "group": "deadpool",
+  "teams": [
+   "X-Men"
+  ],
+  "debut": {
+   "issue": "New X-Men #115",
+   "year": 2001
+  },
+  "versions": [
+   {
+    "actor": "Brianna Hildebrand",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "deadpool",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "A deadpan teenage X-Man in training who unleashes nuclear-like explosions, played by Brianna Hildebrand.",
+   "pt": "Uma adolescente impassível em treinamento nos X-Men que libera explosões quase nucleares, vivida por Brianna Hildebrand.",
+   "es": "Una adolescente inexpresiva en entrenamiento con los X-Men que desata explosiones casi nucleares, interpretada por Brianna Hildebrand."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "Name 'Ellie Phimister' comes from the comics; never used on screen.",
+   "BR name 'Míssil Adolescente Megassônico' from the BR dub (from memory); LatAm name unverified, English kept.",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "vanessa",
+  "name": {
+   "en": "Vanessa Carlysle",
+   "pt": "Vanessa Carlysle",
+   "es": "Vanessa Carlysle"
+  },
+  "hero": null,
+  "group": "deadpool",
+  "teams": [],
+  "debut": {
+   "issue": "The New Mutants #98",
+   "year": 1991
+  },
+  "versions": [
+   {
+    "actor": "Morena Baccarin",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "deadpool",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Vanessa Carlysle, Wade Wilson's great love and the emotional heart of the Deadpool films, played by Morena Baccarin.",
+   "pt": "Vanessa Carlysle, o grande amor de Wade Wilson e o coração emocional dos filmes do Deadpool, vivida por Morena Baccarin.",
+   "es": "Vanessa Carlysle, el gran amor de Wade Wilson y el corazón emocional de las películas de Deadpool, interpretada por Morena Baccarin."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "In the comics she is the shapeshifter Copycat (first seen disguised as Domino in New Mutants #98); codename not used on screen, so hero is null.",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "laura-kinney",
+  "name": {
+   "en": "Laura Kinney",
+   "pt": "Laura Kinney",
+   "es": "Laura Kinney"
+  },
+  "hero": {
+   "en": "X-23",
+   "pt": "X-23",
+   "es": "X-23"
+  },
+  "group": "xmen",
+  "teams": [],
+  "debut": {
+   "issue": "NYX #3",
+   "year": 2004
+  },
+  "versions": [
+   {
+    "actor": "Dafne Keen",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "logan",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "X-23, a young mutant created from Logan's DNA, with claws and a healing factor of her own. Dafne Keen plays her.",
+   "pt": "X-23, uma jovem mutante criada a partir do DNA de Logan, com garras e fator de cura próprios. Dafne Keen a interpreta.",
+   "es": "X-23, una joven mutante creada a partir del ADN de Logan, con garras y factor de curación propios. Dafne Keen la interpreta."
+  },
+  "sources": [],
+  "flags": [
+   "Character was created for the cartoon X-Men: Evolution (2003) before her comics debut in NYX #3 (2004).",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "juggernaut",
+  "name": {
+   "en": "Cain Marko",
+   "pt": "Cain Marko",
+   "es": "Cain Marko"
+  },
+  "hero": {
+   "en": "Juggernaut",
+   "pt": "Fanático",
+   "es": "Juggernaut"
+  },
+  "group": "villain",
+  "teams": [
+   "Brotherhood of Mutants"
+  ],
+  "debut": {
+   "issue": "The X-Men #12",
+   "year": 1965
+  },
+  "versions": [
+   {
+    "actor": "Vinnie Jones",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Ryan Reynolds",
+    "earth": "10005",
+    "medium": "voice",
+    "note": {
+     "en": "CGI Juggernaut voiced by Ryan Reynolds.",
+     "pt": "Fanático em CGI com voz de Ryan Reynolds.",
+     "es": "Juggernaut en CGI con la voz de Ryan Reynolds."
+    }
+   },
+   {
+    "actor": "Aaron W. Reed",
+    "earth": null,
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men-the-last-stand",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-2",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Returns in the Void.",
+     "pt": "Retorna no Vazio.",
+     "es": "Regresa en el Vacío."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Cain Marko, a nearly unstoppable mutant brute: once he starts moving, almost nothing can stop him.",
+   "pt": "Cain Marko, um brutamontes mutante quase imparável: quando começa a avançar, quase nada o detém.",
+   "es": "Cain Marko, un mutante brutal casi imparable: cuando empieza a avanzar, casi nada lo detiene."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "Deadpool & Wolverine: Aaron W. Reed as Juggernaut is from memory; not verified online.",
+   "Deadpool 2: Reynolds's voice role (reportedly credited as 'Himself') is from memory.",
+   "X-Men '97 shows him only as Morph's disguise; excluded.",
+   "ES 'Juggernaut' vs. other LatAm forms not verified; PT 'Fanático' is the standard BR name.",
+   "Deadpool-film appearances come from established filmography; not re-checked online (search budget exhausted)."
+  ]
+ },
+ {
+  "id": "pyro",
+  "name": {
+   "en": "John Allerdyce",
+   "pt": "John Allerdyce",
+   "es": "John Allerdyce"
+  },
+  "hero": {
+   "en": "Pyro",
+   "pt": "Pyro",
+   "es": "Pyro"
+  },
+  "group": "villain",
+  "teams": [
+   "Brotherhood of Mutants"
+  ],
+  "debut": {
+   "issue": "The X-Men #141",
+   "year": 1981
+  },
+  "versions": [
+   {
+    "actor": "Alex Burton",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Aaron Stanford",
+    "earth": "10005",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "x-men",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "x2",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "x-men-the-last-stand",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Returns in the Void.",
+     "pt": "Retorna no Vazio.",
+     "es": "Regresa en el Vacío."
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "John Allerdyce, a hot-headed mutant who can control fire but not create it, played mainly by Aaron Stanford.",
+   "pt": "John Allerdyce, um mutante esquentado que controla o fogo, mas não consegue criá-lo, vivido principalmente por Aaron Stanford.",
+   "es": "John Allerdyce, un mutante impulsivo que controla el fuego pero no puede crearlo, interpretado sobre todo por Aaron Stanford."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand",
+   "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe:_M%E2%80%93Z"
+  ],
+  "flags": [
+   "X-Men (2000) cameo by Alex Burton is from memory.",
+   "Deadpool & Wolverine appearance supported by Wikipedia's MCU characters list (Johnny Storm variant entry).",
+   "FOX-era appearances otherwise from established filmography."
+  ]
+ }
+]

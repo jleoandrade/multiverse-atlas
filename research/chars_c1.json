@@ -1,0 +1,7281 @@
+[
+ {
+  "id": "tony-stark",
+  "name": {
+   "en": "Tony Stark",
+   "pt": "Tony Stark",
+   "es": "Tony Stark"
+  },
+  "hero": {
+   "en": "Iron Man",
+   "pt": "Homem de Ferro",
+   "es": "Iron Man"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers",
+   "stark-industries"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #39",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Robert Downey Jr.",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Mick Wingert",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Mick Wingert",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Your Friendly Neighborhood Spider-Man version",
+     "pt": "Versão de Seu Amigão da Vizinhança: Homem-Aranha",
+     "es": "Versión de Tu amigable vecino Spider-Man"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97 universe; no dialogue confirmed",
+     "pt": "Universo de X-Men '97; falas não confirmadas",
+     "es": "Universo de X-Men '97; diálogos sin confirmar"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-incredible-hulk",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Final scene with General Ross",
+     "pt": "Cena final com o general Ross",
+     "es": "Escena final con el general Ross"
+    }
+   },
+   {
+    "t": "iron-man-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "iron-man-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1–2",
+     "pt": "Protagoniza um episódio; temporadas 1–2",
+     "es": "Protagoniza un episodio; temporadas 1–2"
+    }
+   },
+   {
+    "t": "x-men-97",
+    "v": 3,
+    "role": "cameo",
+    "note": {
+     "en": "Season 1 finale, beside Captain America",
+     "pt": "Final da 1ª temporada, ao lado do Capitão América",
+     "es": "Final de la 1.ª temporada, junto al Capitán América"
+    }
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Helps arrest Otto Octavius",
+     "pt": "Ajuda a prender Otto Octavius",
+     "es": "Ayuda a arrestar a Otto Octavius"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Robert Downey Jr. returns as Doctor Doom, not Tony",
+    "pt": "Robert Downey Jr. volta como Doutor Destino, não Tony",
+    "es": "Robert Downey Jr. regresa como Doctor Doom, no como Tony"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "Billionaire inventor Tony Stark builds a high-tech armor and becomes Iron Man, a founding Avenger. His choices shape the MCU from 2008 to 2019.",
+   "pt": "O bilionário inventor Tony Stark constrói uma armadura de alta tecnologia e vira o Homem de Ferro, membro fundador dos Vingadores. Suas escolhas moldam o MCU de 2008 a 2019.",
+   "es": "El multimillonario inventor Tony Stark construye una armadura de alta tecnología y se convierte en Iron Man, fundador de los Vengadores. Sus decisiones marcan el MCU de 2008 a 2019."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tony_Stark_(Marvel_Cinematic_Universe)",
+   "https://www.slashfilm.com/2208355/x-men-97-season-2-episode-4-post-credits-scene-avengers-cameos/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  ],
+  "flags": [
+   "X-Men '97: Iron Man seen in the S1 finale (per Slashfilm); voice actor/speaking role not confirmed (actor null).",
+   "What If...?: a Tony appearance in S3E1 is cited by Wikipedia but not credited; counted as seasons 1–2 only.",
+   "Archival only, excluded: Spider-Man: Far From Home, Loki S1."
+  ]
+ },
+ {
+  "id": "steve-rogers",
+  "name": {
+   "en": "Steve Rogers",
+   "pt": "Steve Rogers",
+   "es": "Steve Rogers"
+  },
+  "hero": {
+   "en": "Captain America",
+   "pt": "Capitão América",
+   "es": "Capitán América"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers",
+   "howling-commandos",
+   "shield"
+  ],
+  "debut": {
+   "issue": "Captain America Comics #1",
+   "year": 1941
+  },
+  "versions": [
+   {
+    "actor": "Chris Evans",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Josh Keaton",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Josh Keaton",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97 animated universe",
+     "pt": "Universo animado de X-Men '97",
+     "es": "Universo animado de X-Men '97"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-first-avenger",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Loki briefly disguises himself as Cap",
+     "pt": "Loki se disfarça de Capitão por instantes",
+     "es": "Loki se disfraza brevemente de Capitán América"
+    }
+   },
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "School PSA videos, plus an end-credits gag",
+     "pt": "Vídeos educativos na escola e piada pós-créditos",
+     "es": "Videos educativos escolares y broma poscréditos"
+    }
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Cameos in seasons 1 and 2",
+     "pt": "Participações nas temporadas 1 e 2",
+     "es": "Apariciones en las temporadas 1 y 2"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 3,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Return revealed in a 2025 teaser",
+    "pt": "Volta revelada em um teaser de 2025",
+    "es": "Regreso revelado en un avance de 2025"
+   },
+   "source": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/"
+  },
+  "blurb": {
+   "en": "A frail volunteer turned World War II super-soldier, Steve Rogers is Captain America and the Avengers' moral compass.",
+   "pt": "Um voluntário franzino transformado em supersoldado na Segunda Guerra, Steve Rogers é o Capitão América e a bússola moral dos Vingadores.",
+   "es": "Un voluntario enclenque convertido en supersoldado en la Segunda Guerra Mundial, Steve Rogers es el Capitán América y la brújula moral de los Vengadores."
+  },
+  "sources": [
+   "https://www.slashfilm.com/2208355/x-men-97-season-2-episode-4-post-credits-scene-avengers-cameos/",
+   "https://www.slashfilm.com/2325581/avengers-doomsday-final-trailer-breakdown-biggest-reveals/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/X-Men_%2797",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "Thor: The Dark World counts Chris Evans playing Loki disguised as Cap.",
+   "X-Men '97: S1E7, S1 finale and S2E4 post-credits (Slashfilm); not checked against official credits.",
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null.",
+   "Archival only, excluded: Loki S1, The Falcon and the Winter Soldier."
+  ]
+ },
+ {
+  "id": "thor",
+  "name": {
+   "en": "Thor",
+   "pt": "Thor",
+   "es": "Thor"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "avengers",
+   "asgard"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #83",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Chris Hemsworth",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Chris Hemsworth",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Greg Furman",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Marvel Zombies version",
+     "pt": "Versão de Marvel Zombies",
+     "es": "Versión de Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "doctor-strange",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1–3",
+     "pt": "Protagoniza um episódio; temporadas 1–3",
+     "es": "Protagoniza un episodio; temporadas 1–3"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "As a zombie",
+     "pt": "Como zumbi",
+     "es": "Como zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 2025 cast livestream",
+    "pt": "Anunciado na transmissão de elenco de março de 2025",
+    "es": "Anunciado en la transmisión del elenco de marzo de 2025"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "Thor is the Asgardian god of thunder, a founding Avenger who grows from brash prince into a seasoned hero.",
+   "pt": "Thor é o deus asgardiano do trovão, um Vingador fundador que passa de príncipe impulsivo a herói experiente.",
+   "es": "Thor es el dios asgardiano del trueno, un Vengador fundador que pasa de príncipe impulsivo a héroe curtido."
+  },
+  "sources": [
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "Deadpool & Wolverine: a brief shot of Thor is remembered but could not be verified (new vs. archival); excluded.",
+   "Marvel Zombies: Thor's zombie status taken from Wikipedia's episode 4 summary.",
+   "Archival only, excluded: Loki S1."
+  ]
+ },
+ {
+  "id": "bruce-banner",
+  "name": {
+   "en": "Bruce Banner",
+   "pt": "Bruce Banner",
+   "es": "Bruce Banner"
+  },
+  "hero": {
+   "en": "Hulk",
+   "pt": "Hulk",
+   "es": "Hulk"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "The Incredible Hulk #1",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Edward Norton",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "The Incredible Hulk (2008) only",
+     "pt": "Apenas em O Incrível Hulk (2008)",
+     "es": "Solo en El increíble Hulk (2008)"
+    }
+   },
+   {
+    "actor": "Mark Ruffalo",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Mark Ruffalo",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Infinity Hulk in Marvel Zombies; no dialogue",
+     "pt": "Hulk Infinito em Marvel Zombies; sem falas",
+     "es": "Hulk Infinito en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-incredible-hulk",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "iron-man-3",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-marvel",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "2026 Encore re-release adds a scene with Doom",
+     "pt": "Relançamento Encore (2026) traz cena com Destino",
+     "es": "El reestreno Encore (2026) suma una escena con Doom"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1–3",
+     "pt": "Protagoniza um episódio; temporadas 1–3",
+     "es": "Protagoniza un episodio; temporadas 1–3"
+    }
+   },
+   {
+    "t": "shang-chi",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits hologram call",
+     "pt": "Chamada por holograma no meio dos créditos",
+     "es": "Llamada por holograma a mitad de créditos"
+    }
+   },
+   {
+    "t": "she-hulk",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 3,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-brand-new-day",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "reported",
+   "note": {
+    "en": "Seen with Doom in Endgame's 2026 Encore scene; unconfirmed",
+    "pt": "Aparece com Destino na cena Encore de Ultimato; sem confirmação",
+    "es": "Aparece con Doom en la escena Encore de Endgame; sin confirmar"
+   },
+   "source": "https://www.cinemablend.com/movies/what-does-hulks-endgame-encore-scene-mean-russo-brothers-doomsday-connection"
+  },
+  "blurb": {
+   "en": "Scientist Bruce Banner turns into the Hulk when angered after a gamma accident. A founding Avenger, he slowly learns to live with his other half.",
+   "pt": "O cientista Bruce Banner se transforma no Hulk quando fica com raiva, após um acidente com raios gama. Vingador fundador, ele aprende aos poucos a conviver com sua outra metade.",
+   "es": "El científico Bruce Banner se convierte en Hulk cuando se enoja, tras un accidente con rayos gamma. Vengador fundador, aprende poco a poco a convivir con su otra mitad."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://www.cinemablend.com/movies/what-does-hulks-endgame-encore-scene-mean-russo-brothers-doomsday-connection",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "X-Men '97's 'Hulk' (J. P. Karliak) is Morph shapeshifting, not Banner; excluded.",
+   "Lou Ferrigno's uncredited/credited Hulk voice work in early films not listed as a separate version.",
+   "Marvel Zombies: non-speaking (Infinity Hulk) per Wikipedia; actor null."
+  ]
+ },
+ {
+  "id": "natasha-romanoff",
+  "name": {
+   "en": "Natasha Romanoff",
+   "pt": "Natasha Romanoff",
+   "es": "Natasha Romanoff"
+  },
+  "hero": {
+   "en": "Black Widow",
+   "pt": "Viúva Negra",
+   "es": "Viuda Negra"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers",
+   "shield"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #52",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Scarlett Johansson",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Lake Bell",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Lake Bell",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "X-Men '97 animated universe",
+     "pt": "Universo animado de X-Men '97",
+     "es": "Universo animado de X-Men '97"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "x-men-97",
+    "v": 2,
+    "role": "post",
+    "note": {
+     "en": "Season 2, episode 4 post-credits scene",
+     "pt": "Cena pós-créditos do ep. 4 da 2ª temporada",
+     "es": "Escena poscréditos del ep. 4 de la 2.ª temporada"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Actress has denied appearing; Yelena is the Widow there",
+    "pt": "A atriz negou participar; lá a Viúva é Yelena",
+    "es": "La actriz negó participar; allí la Viuda es Yelena"
+   },
+   "source": null
+  },
+  "blurb": {
+   "en": "A Russian spy trained since childhood, Natasha Romanoff defects to S.H.I.E.L.D. as Black Widow and becomes a founding Avenger.",
+   "pt": "Espiã russa treinada desde a infância, Natasha Romanoff deserta para a S.H.I.E.L.D. como Viúva Negra e se torna uma Vingadora fundadora.",
+   "es": "Espía rusa entrenada desde niña, Natasha Romanoff se pasa a S.H.I.E.L.D. como Viuda Negra y se convierte en fundadora de los Vengadores."
+  },
+  "sources": [
+   "https://www.slashfilm.com/2208355/x-men-97-season-2-episode-4-post-credits-scene-avengers-cameos/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/X-Men_%2797"
+  ],
+  "flags": [
+   "Doomsday 'denied' status comes from coordinator research; no source URL captured.",
+   "Archival only, excluded: Loki S1, Hawkeye, Spider-Man: Brand New Day (mention)."
+  ]
+ },
+ {
+  "id": "clint-barton",
+  "name": {
+   "en": "Clint Barton",
+   "pt": "Clint Barton",
+   "es": "Clint Barton"
+  },
+  "hero": {
+   "en": "Hawkeye",
+   "pt": "Gavião Arqueiro",
+   "es": "Ojo de Halcón"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers",
+   "shield"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #57",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Jeremy Renner",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jeremy Renner",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Brief debut at Mjolnir's crater site",
+     "pt": "Estreia rápida na cratera do Mjolnir",
+     "es": "Breve debut en el cráter del Mjolnir"
+    }
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "hawkeye",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Master archer Clint Barton, alias Hawkeye, is a S.H.I.E.L.D. agent and founding Avenger who also tries to be a family man.",
+   "pt": "Arqueiro exímio, Clint Barton, o Gavião Arqueiro, é agente da S.H.I.E.L.D. e Vingador fundador que também tenta ser um pai de família presente.",
+   "es": "Arquero experto, Clint Barton, alias Ojo de Halcón, es agente de S.H.I.E.L.D. y Vengador fundador que también intenta ser un padre de familia presente."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null.",
+   "Archival only, excluded: Loki S1, Echo."
+  ]
+ },
+ {
+  "id": "nick-fury",
+  "name": {
+   "en": "Nick Fury",
+   "pt": "Nick Fury",
+   "es": "Nick Fury"
+  },
+  "hero": null,
+  "group": "shield",
+  "teams": [
+   "shield"
+  ],
+  "debut": {
+   "issue": "Sgt. Fury and His Howling Commandos #1",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Samuel L. Jackson",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Samuel L. Jackson",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "iron-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "captain-america-the-first-avenger",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Closing scene in present-day New York",
+     "pt": "Cena final na Nova York atual",
+     "es": "Escena final en la Nueva York actual"
+    }
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Young Fury, digitally de-aged",
+     "pt": "Fury jovem, rejuvenescido digitalmente",
+     "es": "Fury joven, rejuvenecido digitalmente"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Mostly Talos in disguise; real Fury in end scene",
+     "pt": "Quase sempre é Talos disfarçado; o Fury real aparece no pós-créditos",
+     "es": "Casi siempre es Talos disfrazado; el Fury real sale en el poscréditos"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–3",
+     "pt": "Temporadas 1–3",
+     "es": "Temporadas 1–3"
+    }
+   },
+   {
+    "t": "secret-invasion",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "the-marvels",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Nick Fury is the director of S.H.I.E.L.D. who brings the Avengers together, a master spy who always keeps a secret in reserve.",
+   "pt": "Nick Fury é o diretor da S.H.I.E.L.D. que reúne os Vingadores, um mestre da espionagem que sempre guarda um segredo.",
+   "es": "Nick Fury es el director de S.H.I.E.L.D. que reúne a los Vengadores, un maestro del espionaje que siempre se guarda un secreto."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Comic debut is the original 1963 Fury; the MCU look follows Ultimate Marvel's Fury (2002).",
+   "Archival only, excluded: The Falcon and the Winter Soldier; a Hawkeye credit in the Wikipedia table was unclear and is excluded."
+  ]
+ },
+ {
+  "id": "maria-hill",
+  "name": {
+   "en": "Maria Hill",
+   "pt": "Maria Hill",
+   "es": "Maria Hill"
+  },
+  "hero": null,
+  "group": "shield",
+  "teams": [
+   "shield"
+  ],
+  "debut": {
+   "issue": "The New Avengers #4",
+   "year": 2005
+  },
+  "versions": [
+   {
+    "actor": "Cobie Smulders",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Cobie Smulders",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Actually the Skrull Soren in disguise",
+     "pt": "Na verdade, é a skrull Soren disfarçada",
+     "es": "En realidad es la skrull Soren disfrazada"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "secret-invasion",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Maria Hill is Nick Fury's trusted second-in-command at S.H.I.E.L.D. and later works alongside the Avengers.",
+   "pt": "Maria Hill é o braço direito de confiança de Nick Fury na S.H.I.E.L.D. e depois trabalha ao lado dos Vingadores.",
+   "es": "Maria Hill es la mano derecha de confianza de Nick Fury en S.H.I.E.L.D. y luego trabaja junto a los Vengadores."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": []
+ },
+ {
+  "id": "phil-coulson",
+  "name": {
+   "en": "Phil Coulson",
+   "pt": "Phil Coulson",
+   "es": "Phil Coulson"
+  },
+  "hero": null,
+  "group": "shield",
+  "teams": [
+   "shield"
+  ],
+  "debut": {
+   "issue": "Battle Scars #1",
+   "year": 2012
+  },
+  "versions": [
+   {
+    "actor": "Clark Gregg",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Clark Gregg",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "iron-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "Young Coulson, digitally de-aged",
+     "pt": "Coulson jovem, rejuvenescido digitalmente",
+     "es": "Coulson joven, rejuvenecido digitalmente"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1 and 3",
+     "pt": "Temporadas 1 e 3",
+     "es": "Temporadas 1 y 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Agent Phil Coulson is the friendly S.H.I.E.L.D. officer who links the early MCU films and helps unite the Avengers.",
+   "pt": "O agente Phil Coulson é o simpático oficial da S.H.I.E.L.D. que conecta os primeiros filmes do MCU e ajuda a unir os Vingadores.",
+   "es": "El agente Phil Coulson es el amable oficial de S.H.I.E.L.D. que conecta las primeras películas del MCU y ayuda a unir a los Vengadores."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Agents of S.H.I.E.L.D. is not among the site's titles, so it is not listed.",
+   "Archival only, excluded: Loki S1."
+  ]
+ },
+ {
+  "id": "pepper-potts",
+  "name": {
+   "en": "Pepper Potts",
+   "pt": "Pepper Potts",
+   "es": "Pepper Potts"
+  },
+  "hero": null,
+  "group": "avengers",
+  "teams": [
+   "stark-industries"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #45",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Gwyneth Paltrow",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Beth Hoyt",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "iron-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "iron-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Pepper Potts goes from Tony Stark's assistant to CEO of Stark Industries and his partner, and eventually suits up herself.",
+   "pt": "Pepper Potts passa de assistente de Tony Stark a CEO das Indústrias Stark e companheira dele, e um dia veste sua própria armadura.",
+   "es": "Pepper Potts pasa de asistente de Tony Stark a directora ejecutiva de Industrias Stark y su pareja, y con el tiempo usa su propia armadura."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Codename 'Rescue' left out (hero null): not spoken on screen, so official PT/ES forms could not be verified."
+  ]
+ },
+ {
+  "id": "james-rhodes",
+  "name": {
+   "en": "James Rhodes",
+   "pt": "James Rhodes",
+   "es": "James Rhodes"
+  },
+  "hero": {
+   "en": "War Machine",
+   "pt": "Máquina de Combate",
+   "es": "Máquina de Guerra"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers",
+   "us-air-force"
+  ],
+  "debut": {
+   "issue": "Iron Man #118",
+   "year": 1979
+  },
+  "versions": [
+   {
+    "actor": "Terrence Howard",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Iron Man (2008) only",
+     "pt": "Apenas em Homem de Ferro (2008)",
+     "es": "Solo en Iron Man (2008)"
+    }
+   },
+   {
+    "actor": "Don Cheadle",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Don Cheadle",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "iron-man-2",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "iron-man-3",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-marvel",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Episode 1",
+     "pt": "Episódio 1",
+     "es": "Episodio 1"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "secret-invasion",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "A Skrull impostor for most of the series",
+     "pt": "Um impostor skrull durante quase toda a série",
+     "es": "Un impostor skrull durante casi toda la serie"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Air Force officer James 'Rhodey' Rhodes is Tony Stark's best friend and pilots the War Machine armor alongside the Avengers.",
+   "pt": "O oficial da Força Aérea James “Rhodey” Rhodes é o melhor amigo de Tony Stark e pilota a armadura Máquina de Combate ao lado dos Vingadores.",
+   "es": "El oficial de la Fuerza Aérea James “Rhodey” Rhodes es el mejor amigo de Tony Stark y pilotea la armadura Máquina de Guerra junto a los Vengadores."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Secret Invasion impostor detail is from established filmography, not re-checked online."
+  ]
+ },
+ {
+  "id": "happy-hogan",
+  "name": {
+   "en": "Happy Hogan",
+   "pt": "Happy Hogan",
+   "es": "Happy Hogan"
+  },
+  "hero": null,
+  "group": "avengers",
+  "teams": [
+   "stark-industries"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #45",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Jon Favreau",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jon Favreau",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "iron-man-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "iron-man-3",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-homecoming",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1–2",
+     "pt": "Protagoniza um episódio; temporadas 1–2",
+     "es": "Protagoniza un episodio; temporadas 1–2"
+    }
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "deadpool-and-wolverine",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Turns down Wade's bid to join the Avengers",
+     "pt": "Recusa o pedido de Wade para entrar nos Vingadores",
+     "es": "Rechaza la solicitud de Wade para unirse a los Vengadores"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Happy Hogan is Tony Stark's loyal driver and head of security, who later looks out for Peter Parker.",
+   "pt": "Happy Hogan é o leal motorista e chefe de segurança de Tony Stark, que depois passa a cuidar de Peter Parker.",
+   "es": "Happy Hogan es el leal chofer y jefe de seguridad de Tony Stark, que después cuida de Peter Parker."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Deadpool & Wolverine cameo is from established filmography; the page could not be fetched to re-verify."
+  ]
+ },
+ {
+  "id": "peggy-carter",
+  "name": {
+   "en": "Peggy Carter",
+   "pt": "Peggy Carter",
+   "es": "Peggy Carter"
+  },
+  "hero": null,
+  "group": "shield",
+  "teams": [
+   "ssr",
+   "shield"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #77",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": "Hayley Atwell",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Hayley Atwell",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Captain Carter of the Illuminati",
+     "pt": "Capitã Carter dos Illuminati",
+     "es": "Capitana Carter de los Illuminati"
+    }
+   },
+   {
+    "actor": "Hayley Atwell",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Captain Carter and other What If...? variants",
+     "pt": "Capitã Carter e outras variantes de What If...?",
+     "es": "Capitana Carter y otras variantes de ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-first-avenger",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Elderly Peggy, visited by Steve",
+     "pt": "Peggy idosa, visitada por Steve",
+     "es": "Peggy anciana, visitada por Steve"
+    }
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "In Steve's Wanda-induced vision",
+     "pt": "Na visão de Steve induzida por Wanda",
+     "es": "En la visión de Steve inducida por Wanda"
+    }
+   },
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "1989 flashback with Hank Pym",
+     "pt": "Flashback de 1989 com Hank Pym",
+     "es": "Flashback de 1989 con Hank Pym"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "lead",
+    "note": {
+     "en": "Captain Carter; leads episodes in all three seasons",
+     "pt": "Capitã Carter; protagoniza episódios nas três temporadas",
+     "es": "Capitana Carter; protagoniza episodios en las tres temporadas"
+    }
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Confirmed at San Diego Comic-Con 2026",
+    "pt": "Confirmada na San Diego Comic-Con 2026",
+    "es": "Confirmada en la San Diego Comic-Con 2026"
+   },
+   "source": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/"
+  },
+  "blurb": {
+   "en": "Peggy Carter is the British agent who fights beside Steve Rogers in World War II and later co-founds S.H.I.E.L.D. Other versions include Captain Carter.",
+   "pt": "Peggy Carter é a agente britânica que luta ao lado de Steve Rogers na Segunda Guerra e depois ajuda a fundar a S.H.I.E.L.D. Entre suas outras versões está a Capitã Carter.",
+   "es": "Peggy Carter es la agente británica que lucha junto a Steve Rogers en la Segunda Guerra Mundial y luego cofunda S.H.I.E.L.D. Entre sus otras versiones está la Capitana Carter."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "Comic debut: sources differ between Tales of Suspense #75 and #77 (both 1966); #77 used.",
+   "PT 'Capitã Carter' / ES 'Capitana Carter' not checked against Disney+ dubs.",
+   "Captain America: Civil War (funeral photo only) excluded. Agent Carter series is not a site title."
+  ]
+ },
+ {
+  "id": "bucky-barnes",
+  "name": {
+   "en": "Bucky Barnes",
+   "pt": "Bucky Barnes",
+   "es": "Bucky Barnes"
+  },
+  "hero": {
+   "en": "Winter Soldier",
+   "pt": "Soldado Invernal",
+   "es": "Soldado del Invierno"
+  },
+  "group": "avengers",
+  "teams": [
+   "howling-commandos",
+   "new-avengers",
+   "thunderbolts"
+  ],
+  "debut": {
+   "issue": "Captain America Comics #1",
+   "year": 1941
+  },
+  "versions": [
+   {
+    "actor": "Sebastian Stan",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Sebastian Stan",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-first-avenger",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene",
+     "pt": "Cena pós-créditos",
+     "es": "Escena poscréditos"
+    }
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–3",
+     "pt": "Temporadas 1–3",
+     "es": "Temporadas 1–3"
+    }
+   },
+   {
+    "t": "captain-america-brave-new-world",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "thunderbolts",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 2025 cast livestream",
+    "pt": "Anunciado na transmissão de elenco de março de 2025",
+    "es": "Anunciado en la transmisión del elenco de marzo de 2025"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "Steve Rogers' childhood friend, Bucky Barnes is brainwashed by HYDRA into the Winter Soldier and spends years reclaiming his life.",
+   "pt": "Amigo de infância de Steve Rogers, Bucky Barnes sofre lavagem cerebral da HIDRA, vira o Soldado Invernal e passa anos tentando recuperar sua vida.",
+   "es": "Amigo de la infancia de Steve Rogers, Bucky Barnes es sometido a un lavado de cerebro por HYDRA, se convierte en el Soldado del Invierno y pasa años recuperando su vida."
+  },
+  "sources": [
+   "https://www.slashfilm.com/2325581/avengers-doomsday-final-trailer-breakdown-biggest-reveals/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+   "https://en.wikipedia.org/wiki/Thunderbolts*",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "X-Men '97 season 2: a 'Winter Soldier' tease was mentioned by one outlet; not verified, not listed."
+  ]
+ },
+ {
+  "id": "sam-wilson",
+  "name": {
+   "en": "Sam Wilson",
+   "pt": "Sam Wilson",
+   "es": "Sam Wilson"
+  },
+  "hero": {
+   "en": "Falcon / Captain America",
+   "pt": "Falcão / Capitão América",
+   "es": "Falcon / Capitán América"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "Captain America #117",
+   "year": 1969
+  },
+  "versions": [
+   {
+    "actor": "Anthony Mackie",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Anthony Mackie",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Fights Scott at the Avengers base; end scene",
+     "pt": "Enfrenta Scott na base dos Vingadores; cena final",
+     "es": "Pelea con Scott en la base de los Vengadores; escena final"
+    }
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 3",
+     "pt": "Temporada 3",
+     "es": "Temporada 3"
+    }
+   },
+   {
+    "t": "captain-america-brave-new-world",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 2025 cast livestream",
+    "pt": "Anunciado na transmissão de elenco de março de 2025",
+    "es": "Anunciado en la transmisión del elenco de marzo de 2025"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "Former pararescue airman Sam Wilson flies as the Falcon beside Steve Rogers and later takes up the shield as the new Captain America.",
+   "pt": "Ex-paraquedista de resgate da Força Aérea, Sam Wilson voa como Falcão ao lado de Steve Rogers e depois assume o escudo como o novo Capitão América.",
+   "es": "Exparacaidista de rescate de la Fuerza Aérea, Sam Wilson vuela como Falcon junto a Steve Rogers y luego toma el escudo como el nuevo Capitán América."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thunderbolts*",
+   "https://www.slashfilm.com/2325581/avengers-doomsday-final-trailer-breakdown-biggest-reveals/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "Thunderbolts*: Sam is only mentioned in the post-credits scene (per Wikipedia); excluded."
+  ]
+ },
+ {
+  "id": "wanda-maximoff",
+  "name": {
+   "en": "Wanda Maximoff",
+   "pt": "Wanda Maximoff",
+   "es": "Wanda Maximoff"
+  },
+  "hero": {
+   "en": "Scarlet Witch",
+   "pt": "Feiticeira Escarlate",
+   "es": "Bruja Escarlata"
+  },
+  "group": "avengers",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "The X-Men #4",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Elizabeth Olsen",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Elizabeth Olsen",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Earth-838 Wanda, mother of Billy and Tommy",
+     "pt": "Wanda da Terra-838, mãe de Billy e Tommy",
+     "es": "Wanda de la Tierra-838, madre de Billy y Tommy"
+    }
+   },
+   {
+    "actor": "Elizabeth Olsen",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Wanda Merlin, a 1602 variant in What If...?",
+     "pt": "Wanda Merlin, variante de 1602 em What If...?",
+     "es": "Wanda Merlin, variante de 1602 en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Elizabeth Olsen",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Marvel Zombies version",
+     "pt": "Versão de Marvel Zombies",
+     "es": "Versión de Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "wandavision",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Wanda Merlin in season 2; a zombie in season 1",
+     "pt": "Wanda Merlin na 2ª temporada; zumbi na 1ª",
+     "es": "Wanda Merlin en la 2.ª temporada; zombi en la 1.ª"
+    }
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 3,
+    "role": "support",
+    "note": {
+     "en": "Leads the zombie horde",
+     "pt": "Lidera a horda de zumbis",
+     "es": "Lidera la horda de zombis"
+    }
+   },
+   {
+    "t": "visionquest",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Finale post-credits scene with Doom",
+     "pt": "Cena pós-créditos do final, com Destino",
+     "es": "Escena poscréditos del final, con Doom"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Teased in VisionQuest's finale; not confirmed by Marvel",
+    "pt": "Sugerida no final de VisionQuest; sem confirmação da Marvel",
+    "es": "Insinuada en el final de VisionQuest; sin confirmación de Marvel"
+   },
+   "source": "https://www.slashfilm.com/2313195/visionquest-avengers-doomsday-post-credits-scene-scarlet-witch/"
+  },
+  "blurb": {
+   "en": "Wanda Maximoff is a Sokovian with vast reality-bending powers who joins the Avengers; her grief drives the story of WandaVision.",
+   "pt": "Wanda Maximoff é uma sokoviana com enormes poderes de alterar a realidade que se junta aos Vingadores; seu luto move a história de WandaVision.",
+   "es": "Wanda Maximoff es una sokoviana con enormes poderes para alterar la realidad que se une a los Vengadores; su duelo impulsa la historia de WandaVision."
+  },
+  "sources": [
+   "https://www.slashfilm.com/2313195/visionquest-avengers-doomsday-post-credits-scene-scarlet-witch/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://en.wikipedia.org/wiki/VisionQuest"
+  ],
+  "flags": [
+   "VisionQuest: only the finale post-credits scene is listed; any other footage in the series not verified.",
+   "Doomsday: classed 'none' (rumor only, no trade report) despite the official VisionQuest tease.",
+   "What If...? S1 zombie Wanda is non-speaking; the version credited is Olsen's S2 Wanda Merlin.",
+   "Not in Agatha All Along (no appearance found)."
+  ]
+ },
+ {
+  "id": "vision",
+  "name": {
+   "en": "Vision",
+   "pt": "Visão",
+   "es": "Visión"
+  },
+  "hero": null,
+  "group": "avengers",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "The Avengers #57",
+   "year": 1968
+  },
+  "versions": [
+   {
+    "actor": "Paul Bettany",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Paul Bettany",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "White Vision, rebuilt with restored memories",
+     "pt": "Visão Branco, reconstruído e com memórias restauradas",
+     "es": "Visión Blanco, reconstruido y con recuerdos restaurados"
+    }
+   },
+   {
+    "actor": "Paul Bettany",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "wandavision",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "Also White Vision in the finale",
+     "pt": "Também o Visão Branco no final",
+     "es": "También Visión Blanco en el final"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1 and 3",
+     "pt": "Temporadas 1 e 3",
+     "es": "Temporadas 1 y 3"
+    }
+   },
+   {
+    "t": "visionquest",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Vision is a synthetic being created from Tony Stark's AI J.A.R.V.I.S. and the Mind Stone, who joins the Avengers and bonds with Wanda.",
+   "pt": "Visão é um ser sintético criado a partir da IA J.A.R.V.I.S., de Tony Stark, e da Joia da Mente, que entra para os Vingadores e se aproxima de Wanda.",
+   "es": "Visión es un ser sintético creado a partir de la IA J.A.R.V.I.S. de Tony Stark y la Gema de la Mente, que se une a los Vengadores y se enamora de Wanda."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/VisionQuest"
+  ],
+  "flags": [
+   "Paul Bettany's J.A.R.V.I.S. voice (2008–2015) is not counted as Vision.",
+   "PT 'Visão Branco' / ES 'Visión Blanco' follow the existing atlas wording, not checked against dubs."
+  ]
+ },
+ {
+  "id": "howard-stark",
+  "name": {
+   "en": "Howard Stark",
+   "pt": "Howard Stark",
+   "es": "Howard Stark"
+  },
+  "hero": null,
+  "group": "shield",
+  "teams": [
+   "ssr",
+   "shield",
+   "stark-industries"
+  ],
+  "debut": {
+   "issue": "Iron Man #28",
+   "year": 1970
+  },
+  "versions": [
+   {
+    "actor": "Dominic Cooper",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Young Howard in the 1940s",
+     "pt": "Howard jovem, nos anos 1940",
+     "es": "Howard joven, en los años cuarenta"
+    }
+   },
+   {
+    "actor": "John Slattery",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Older Howard, 1970s to 1991",
+     "pt": "Howard mais velho, dos anos 1970 a 1991",
+     "es": "Howard mayor, de los años setenta a 1991"
+    }
+   },
+   {
+    "actor": "Dominic Cooper",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "John Slattery",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "iron-man-2",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "1970s film reels shot for the movie",
+     "pt": "Filmes dos anos 1970 gravados para o longa",
+     "es": "Filmaciones de los años setenta rodadas para la película"
+    }
+   },
+   {
+    "t": "captain-america-the-first-avenger",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "ant-man",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "1989 flashback with Hank Pym",
+     "pt": "Flashback de 1989 com Hank Pym",
+     "es": "Flashback de 1989 con Hank Pym"
+    }
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "1991 flashback",
+     "pt": "Flashback de 1991",
+     "es": "Flashback de 1991"
+    }
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "1970 scene at Camp Lehigh",
+     "pt": "Cena de 1970 em Camp Lehigh",
+     "es": "Escena de 1970 en Camp Lehigh"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1 and 3",
+     "pt": "Temporadas 1 e 3",
+     "es": "Temporadas 1 y 3"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 3,
+    "role": "support",
+    "note": {
+     "en": "Season 2",
+     "pt": "Temporada 2",
+     "es": "Temporada 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Howard Stark is Tony Stark's father, an inventor who helps create Captain America and co-founds S.H.I.E.L.D.",
+   "pt": "Howard Stark é o pai de Tony Stark, um inventor que ajuda a criar o Capitão América e cofunda a S.H.I.E.L.D.",
+   "es": "Howard Stark es el padre de Tony Stark, un inventor que ayuda a crear al Capitán América y cofunda S.H.I.E.L.D."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Agent Carter series is not a site title."
+  ]
+ },
+ {
+  "id": "sharon-carter",
+  "name": {
+   "en": "Sharon Carter",
+   "pt": "Sharon Carter",
+   "es": "Sharon Carter"
+  },
+  "hero": {
+   "en": "Agent 13",
+   "pt": "Agente 13",
+   "es": "Agente 13"
+  },
+  "group": "shield",
+  "teams": [
+   "shield",
+   "cia"
+  ],
+  "debut": {
+   "issue": "Tales of Suspense #75",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": "Emily VanCamp",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Emily VanCamp",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1 and 3",
+     "pt": "Temporadas 1 e 3",
+     "es": "Temporadas 1 y 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Sharon Carter, Peggy Carter's great-niece, is a S.H.I.E.L.D. and CIA agent who helps Steve Rogers, then goes her own way.",
+   "pt": "Sharon Carter, sobrinha-neta de Peggy Carter, é agente da S.H.I.E.L.D. e da CIA que ajuda Steve Rogers e depois segue seu próprio caminho.",
+   "es": "Sharon Carter, sobrina nieta de Peggy Carter, es agente de S.H.I.E.L.D. y de la CIA que ayuda a Steve Rogers y luego sigue su propio camino."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "What If...? S3 credit (as Power Broker) from the season page; a Wikipedia table row also placed her in Your Friendly Neighborhood Spider-Man, judged a column misalignment and excluded."
+  ]
+ },
+ {
+  "id": "jane-foster",
+  "name": {
+   "en": "Jane Foster",
+   "pt": "Jane Foster",
+   "es": "Jane Foster"
+  },
+  "hero": {
+   "en": "Mighty Thor",
+   "pt": "Poderosa Thor",
+   "es": "Poderosa Thor"
+  },
+  "group": "asgard",
+  "teams": [],
+  "debut": {
+   "issue": "Journey into Mystery #84",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Natalie Portman",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Natalie Portman",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Astrophysicist Jane Foster meets Thor on Earth and is drawn into Asgard's affairs; years later she wields Mjolnir as the Mighty Thor.",
+   "pt": "A astrofísica Jane Foster conhece Thor na Terra e se envolve nos assuntos de Asgard; anos depois, empunha o Mjolnir como a Poderosa Thor.",
+   "es": "La astrofísica Jane Foster conoce a Thor en la Tierra y se ve envuelta en los asuntos de Asgard; años después empuña el Mjolnir como la Poderosa Thor."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Avengers: Endgame excluded: Wikipedia says Portman appears 'via deleted footage and voiceover' (treated as archival).",
+   "ES 'Poderosa Thor' not checked against the LatAm dub."
+  ]
+ },
+ {
+  "id": "heimdall",
+  "name": {
+   "en": "Heimdall",
+   "pt": "Heimdall",
+   "es": "Heimdall"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "asgard"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #85",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Idris Elba",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Idris Elba",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "In Thor's Wanda-induced vision",
+     "pt": "Na visão de Thor induzida por Wanda",
+     "es": "En la visión de Thor inducida por Wanda"
+    }
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 2",
+     "pt": "Temporada 2",
+     "es": "Temporada 2"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "End-credits scene in Valhalla",
+     "pt": "Cena pós-créditos em Valhalla",
+     "es": "Escena poscréditos en el Valhalla"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Heimdall is the all-seeing guardian of the Bifrost who watches over Asgard and its realms with unwavering loyalty.",
+   "pt": "Heimdall é o guardião que tudo vê da Bifrost e vigia Asgard e os reinos com lealdade inabalável.",
+   "es": "Heimdall es el guardián omnividente del Bifrost que vigila Asgard y los reinos con una lealtad inquebrantable."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "What If...? S1E7 names Heimdall in its plot, but only the S2 voice credit (Idris Elba) is confirmed."
+  ]
+ },
+ {
+  "id": "odin",
+  "name": {
+   "en": "Odin",
+   "pt": "Odin",
+   "es": "Odín"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "asgard"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #86",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Anthony Hopkins",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jeff Bergman",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 2",
+     "pt": "Temporada 2",
+     "es": "Temporada 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Odin is the King of Asgard and father of Thor, a wise but secretive ruler whose past shapes his children's fate.",
+   "pt": "Odin é o rei de Asgard e pai de Thor, um governante sábio, mas cheio de segredos, cujo passado molda o destino dos filhos.",
+   "es": "Odín es el rey de Asgard y padre de Thor, un gobernante sabio pero lleno de secretos cuyo pasado marca el destino de sus hijos."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "What If...? S1E7 plot mentions Odin; no S1 voice credit found, so only season 2 is cited.",
+   "Sam Neill's 'actor Odin' in the Asgardian stage plays (Ragnarok, Love and Thunder) is not counted.",
+   "Archival only, excluded: Loki S1."
+  ]
+ },
+ {
+  "id": "frigga",
+  "name": {
+   "en": "Frigga",
+   "pt": "Frigga",
+   "es": "Frigga"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "asgard"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #92",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Rene Russo",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Josette Eales",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "2013 scene with Thor",
+     "pt": "Cena de 2013 com Thor",
+     "es": "Escena de 2013 con Thor"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Frigga is the Queen of Asgard, Thor and Loki's mother, a skilled sorceress and the family's quiet heart.",
+   "pt": "Frigga é a rainha de Asgard e mãe de Thor e Loki, uma feiticeira habilidosa e o coração silencioso da família.",
+   "es": "Frigga es la reina de Asgard y madre de Thor y Loki, una hábil hechicera y el corazón discreto de la familia."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Comic debut (Journey into Mystery #92, 1963) from memory; not re-checked online.",
+   "Archival only, excluded: Loki S1."
+  ]
+ },
+ {
+  "id": "valkyrie",
+  "name": {
+   "en": "Valkyrie",
+   "pt": "Valquíria",
+   "es": "Valquiria"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "asgard",
+   "valkyrior"
+  ],
+  "debut": {
+   "issue": "The Avengers #83",
+   "year": 1970
+  },
+  "versions": [
+   {
+    "actor": "Tessa Thompson",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Tessa Thompson",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Tessa Thompson",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Marvel Zombies version",
+     "pt": "Versão de Marvel Zombies",
+     "es": "Versión de Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 2–3",
+     "pt": "Temporadas 2–3",
+     "es": "Temporadas 2–3"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-marvels",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The last of Asgard's elite warriors, Valkyrie is found drinking on Sakaar and becomes a key ally of Thor and leader of New Asgard.",
+   "pt": "Última das guerreiras de elite de Asgard, Valquíria é encontrada bebendo em Sakaar e se torna aliada essencial de Thor e líder da Nova Asgard.",
+   "es": "La última de las guerreras de élite de Asgard, Valquiria aparece bebiendo en Sakaar y se convierte en aliada clave de Thor y líder de Nueva Asgard."
+  },
+  "sources": [
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  ],
+  "flags": [
+   "Comic debut: The Avengers #83 (1970) is the first 'Valkyrie' (Enchantress in disguise); Brunnhilde herself debuted later. Not re-checked online."
+  ]
+ },
+ {
+  "id": "hela",
+  "name": {
+   "en": "Hela",
+   "pt": "Hela",
+   "es": "Hela"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [
+   "asgard"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #102",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Cate Blanchett",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Cate Blanchett",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; season 2",
+     "pt": "Protagoniza um episódio; temporada 2",
+     "es": "Protagoniza un episodio; temporada 2"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Hela is the Asgardian goddess of death, Odin's firstborn, who returns from exile to claim the throne of Asgard.",
+   "pt": "Hela é a deusa asgardiana da morte, primogênita de Odin, que volta do exílio para tomar o trono de Asgard.",
+   "es": "Hela es la diosa asgardiana de la muerte, primogénita de Odín, que regresa del exilio para reclamar el trono de Asgard."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Melissa McCarthy's 'actor Hela' in Love and Thunder's stage play is not counted."
+  ]
+ },
+ {
+  "id": "korg",
+  "name": {
+   "en": "Korg",
+   "pt": "Korg",
+   "es": "Korg"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "revengers"
+  ],
+  "debut": {
+   "issue": "The Incredible Hulk vol. 3 #92",
+   "year": 2006
+  },
+  "versions": [
+   {
+    "actor": "Taika Waititi",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Motion capture and voice",
+     "pt": "Captura de movimento e voz",
+     "es": "Captura de movimiento y voz"
+    }
+   },
+   {
+    "actor": "Taika Waititi",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–3",
+     "pt": "Temporadas 1–3",
+     "es": "Temporadas 1–3"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Korg is a soft-spoken Kronan made of rock whom Thor meets as a gladiator on Sakaar; he becomes a loyal friend and narrator.",
+   "pt": "Korg é um kronano de pedra e fala mansa que Thor conhece como gladiador em Sakaar; ele vira um amigo leal e narrador.",
+   "es": "Korg es un kronano de roca y voz suave al que Thor conoce como gladiador en Sakaar; se vuelve un amigo leal y narrador."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Comic debut uncertain: Korg is usually dated to Incredible Hulk vol. 3 #92 (2006); some sources cite the Kronans' debut in Journey into Mystery #83 (1962)."
+  ]
+ },
+ {
+  "id": "sif",
+  "name": {
+   "en": "Sif",
+   "pt": "Sif",
+   "es": "Sif"
+  },
+  "hero": null,
+  "group": "asgard",
+  "teams": [
+   "asgard"
+  ],
+  "debut": {
+   "issue": "Journey into Mystery #102",
+   "year": 1964
+  },
+  "versions": [
+   {
+    "actor": "Jaimie Alexander",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jaimie Alexander",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "loki-season-1",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "In Loki's time-loop punishment",
+     "pt": "No castigo em loop temporal de Loki",
+     "es": "En el castigo en bucle temporal de Loki"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Lady Sif is an Asgardian warrior and Thor's longtime comrade-in-arms.",
+   "pt": "Lady Sif é uma guerreira asgardiana e antiga companheira de batalhas de Thor.",
+   "es": "Lady Sif es una guerrera asgardiana y antigua compañera de armas de Thor."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Loki S1 cameo is uncredited (per Wikipedia's TV actors list)."
+  ]
+ },
+ {
+  "id": "the-collector",
+  "name": {
+   "en": "Taneleer Tivan",
+   "pt": "Taneleer Tivan",
+   "es": "Taneleer Tivan"
+  },
+  "hero": {
+   "en": "The Collector",
+   "pt": "O Colecionador",
+   "es": "El Coleccionista"
+  },
+  "group": "cosmic",
+  "teams": [
+   "elders-of-the-universe"
+  ],
+  "debut": {
+   "issue": "The Avengers #28",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": "Benicio del Toro",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Benicio del Toro",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "thor-the-dark-world",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Seen in an illusion created by Thanos",
+     "pt": "Aparece numa ilusão criada por Thanos",
+     "es": "Aparece en una ilusión creada por Thanos"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Taneleer Tivan, the Collector, is an eccentric cosmic hoarder who keeps rare creatures and artifacts in his museum.",
+   "pt": "Taneleer Tivan, o Colecionador, é um excêntrico acumulador cósmico que guarda criaturas e artefatos raros em seu museu.",
+   "es": "Taneleer Tivan, el Coleccionista, es un excéntrico acumulador cósmico que guarda criaturas y artefactos raros en su museo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": []
+ },
+ {
+  "id": "grandmaster",
+  "name": {
+   "en": "Grandmaster",
+   "pt": "Grão-Mestre",
+   "es": "Gran Maestro"
+  },
+  "hero": null,
+  "group": "cosmic",
+  "teams": [
+   "elders-of-the-universe"
+  ],
+  "debut": {
+   "issue": "The Avengers #69",
+   "year": 1969
+  },
+  "versions": [
+   {
+    "actor": "Jeff Goldblum",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Jeff Goldblum",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Matt Friend",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Brief appearance during the end credits",
+     "pt": "Aparição rápida durante os créditos finais",
+     "es": "Aparición breve durante los créditos finales"
+    }
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Season 3",
+     "pt": "Temporada 3",
+     "es": "Temporada 3"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The Grandmaster is the flamboyant, ageless ruler of the planet Sakaar, who stages gladiator contests for his amusement.",
+   "pt": "O Grão-Mestre é o extravagante e eterno governante do planeta Sakaar, que promove lutas de gladiadores para se divertir.",
+   "es": "El Gran Maestro es el extravagante y eterno gobernante del planeta Sakaar, que organiza combates de gladiadores para divertirse."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Guardians Vol. 2 end-credits cameo is from established filmography, not re-verified online.",
+   "PT 'Grão-Mestre' / ES 'Gran Maestro' from memory of the dubs, not re-verified."
+  ]
+ },
+ {
+  "id": "thanos",
+  "name": {
+   "en": "Thanos",
+   "pt": "Thanos",
+   "es": "Thanos"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [
+   "black-order"
+  ],
+  "debut": {
+   "issue": "Iron Man #55",
+   "year": 1973
+  },
+  "versions": [
+   {
+    "actor": "Damion Poitier",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "The Avengers (2012) mid-credits only",
+     "pt": "Apenas na cena de Os Vingadores (2012)",
+     "es": "Solo en la escena de Los Vengadores (2012)"
+    }
+   },
+   {
+    "actor": "Josh Brolin",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Motion capture and voice",
+     "pt": "Captura de movimento e voz",
+     "es": "Captura de movimiento y voz"
+    }
+   },
+   {
+    "actor": "Josh Brolin",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-avengers",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 1,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene",
+     "pt": "Cena no meio dos créditos",
+     "es": "Escena a mitad de créditos"
+    }
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–3",
+     "pt": "Temporadas 1–3",
+     "es": "Temporadas 1–3"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 3,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Thanos is a Titan warlord obsessed with balancing the universe, the central villain of the Infinity Saga.",
+   "pt": "Thanos é um senhor da guerra titã obcecado em equilibrar o universo, o grande vilão da Saga do Infinito.",
+   "es": "Thanos es un señor de la guerra titán obsesionado con equilibrar el universo, el gran villano de la Saga del Infinito."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null.",
+   "Archival only, excluded: Loki S1."
+  ]
+ },
+ {
+  "id": "gamora",
+  "name": {
+   "en": "Gamora",
+   "pt": "Gamora",
+   "es": "Gamora"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "guardians"
+  ],
+  "debut": {
+   "issue": "Strange Tales #180",
+   "year": 1975
+  },
+  "versions": [
+   {
+    "actor": "Zoe Saldaña",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Cynthia McWilliams",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "The 2014 variant",
+     "pt": "A variante de 2014",
+     "es": "La variante de 2014"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "support",
+    "note": {
+     "en": "The 2014 variant",
+     "pt": "A variante de 2014",
+     "es": "La variante de 2014"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Gamora is Thanos's adopted daughter, a trained assassin who breaks away from him and joins the Guardians of the Galaxy.",
+   "pt": "Gamora é filha adotiva de Thanos, uma assassina treinada que rompe com ele e se junta aos Guardiões da Galáxia.",
+   "es": "Gamora es la hija adoptiva de Thanos, una asesina entrenada que rompe con él y se une a los Guardianes de la Galaxia."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": []
+ },
+ {
+  "id": "nebula",
+  "name": {
+   "en": "Nebula",
+   "pt": "Nebulosa",
+   "es": "Nebula"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "guardians"
+  ],
+  "debut": {
+   "issue": "The Avengers #257",
+   "year": 1985
+  },
+  "versions": [
+   {
+    "actor": "Karen Gillan",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Karen Gillan",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1–3",
+     "pt": "Protagoniza um episódio; temporadas 1–3",
+     "es": "Protagoniza un episodio; temporadas 1–3"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Nebula is Thanos's cybernetically altered adopted daughter, who moves from bitter rival of her sister Gamora to a core Guardian.",
+   "pt": "Nebulosa é a filha adotiva de Thanos, alterada ciberneticamente, que deixa de ser rival amarga da irmã Gamora e vira peça central dos Guardiões.",
+   "es": "Nebula es la hija adoptiva de Thanos, alterada cibernéticamente, que pasa de ser rival amarga de su hermana Gamora a pilar de los Guardianes."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "PT name 'Nebulosa' and ES 'Nebula' follow the dubs as remembered; not re-verified online."
+  ]
+ },
+ {
+  "id": "peter-quill",
+  "name": {
+   "en": "Peter Quill",
+   "pt": "Peter Quill",
+   "es": "Peter Quill"
+  },
+  "hero": {
+   "en": "Star-Lord",
+   "pt": "Senhor das Estrelas",
+   "es": "Star-Lord"
+  },
+  "group": "guardians",
+  "teams": [
+   "guardians",
+   "ravagers"
+  ],
+  "debut": {
+   "issue": "Marvel Preview #4",
+   "year": 1976
+  },
+  "versions": [
+   {
+    "actor": "Chris Pratt",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Brian T. Delaney",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Mace Montgomery Miskel",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Young Peter in What If...? season 2",
+     "pt": "Peter criança em What If...? (2ª temp.)",
+     "es": "Peter niño en ¿Qué pasaría si...? (2.ª temp.)"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "lead",
+    "note": {
+     "en": "Leads a season 2 episode as a boy",
+     "pt": "Protagoniza, ainda menino, um episódio da 2ª temporada",
+     "es": "Protagoniza de niño un episodio de la 2.ª temporada"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Taken from Earth as a boy, Peter Quill grows up among space outlaws and leads the Guardians of the Galaxy as Star-Lord.",
+   "pt": "Levado da Terra quando criança, Peter Quill cresce entre foras da lei espaciais e lidera os Guardiões da Galáxia como Senhor das Estrelas.",
+   "es": "Llevado de la Tierra cuando era niño, Peter Quill crece entre forajidos espaciales y lidera a los Guardianes de la Galaxia como Star-Lord."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "ES codename 'Star-Lord' (LatAm keeps the English name) not re-verified online.",
+   "Doomsday: Chris Pratt classed as rumor only."
+  ]
+ },
+ {
+  "id": "rocket",
+  "name": {
+   "en": "Rocket",
+   "pt": "Rocket",
+   "es": "Rocket"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "guardians"
+  ],
+  "debut": {
+   "issue": "Marvel Preview #7",
+   "year": 1976
+  },
+  "versions": [
+   {
+    "actor": "Bradley Cooper",
+    "earth": "616",
+    "medium": "voice",
+    "note": {
+     "en": "Voice in the live-action films; Sean Gunn on set",
+     "pt": "Voz nos filmes live-action; Sean Gunn no set",
+     "es": "Voz en las películas de imagen real; Sean Gunn en el set"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Survivor in Marvel Zombies; no dialogue",
+     "pt": "Sobrevivente em Marvel Zombies; sem falas",
+     "es": "Sobreviviente en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Rocket is a genetically altered raccoon-like genius with a talent for weapons and a sharp tongue, a founding Guardian of the Galaxy.",
+   "pt": "Rocket é um gênio geneticamente modificado com aparência de guaxinim, talento para armas e língua afiada, membro fundador dos Guardiões da Galáxia.",
+   "es": "Rocket es un genio modificado genéticamente con aspecto de mapache, talento para las armas y lengua afilada, fundador de los Guardianes de la Galaxia."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "No What If...? voice credit found for Rocket; not listed.",
+   "Marvel Zombies: non-speaking survivor per Wikipedia; actor null."
+  ]
+ },
+ {
+  "id": "groot",
+  "name": {
+   "en": "Groot",
+   "pt": "Groot",
+   "es": "Groot"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "guardians"
+  ],
+  "debut": {
+   "issue": "Tales to Astonish #13",
+   "year": 1960
+  },
+  "versions": [
+   {
+    "actor": "Vin Diesel",
+    "earth": "616",
+    "medium": "voice",
+    "note": {
+     "en": "Voice; Groot is fully CGI",
+     "pt": "Voz; Groot é totalmente digital",
+     "es": "Voz; Groot es totalmente digital"
+    }
+   },
+   {
+    "actor": "Fred Tatasciore",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Survivor in Marvel Zombies; no dialogue",
+     "pt": "Sobrevivente em Marvel Zombies; sem falas",
+     "es": "Sobreviviente en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "lead",
+    "note": {
+     "en": "As a baby, regrown from a cutting",
+     "pt": "Ainda bebê, renascido de uma muda",
+     "es": "Aún bebé, renacido de un esqueje"
+    }
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Seasons 2–3",
+     "pt": "Temporadas 2–3",
+     "es": "Temporadas 2–3"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Groot is a tree-like being who can only say 'I am Groot'; he is Rocket's inseparable partner and a founding Guardian.",
+   "pt": "Groot é um ser com forma de árvore que só diz “Eu sou Groot”; é o parceiro inseparável de Rocket e membro fundador dos Guardiões.",
+   "es": "Groot es un ser con forma de árbol que solo dice “Yo soy Groot”; es el compañero inseparable de Rocket y fundador de los Guardianes."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Marvel Zombies: non-speaking survivor per Wikipedia; actor null.",
+   "I Am Groot shorts are not site titles."
+  ]
+ },
+ {
+  "id": "drax",
+  "name": {
+   "en": "Drax",
+   "pt": "Drax",
+   "es": "Drax"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "guardians"
+  ],
+  "debut": {
+   "issue": "Iron Man #55",
+   "year": 1973
+  },
+  "versions": [
+   {
+    "actor": "Dave Bautista",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Fred Tatasciore",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Drax is a blunt, literal-minded warrior seeking revenge on Thanos for his family, who finds a new one in the Guardians.",
+   "pt": "Drax é um guerreiro direto e literal que busca vingança contra Thanos pela família e encontra uma nova nos Guardiões.",
+   "es": "Drax es un guerrero directo y literal que busca venganza contra Thanos por su familia y encuentra una nueva en los Guardianes."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": []
+ },
+ {
+  "id": "mantis",
+  "name": {
+   "en": "Mantis",
+   "pt": "Mantis",
+   "es": "Mantis"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "guardians"
+  ],
+  "debut": {
+   "issue": "The Avengers #112",
+   "year": 1973
+  },
+  "versions": [
+   {
+    "actor": "Pom Klementieff",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "thor-love-and-thunder",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-3",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Mantis is an empath raised by Ego who joins the Guardians of the Galaxy, bringing kindness and odd honesty to the team.",
+   "pt": "Mantis é uma empata criada por Ego que se junta aos Guardiões da Galáxia, trazendo gentileza e uma sinceridade peculiar à equipe.",
+   "es": "Mantis es una empática criada por Ego que se une a los Guardianes de la Galaxia y aporta amabilidad y una honestidad peculiar al equipo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": []
+ },
+ {
+  "id": "yondu",
+  "name": {
+   "en": "Yondu Udonta",
+   "pt": "Yondu Udonta",
+   "es": "Yondu Udonta"
+  },
+  "hero": null,
+  "group": "guardians",
+  "teams": [
+   "ravagers"
+  ],
+  "debut": {
+   "issue": "Marvel Super-Heroes #18",
+   "year": 1969
+  },
+  "versions": [
+   {
+    "actor": "Michael Rooker",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Michael Rooker",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Michael Rooker",
+    "earth": "616",
+    "medium": "voice",
+    "note": {
+     "en": "Animated flashback in the Holiday Special",
+     "pt": "Flashback animado no Especial de Festas",
+     "es": "Flashback animado en el Especial felices fiestas"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "guardians-of-the-galaxy-vol-2",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–3",
+     "pt": "Temporadas 1–3",
+     "es": "Temporadas 1–3"
+    }
+   },
+   {
+    "t": "guardians-holiday-special",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Animated flashback",
+     "pt": "Flashback em animação",
+     "es": "Flashback animado"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Yondu Udonta is the blue-skinned Ravager captain who abducts young Peter Quill and raises him in his own rough way.",
+   "pt": "Yondu Udonta é o capitão saqueador de pele azul que sequestra o jovem Peter Quill e o cria do seu jeito rude.",
+   "es": "Yondu Udonta es el capitán devastador de piel azul que secuestra al joven Peter Quill y lo cría a su manera ruda."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Holiday Special: Yondu's animated flashback and Rooker voicing it are from memory; the page could not be fetched to verify."
+  ]
+ },
+ {
+  "id": "ronan",
+  "name": {
+   "en": "Ronan the Accuser",
+   "pt": "Ronan, o Acusador",
+   "es": "Ronan el Acusador"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [
+   "kree"
+  ],
+  "debut": {
+   "issue": "Fantastic Four #65",
+   "year": 1967
+  },
+  "versions": [
+   {
+    "actor": "Lee Pace",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "guardians-of-the-galaxy",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Ronan the Accuser is a fanatical Kree warrior who hunts for power to wipe out his enemies.",
+   "pt": "Ronan, o Acusador, é um guerreiro kree fanático que busca poder para destruir seus inimigos.",
+   "es": "Ronan el Acusador es un guerrero kree fanático que busca poder para destruir a sus enemigos."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2"
+  ],
+  "flags": [
+   "What If...? S2E1's plot names Ronan, but no voice credit was found; excluded."
+  ]
+ },
+ {
+  "id": "talos",
+  "name": {
+   "en": "Talos",
+   "pt": "Talos",
+   "es": "Talos"
+  },
+  "hero": null,
+  "group": "cosmic",
+  "teams": [
+   "skrulls"
+  ],
+  "debut": {
+   "issue": "The Incredible Hulk #418",
+   "year": 1994
+  },
+  "versions": [
+   {
+    "actor": "Ben Mendelsohn",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-far-from-home",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Posed as Fury; revealed in the end-credits scene",
+     "pt": "Fingia ser Fury; revelado na cena pós-créditos",
+     "es": "Se hacía pasar por Fury; revelado en la escena poscréditos"
+    }
+   },
+   {
+    "t": "secret-invasion",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Talos is a Skrull leader and shape-shifter who becomes a close ally of Nick Fury.",
+   "pt": "Talos é um líder skrull que muda de forma e se torna um aliado próximo de Nick Fury.",
+   "es": "Talos es un líder skrull cambiaformas que se convierte en un aliado cercano de Nick Fury."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Comic debut (Incredible Hulk #418, 1994) from memory; not re-verified online."
+  ]
+ },
+ {
+  "id": "carol-danvers",
+  "name": {
+   "en": "Carol Danvers",
+   "pt": "Carol Danvers",
+   "es": "Carol Danvers"
+  },
+  "hero": {
+   "en": "Captain Marvel",
+   "pt": "Capitã Marvel",
+   "es": "Capitana Marvel"
+  },
+  "group": "cosmic",
+  "teams": [
+   "avengers",
+   "starforce"
+  ],
+  "debut": {
+   "issue": "Marvel Super-Heroes #13",
+   "year": 1968
+  },
+  "versions": [
+   {
+    "actor": "Brie Larson",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Alexandra Daniels",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-marvel",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1 and 3",
+     "pt": "Temporadas 1 e 3",
+     "es": "Temporadas 1 y 3"
+    }
+   },
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits hologram call",
+     "pt": "Chamada por holograma no meio dos créditos",
+     "es": "Llamada por holograma a mitad de créditos"
+    }
+   },
+   {
+    "t": "ms-marvel",
+    "v": 0,
+    "role": "post",
+    "note": {
+     "en": "Mid-credits scene of the finale",
+     "pt": "Cena no meio dos créditos do final",
+     "es": "Escena a mitad de créditos del final"
+    }
+   },
+   {
+    "t": "the-marvels",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": {
+    "en": "Only rumored; not announced by Marvel",
+    "pt": "Apenas boato; não anunciada pela Marvel",
+    "es": "Solo rumor; no anunciada por Marvel"
+   },
+   "source": null
+  },
+  "blurb": {
+   "en": "Air Force pilot Carol Danvers gains cosmic powers and becomes Captain Marvel, one of the universe's strongest heroes.",
+   "pt": "A piloto da Força Aérea Carol Danvers ganha poderes cósmicos e se torna a Capitã Marvel, uma das heroínas mais fortes do universo.",
+   "es": "La piloto de la Fuerza Aérea Carol Danvers obtiene poderes cósmicos y se convierte en la Capitana Marvel, una de las heroínas más poderosas del universo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null.",
+   "Archival voice only, excluded: WandaVision."
+  ]
+ },
+ {
+  "id": "scott-lang",
+  "name": {
+   "en": "Scott Lang",
+   "pt": "Scott Lang",
+   "es": "Scott Lang"
+  },
+  "hero": {
+   "en": "Ant-Man",
+   "pt": "Homem-Formiga",
+   "es": "Ant-Man"
+  },
+  "group": "quantum",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "The Avengers #181",
+   "year": 1979
+  },
+  "versions": [
+   {
+    "actor": "Paul Rudd",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Paul Rudd",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Paul Rudd",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Marvel Zombies version",
+     "pt": "Versão de Marvel Zombies",
+     "es": "Versión de Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "ant-man-and-the-wasp-quantumania",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "A living head in a jar",
+     "pt": "Uma cabeça viva num pote",
+     "es": "Una cabeza viva en un frasco"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 2025 cast livestream",
+    "pt": "Anunciado na transmissão de elenco de março de 2025",
+    "es": "Anunciado en la transmisión del elenco de marzo de 2025"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "Ex-con Scott Lang gets a suit that lets him shrink and grow, becoming Ant-Man to stay close to his daughter Cassie.",
+   "pt": "O ex-presidiário Scott Lang recebe um traje que o faz encolher e crescer e vira o Homem-Formiga para ficar perto da filha, Cassie.",
+   "es": "El exconvicto Scott Lang obtiene un traje que le permite encogerse y crecer, y se convierte en Ant-Man para estar cerca de su hija Cassie."
+  },
+  "sources": [
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": []
+ },
+ {
+  "id": "hope-van-dyne",
+  "name": {
+   "en": "Hope van Dyne",
+   "pt": "Hope van Dyne",
+   "es": "Hope van Dyne"
+  },
+  "hero": {
+   "en": "Wasp",
+   "pt": "Vespa",
+   "es": "Avispa"
+  },
+  "group": "quantum",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "A-Next #7",
+   "year": 1999
+  },
+  "versions": [
+   {
+    "actor": "Evangeline Lilly",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Evangeline Lilly",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Madeleine McGraw",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Young Hope in What If...? season 2",
+     "pt": "Hope criança em What If...? (2ª temp.)",
+     "es": "Hope niña en ¿Qué pasaría si...? (2.ª temp.)"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Season 2",
+     "pt": "Temporada 2",
+     "es": "Temporada 2"
+    }
+   },
+   {
+    "t": "ant-man-and-the-wasp-quantumania",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 3,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Hope van Dyne is Hank Pym and Janet van Dyne's daughter, a sharp strategist who becomes the new Wasp.",
+   "pt": "Hope van Dyne é filha de Hank Pym e Janet van Dyne, uma estrategista brilhante que se torna a nova Vespa.",
+   "es": "Hope van Dyne es hija de Hank Pym y Janet van Dyne, una estratega brillante que se convierte en la nueva Avispa."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Comic debut is MC2's Hope Pym (A-Next #7, 1999), the basis for the MCU character.",
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null."
+  ]
+ },
+ {
+  "id": "hank-pym",
+  "name": {
+   "en": "Hank Pym",
+   "pt": "Hank Pym",
+   "es": "Hank Pym"
+  },
+  "hero": {
+   "en": "Ant-Man",
+   "pt": "Homem-Formiga",
+   "es": "Ant-Man"
+  },
+  "group": "quantum",
+  "teams": [
+   "shield"
+  ],
+  "debut": {
+   "issue": "Tales to Astonish #27",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "Michael Douglas",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Michael Douglas",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "What If...? variants, incl. Yellowjacket",
+     "pt": "Variantes de What If...?, incl. Jaqueta Amarela",
+     "es": "Variantes de ¿Qué pasaría si...?, incl. Yellowjacket"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "1970 scene at Camp Lehigh",
+     "pt": "Cena de 1970 em Camp Lehigh",
+     "es": "Escena de 1970 en Camp Lehigh"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Seasons 1–2",
+     "pt": "Temporadas 1–2",
+     "es": "Temporadas 1–2"
+    }
+   },
+   {
+    "t": "ant-man-and-the-wasp-quantumania",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Scientist Hank Pym invented the shrinking Pym Particles and was the original Ant-Man; he mentors Scott Lang.",
+   "pt": "O cientista Hank Pym inventou as Partículas Pym e foi o Homem-Formiga original; ele é mentor de Scott Lang.",
+   "es": "El científico Hank Pym inventó las Partículas Pym y fue el Ant-Man original; es el mentor de Scott Lang."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "PT 'Jaqueta Amarela' / ES 'Yellowjacket' in a version note not checked against dubs.",
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null."
+  ]
+ },
+ {
+  "id": "janet-van-dyne",
+  "name": {
+   "en": "Janet van Dyne",
+   "pt": "Janet van Dyne",
+   "es": "Janet van Dyne"
+  },
+  "hero": {
+   "en": "Wasp",
+   "pt": "Vespa",
+   "es": "Avispa"
+  },
+  "group": "quantum",
+  "teams": [],
+  "debut": {
+   "issue": "Tales to Astonish #44",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Hayley Lovitt",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Masked, in Ant-Man (2015) only",
+     "pt": "Mascarada, apenas em Homem-Formiga (2015)",
+     "es": "Enmascarada, solo en Ant-Man (2015)"
+    }
+   },
+   {
+    "actor": "Michelle Pfeiffer",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in What If...? and Marvel Zombies; no dialogue",
+     "pt": "Zumbi em What If...? e Marvel Zombies; sem falas",
+     "es": "Zombi en ¿Qué pasaría si...? y Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Masked figure in a flashback",
+     "pt": "Figura mascarada em um flashback",
+     "es": "Figura enmascarada en un flashback"
+    }
+   },
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Season 1, as a zombie",
+     "pt": "Temporada 1, como zumbi",
+     "es": "Temporada 1, como zombi"
+    }
+   },
+   {
+    "t": "ant-man-and-the-wasp-quantumania",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Janet van Dyne is the original Wasp, lost for decades in the Quantum Realm, where she learned more than she first admits.",
+   "pt": "Janet van Dyne é a Vespa original, perdida por décadas no Reino Quântico, onde aprendeu mais do que admite de início.",
+   "es": "Janet van Dyne es la Avispa original, perdida durante décadas en el Reino Cuántico, donde aprendió más de lo que admite al principio."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Hayley Lovitt as masked Janet in Ant-Man (2015) is from established filmography, not re-verified online.",
+   "What If...? S1E5: zombie Janet named in the plot, non-speaking, no credit; actor null."
+  ]
+ },
+ {
+  "id": "cassie-lang",
+  "name": {
+   "en": "Cassie Lang",
+   "pt": "Cassie Lang",
+   "es": "Cassie Lang"
+  },
+  "hero": null,
+  "group": "quantum",
+  "teams": [],
+  "debut": {
+   "issue": "Marvel Premiere #47",
+   "year": 1979
+  },
+  "versions": [
+   {
+    "actor": "Abby Ryder Fortson",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "As a child (2015–2018)",
+     "pt": "Criança (2015–2018)",
+     "es": "De niña (2015–2018)"
+    }
+   },
+   {
+    "actor": "Emma Fuhrmann",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "As a teenager in Endgame",
+     "pt": "Adolescente em Ultimato",
+     "es": "Adolescente en Endgame"
+    }
+   },
+   {
+    "actor": "Kathryn Newton",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "ant-man",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "ant-man-and-the-wasp",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "ant-man-and-the-wasp-quantumania",
+    "v": 2,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Confirmed in April 2026; seen in the final trailer",
+    "pt": "Confirmada em abril de 2026; aparece no trailer final",
+    "es": "Confirmada en abril de 2026; aparece en el tráiler final"
+   },
+   "source": "https://www.thewrap.com/creative-content/movies/kathryn-newton-avengers-doomsday-cast-cassie/"
+  },
+  "blurb": {
+   "en": "Cassie Lang is Scott Lang's daughter, first seen as a child and later as a young activist with her own shrinking suit.",
+   "pt": "Cassie Lang é filha de Scott Lang, vista primeiro criança e depois como jovem ativista com seu próprio traje de encolher.",
+   "es": "Cassie Lang es la hija de Scott Lang, vista primero de niña y luego como joven activista con su propio traje para encogerse."
+  },
+  "sources": [
+   "https://www.slashfilm.com/2325581/avengers-doomsday-final-trailer-breakdown-biggest-reveals/",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://www.thewrap.com/creative-content/movies/kathryn-newton-avengers-doomsday-cast-cassie/",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": []
+ },
+ {
+  "id": "stephen-strange",
+  "name": {
+   "en": "Stephen Strange",
+   "pt": "Stephen Strange",
+   "es": "Stephen Strange"
+  },
+  "hero": {
+   "en": "Doctor Strange",
+   "pt": "Doutor Estranho",
+   "es": "Doctor Strange"
+  },
+  "group": "mystic",
+  "teams": [
+   "masters-of-the-mystic-arts"
+  ],
+  "debut": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Benedict Cumberbatch",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Benedict Cumberbatch",
+    "earth": null,
+    "medium": "live",
+    "note": {
+     "en": "Defender Strange and Sinister Strange, from other universes",
+     "pt": "Strange Defensor e Strange Sinistro, de outros universos",
+     "es": "Strange Defensor y Strange Siniestro, de otros universos"
+    }
+   },
+   {
+    "actor": "Benedict Cumberbatch",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Strange Supreme and other What If...? variants",
+     "pt": "Strange Supremo e outras variantes de What If...?",
+     "es": "Strange Supremo y otras variantes de ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Robin Atkin Downes",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Your Friendly Neighborhood Spider-Man version",
+     "pt": "Versão de Seu Amigão da Vizinhança: Homem-Aranha",
+     "es": "Versión de Tu amigable vecino Spider-Man"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "doctor-strange",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "thor-ragnarok",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1–3",
+     "pt": "Protagoniza um episódio; temporadas 1–3",
+     "es": "Protagoniza un episodio; temporadas 1–3"
+    }
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 1,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 3,
+    "role": "cameo",
+    "note": {
+     "en": "Appears in episode 1",
+     "pt": "Aparece no episódio 1",
+     "es": "Aparece en el episodio 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "reported",
+   "note": {
+    "en": "Reported by the press; not confirmed by Marvel",
+    "pt": "Noticiado pela imprensa; sem confirmação da Marvel",
+    "es": "Reportado por la prensa; sin confirmación de Marvel"
+   },
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  "blurb": {
+   "en": "Arrogant neurosurgeon Stephen Strange turns to the mystic arts after an accident ruins his hands and becomes a protector of reality.",
+   "pt": "Arrogante neurocirurgião, Stephen Strange recorre às artes místicas depois que um acidente arruína suas mãos e se torna um protetor da realidade.",
+   "es": "Arrogante neurocirujano, Stephen Strange recurre a las artes místicas después de que un accidente arruina sus manos y se vuelve protector de la realidad."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": [
+   "PT/ES variant names (Strange Defensor/Sinistro/Supremo; Defensor/Siniestro/Supremo) not checked against dubs.",
+   "What If...? S3 appearance (Strange Supreme, finale) has no S3 voice credit; seasons 1–2 credits confirmed."
+  ]
+ },
+ {
+  "id": "wong",
+  "name": {
+   "en": "Wong",
+   "pt": "Wong",
+   "es": "Wong"
+  },
+  "hero": null,
+  "group": "mystic",
+  "teams": [
+   "masters-of-the-mystic-arts"
+  ],
+  "debut": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Benedict Wong",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Benedict Wong",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "David Chen",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "doctor-strange",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Season 3",
+     "pt": "Temporada 3",
+     "es": "Temporada 3"
+    }
+   },
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "spider-man-no-way-home",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "she-hulk",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Wong is the stern, loyal guardian of Kamar-Taj's library who becomes Sorcerer Supreme.",
+   "pt": "Wong é o severo e leal guardião da biblioteca de Kamar-Taj, que se torna Mago Supremo.",
+   "es": "Wong es el severo y leal guardián de la biblioteca de Kamar-Taj, que se convierte en Hechicero Supremo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "A Wikipedia table row placed David Chen's Wong in Your Friendly Neighborhood Spider-Man; judged a misalignment with What If...? S3 and excluded.",
+   "PT 'Mago Supremo' / ES 'Hechicero Supremo' from memory of the dubs."
+  ]
+ },
+ {
+  "id": "christine-palmer",
+  "name": {
+   "en": "Christine Palmer",
+   "pt": "Christine Palmer",
+   "es": "Christine Palmer"
+  },
+  "hero": null,
+  "group": "mystic",
+  "teams": [],
+  "debut": {
+   "issue": "Night Nurse #1",
+   "year": 1972
+  },
+  "versions": [
+   {
+    "actor": "Rachel McAdams",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Rachel McAdams",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Earth-838 Christine, a scientist",
+     "pt": "Christine da Terra-838, cientista",
+     "es": "Christine de la Tierra-838, científica"
+    }
+   },
+   {
+    "actor": "Rachel McAdams",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "doctor-strange",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Her wedding, at the start",
+     "pt": "O casamento dela, no início",
+     "es": "Su boda, al inicio"
+    }
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Dr. Christine Palmer is an emergency surgeon and Stephen Strange's former colleague and love interest.",
+   "pt": "A Dra. Christine Palmer é cirurgiã de emergência, ex-colega e antigo amor de Stephen Strange.",
+   "es": "La Dra. Christine Palmer es cirujana de urgencias, excolega y antiguo amor de Stephen Strange."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": []
+ },
+ {
+  "id": "karl-mordo",
+  "name": {
+   "en": "Karl Mordo",
+   "pt": "Karl Mordo",
+   "es": "Karl Mordo"
+  },
+  "hero": null,
+  "group": "mystic",
+  "teams": [
+   "masters-of-the-mystic-arts"
+  ],
+  "debut": {
+   "issue": "Strange Tales #111",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Chiwetel Ejiofor",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Chiwetel Ejiofor",
+    "earth": "838",
+    "medium": "live",
+    "note": {
+     "en": "Earth-838 Sorcerer Supreme",
+     "pt": "Mago Supremo da Terra-838",
+     "es": "Hechicero Supremo de la Tierra-838"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "doctor-strange",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "doctor-strange-in-the-multiverse-of-madness",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Karl Mordo is a disciplined sorcerer of Kamar-Taj who trains Stephen Strange but clashes with him over the rules of magic.",
+   "pt": "Karl Mordo é um feiticeiro disciplinado de Kamar-Taj que treina Stephen Strange, mas entra em choque com ele sobre as regras da magia.",
+   "es": "Karl Mordo es un hechicero disciplinado de Kamar-Taj que entrena a Stephen Strange, pero choca con él por las reglas de la magia."
+  },
+  "sources": [],
+  "flags": []
+ },
+ {
+  "id": "the-ancient-one",
+  "name": {
+   "en": "The Ancient One",
+   "pt": "A Anciã",
+   "es": "La Anciana"
+  },
+  "hero": null,
+  "group": "mystic",
+  "teams": [
+   "masters-of-the-mystic-arts"
+  ],
+  "debut": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "versions": [
+   {
+    "actor": "Tilda Swinton",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Tilda Swinton",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "doctor-strange",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "2012 scene with Bruce Banner",
+     "pt": "Cena de 2012 com Bruce Banner",
+     "es": "Escena de 2012 con Bruce Banner"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "The Ancient One is the centuries-old master of Kamar-Taj who teaches Stephen Strange the mystic arts.",
+   "pt": "A Anciã é a mestra centenária de Kamar-Taj que ensina as artes místicas a Stephen Strange.",
+   "es": "La Anciana es la maestra centenaria de Kamar-Taj que enseña las artes místicas a Stephen Strange."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "PT 'A Anciã' / ES 'La Anciana' from memory of the dubs, not re-verified online."
+  ]
+ },
+ {
+  "id": "tchalla",
+  "name": {
+   "en": "T'Challa",
+   "pt": "T'Challa",
+   "es": "T'Challa"
+  },
+  "hero": {
+   "en": "Black Panther",
+   "pt": "Pantera Negra",
+   "es": "Pantera Negra"
+  },
+  "group": "wakanda",
+  "teams": [
+   "avengers"
+  ],
+  "debut": {
+   "issue": "Fantastic Four #52",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": "Chadwick Boseman",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Chadwick Boseman",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "What If...? variants, incl. Star-Lord T'Challa",
+     "pt": "Variantes de What If...?, incl. T'Challa Senhor das Estrelas",
+     "es": "Variantes de ¿Qué pasaría si...?, incl. T'Challa Star-Lord"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Survivor in Marvel Zombies; no dialogue",
+     "pt": "Sobrevivente em Marvel Zombies; sem falas",
+     "es": "Sobreviviente en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; season 1",
+     "pt": "Protagoniza um episódio; temporada 1",
+     "es": "Protagoniza un episodio; temporada 1"
+    }
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "T'Challa is the king of Wakanda and the Black Panther, played by the late Chadwick Boseman.",
+   "pt": "T'Challa é o rei de Wakanda e o Pantera Negra, vivido pelo saudoso Chadwick Boseman.",
+   "es": "T'Challa es el rey de Wakanda y Pantera Negra, interpretado por el fallecido Chadwick Boseman."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eyes_of_Wakanda",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "Wakanda Forever uses archival footage only; excluded.",
+   "Marvel Zombies: non-speaking survivor per Wikipedia; actor null.",
+   "Not in Eyes of Wakanda (its Black Panther is a future queen)."
+  ]
+ },
+ {
+  "id": "shuri",
+  "name": {
+   "en": "Shuri",
+   "pt": "Shuri",
+   "es": "Shuri"
+  },
+  "hero": {
+   "en": "Black Panther",
+   "pt": "Pantera Negra",
+   "es": "Pantera Negra"
+  },
+  "group": "wakanda",
+  "teams": [],
+  "debut": {
+   "issue": "Black Panther vol. 4 #2",
+   "year": 2005
+  },
+  "versions": [
+   {
+    "actor": "Letitia Wright",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Ozioma Akagha",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 2025 cast livestream",
+    "pt": "Anunciado na transmissão de elenco de março de 2025",
+    "es": "Anunciado en la transmisión del elenco de marzo de 2025"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "Shuri is T'Challa's brilliant younger sister, the genius behind Wakanda's technology, who later takes up the mantle of Black Panther.",
+   "pt": "Shuri é a brilhante irmã mais nova de T'Challa, o gênio por trás da tecnologia de Wakanda, que depois assume o manto de Pantera Negra.",
+   "es": "Shuri es la brillante hermana menor de T'Challa, el genio detrás de la tecnología de Wakanda, que luego asume el manto de Pantera Negra."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": []
+ },
+ {
+  "id": "okoye",
+  "name": {
+   "en": "Okoye",
+   "pt": "Okoye",
+   "es": "Okoye"
+  },
+  "hero": null,
+  "group": "wakanda",
+  "teams": [
+   "dora-milaje"
+  ],
+  "debut": {
+   "issue": "Black Panther vol. 3 #1",
+   "year": 1998
+  },
+  "versions": [
+   {
+    "actor": "Danai Gurira",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Danai Gurira",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Kenna Ramsey",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Kenna Ramsey",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Marvel Zombies version",
+     "pt": "Versão de Marvel Zombies",
+     "es": "Versión de Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "cameo",
+    "note": {
+     "en": "Season 3",
+     "pt": "Temporada 3",
+     "es": "Temporada 3"
+    }
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 3,
+    "role": "support",
+    "note": {
+     "en": "As a zombie",
+     "pt": "Como zumbi",
+     "es": "Como zombi"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Okoye is the general of the Dora Milaje, Wakanda's all-female royal guard, and one of its fiercest warriors.",
+   "pt": "Okoye é a general das Dora Milaje, a guarda real feminina de Wakanda, e uma de suas guerreiras mais ferozes.",
+   "es": "Okoye es la general de las Dora Milaje, la guardia real femenina de Wakanda, y una de sus guerreras más feroces."
+  },
+  "sources": [
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  ],
+  "flags": [
+   "A Wikipedia table row placed Kenna Ramsey's Okoye in Your Friendly Neighborhood Spider-Man; judged a misalignment with What If...? S3 and excluded."
+  ]
+ },
+ {
+  "id": "nakia",
+  "name": {
+   "en": "Nakia",
+   "pt": "Nakia",
+   "es": "Nakia"
+  },
+  "hero": null,
+  "group": "wakanda",
+  "teams": [
+   "war-dogs"
+  ],
+  "debut": {
+   "issue": "Black Panther vol. 3 #1",
+   "year": 1998
+  },
+  "versions": [
+   {
+    "actor": "Lupita Nyong'o",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Brittany Adebumola",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Season 3",
+     "pt": "Temporada 3",
+     "es": "Temporada 3"
+    }
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Nakia is a Wakandan spy and T'Challa's great love, who wants Wakanda to help the wider world.",
+   "pt": "Nakia é uma espiã wakandana e o grande amor de T'Challa, que quer que Wakanda ajude o resto do mundo.",
+   "es": "Nakia es una espía wakandiana y el gran amor de T'Challa, que quiere que Wakanda ayude al resto del mundo."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": []
+ },
+ {
+  "id": "ramonda",
+  "name": {
+   "en": "Ramonda",
+   "pt": "Ramonda",
+   "es": "Ramonda"
+  },
+  "hero": null,
+  "group": "wakanda",
+  "teams": [],
+  "debut": {
+   "issue": "Marvel Comics Presents #13",
+   "year": 1989
+  },
+  "versions": [
+   {
+    "actor": "Angela Bassett",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Angela Bassett",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "cameo",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Queen Ramonda is T'Challa and Shuri's mother, a dignified guide for Wakanda through times of loss.",
+   "pt": "A rainha Ramonda é mãe de T'Challa e Shuri, uma guia digna para Wakanda em tempos de perda.",
+   "es": "La reina Ramonda es la madre de T'Challa y Shuri, una guía digna para Wakanda en tiempos de pérdida."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Comic debut (Marvel Comics Presents #13, 1989, 'Panther's Quest') from memory; not re-verified online."
+  ]
+ },
+ {
+  "id": "mbaku",
+  "name": {
+   "en": "M'Baku",
+   "pt": "M'Baku",
+   "es": "M'Baku"
+  },
+  "hero": null,
+  "group": "wakanda",
+  "teams": [
+   "jabari"
+  ],
+  "debut": {
+   "issue": "The Avengers #62",
+   "year": 1969
+  },
+  "versions": [
+   {
+    "actor": "Winston Duke",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "confirmed",
+   "note": {
+    "en": "Announced in the March 2025 cast livestream",
+    "pt": "Anunciado na transmissão de elenco de março de 2025",
+    "es": "Anunciado en la transmisión del elenco de marzo de 2025"
+   },
+   "source": "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production"
+  },
+  "blurb": {
+   "en": "M'Baku is the leader of Wakanda's mountain Jabari tribe, first a rival of T'Challa and later a staunch ally.",
+   "pt": "M'Baku é o líder da tribo Jabari, das montanhas de Wakanda, primeiro rival de T'Challa e depois aliado firme.",
+   "es": "M'Baku es el líder de la tribu jabari, de las montañas de Wakanda, primero rival de T'Challa y luego firme aliado."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://www.marvel.com/articles/movies/marvel-studios-avengers-doomsday-begins-production",
+   "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  ],
+  "flags": []
+ },
+ {
+  "id": "everett-ross",
+  "name": {
+   "en": "Everett Ross",
+   "pt": "Everett Ross",
+   "es": "Everett Ross"
+  },
+  "hero": null,
+  "group": "wakanda",
+  "teams": [
+   "cia"
+  ],
+  "debut": {
+   "issue": "Black Panther vol. 3 #1",
+   "year": 1998
+  },
+  "versions": [
+   {
+    "actor": "Martin Freeman",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "secret-invasion",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "A Skrull impersonating Ross",
+     "pt": "Um skrull se passando por Ross",
+     "es": "Un skrull haciéndose pasar por Ross"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Everett Ross is a CIA agent who starts as a government handler and becomes a trusted friend of Wakanda.",
+   "pt": "Everett Ross é um agente da CIA que começa como representante do governo e se torna um amigo de confiança de Wakanda.",
+   "es": "Everett Ross es un agente de la CIA que empieza como enlace del gobierno y se vuelve un amigo de confianza de Wakanda."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": [
+   "Secret Invasion: Martin Freeman credit confirmed (Wikipedia TV list); the Skrull-impostor detail is from memory."
+  ]
+ },
+ {
+  "id": "killmonger",
+  "name": {
+   "en": "Erik Killmonger",
+   "pt": "Erik Killmonger",
+   "es": "Erik Killmonger"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "Jungle Action #6",
+   "year": 1973
+  },
+  "versions": [
+   {
+    "actor": "Michael B. Jordan",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Michael B. Jordan",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Eyes of Wakanda; non-speaking cameo",
+     "pt": "Olhos de Wakanda; participação sem falas",
+     "es": "Ojos de Wakanda; cameo sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; season 1",
+     "pt": "Protagoniza um episódio; temporada 1",
+     "es": "Protagoniza un episodio; temporada 1"
+    }
+   },
+   {
+    "t": "black-panther-wakanda-forever",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "In Shuri's ancestral-plane vision",
+     "pt": "Na visão de Shuri no plano ancestral",
+     "es": "En la visión de Shuri en el plano ancestral"
+    }
+   },
+   {
+    "t": "eyes-of-wakanda",
+    "v": 2,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Erik 'Killmonger' Stevens is a former U.S. black-ops soldier with Wakandan royal blood who challenges T'Challa for the throne.",
+   "pt": "Erik “Killmonger” Stevens é um ex-soldado de operações secretas dos EUA com sangue real wakandano que desafia T'Challa pelo trono.",
+   "es": "Erik “Killmonger” Stevens es un exsoldado de operaciones encubiertas de EE. UU. con sangre real wakandiana que desafía a T'Challa por el trono."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Eyes_of_Wakanda"
+  ],
+  "flags": [
+   "Eyes of Wakanda: non-speaking cameo per Wikipedia; actor null."
+  ]
+ },
+ {
+  "id": "ulysses-klaue",
+  "name": {
+   "en": "Ulysses Klaue",
+   "pt": "Ulysses Klaue",
+   "es": "Ulysses Klaue"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "Fantastic Four #53",
+   "year": 1966
+  },
+  "versions": [
+   {
+    "actor": "Andy Serkis",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Andy Serkis",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "black-panther",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Ulysses Klaue is a South African arms dealer who smuggles vibranium stolen from Wakanda.",
+   "pt": "Ulysses Klaue é um traficante de armas sul-africano que contrabandeia vibranium roubado de Wakanda.",
+   "es": "Ulysses Klaue es un traficante de armas sudafricano que contrabandea vibranio robado de Wakanda."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)"
+  ],
+  "flags": []
+ },
+ {
+  "id": "red-skull",
+  "name": {
+   "en": "Johann Schmidt",
+   "pt": "Johann Schmidt",
+   "es": "Johann Schmidt"
+  },
+  "hero": {
+   "en": "Red Skull",
+   "pt": "Caveira Vermelha",
+   "es": "Cráneo Rojo"
+  },
+  "group": "villain",
+  "teams": [
+   "hydra"
+  ],
+  "debut": {
+   "issue": "Captain America Comics #1",
+   "year": 1941
+  },
+  "versions": [
+   {
+    "actor": "Hugo Weaving",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Ross Marquand",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "The Stonekeeper on Vormir",
+     "pt": "O guardião da Joia em Vormir",
+     "es": "El guardián de la Gema en Vormir"
+    }
+   },
+   {
+    "actor": "Ross Marquand",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-the-first-avenger",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Johann Schmidt, the Red Skull, is the HYDRA leader who fights Captain America in World War II and seeks the Tesseract's power.",
+   "pt": "Johann Schmidt, o Caveira Vermelha, é o líder da HIDRA que enfrenta o Capitão América na Segunda Guerra e busca o poder do Tesseract.",
+   "es": "Johann Schmidt, Cráneo Rojo, es el líder de HYDRA que enfrenta al Capitán América en la Segunda Guerra Mundial y busca el poder del Teseracto."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame"
+  ],
+  "flags": [
+   "Comic debut: Captain America Comics #1 (1941) is the Red Skull identity (an impostor); Johann Schmidt himself is usually dated to issue #7 (1941). Not re-verified."
+  ]
+ },
+ {
+  "id": "thaddeus-ross",
+  "name": {
+   "en": "Thaddeus Ross",
+   "pt": "Thaddeus Ross",
+   "es": "Thaddeus Ross"
+  },
+  "hero": {
+   "en": "Red Hulk",
+   "pt": "Hulk Vermelho",
+   "es": "Hulk Rojo"
+  },
+  "group": "villain",
+  "teams": [
+   "us-army",
+   "us-government"
+  ],
+  "debut": {
+   "issue": "The Incredible Hulk #1",
+   "year": 1962
+  },
+  "versions": [
+   {
+    "actor": "William Hurt",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "2008–2021",
+     "pt": "2008–2021",
+     "es": "2008–2021"
+    }
+   },
+   {
+    "actor": "Harrison Ford",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "From 2025, after William Hurt's death",
+     "pt": "A partir de 2025, após a morte de William Hurt",
+     "es": "Desde 2025, tras la muerte de William Hurt"
+    }
+   },
+   {
+    "actor": "Mike McGill",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   },
+   {
+    "actor": "Travis Willingham",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Your Friendly Neighborhood Spider-Man version",
+     "pt": "Versão de Seu Amigão da Vizinhança: Homem-Aranha",
+     "es": "Versión de Tu amigable vecino Spider-Man"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-incredible-hulk",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "avengers-infinity-war",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "avengers-endgame",
+    "v": 0,
+    "role": "cameo",
+    "note": null
+   },
+   {
+    "t": "black-widow",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 2,
+    "role": "support",
+    "note": {
+     "en": "Season 1",
+     "pt": "Temporada 1",
+     "es": "Temporada 1"
+    }
+   },
+   {
+    "t": "your-friendly-neighborhood-spider-man",
+    "v": 3,
+    "role": "cameo",
+    "note": {
+     "en": "Calls in Iron Man against Otto Octavius",
+     "pt": "Chama o Homem de Ferro contra Otto Octavius",
+     "es": "Llama a Iron Man contra Otto Octavius"
+    }
+   },
+   {
+    "t": "captain-america-brave-new-world",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Thaddeus 'Thunderbolt' Ross is the general who hunts Bruce Banner, later U.S. Secretary of State and President.",
+   "pt": "Thaddeus “Thunderbolt” Ross é o general que caça Bruce Banner e depois se torna secretário de Estado e presidente dos EUA.",
+   "es": "Thaddeus “Thunderbolt” Ross es el general que persigue a Bruce Banner y luego se convierte en secretario de Estado y presidente de EE. UU."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thaddeus_Ross_(Marvel_Cinematic_Universe)",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Avengers:_Endgame",
+   "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+   "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
+  ],
+  "flags": [
+   "Group 'villain' is an approximation: Ross is mostly an antagonist, not a pure villain.",
+   "Thunderbolts*: Ross only referenced; excluded."
+  ]
+ },
+ {
+  "id": "abomination",
+  "name": {
+   "en": "Emil Blonsky",
+   "pt": "Emil Blonsky",
+   "es": "Emil Blonsky"
+  },
+  "hero": {
+   "en": "Abomination",
+   "pt": "Abominável",
+   "es": "Abominación"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "Tales to Astonish #90",
+   "year": 1967
+  },
+  "versions": [
+   {
+    "actor": "Tim Roth",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": null,
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Zombie in Marvel Zombies; no dialogue",
+     "pt": "Zumbi em Marvel Zombies; sem falas",
+     "es": "Zombi en Marvel Zombies; sin diálogos"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "the-incredible-hulk",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "shang-chi",
+    "v": 0,
+    "role": "cameo",
+    "note": {
+     "en": "Fights Wong in an underground arena",
+     "pt": "Luta com Wong numa arena clandestina",
+     "es": "Pelea con Wong en una arena clandestina"
+    }
+   },
+   {
+    "t": "she-hulk",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "cameo",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Emil Blonsky is a soldier whose hunger for power turns him into the monstrous Abomination, Hulk's rival.",
+   "pt": "Emil Blonsky é um soldado cuja sede de poder o transforma no monstruoso Abominável, rival do Hulk.",
+   "es": "Emil Blonsky es un soldado cuya sed de poder lo convierte en la monstruosa Abominación, rival de Hulk."
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits"
+  ],
+  "flags": [
+   "PT 'Abominável' / ES 'Abominación' from memory of the dubs.",
+   "Marvel Zombies: non-speaking zombie per Wikipedia; actor null."
+  ]
+ },
+ {
+  "id": "ultron",
+  "name": {
+   "en": "Ultron",
+   "pt": "Ultron",
+   "es": "Ultrón"
+  },
+  "hero": null,
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "The Avengers #54",
+   "year": 1968
+  },
+  "versions": [
+   {
+    "actor": "James Spader",
+    "earth": "616",
+    "medium": "live",
+    "note": {
+     "en": "Motion capture and voice",
+     "pt": "Captura de movimento e voz",
+     "es": "Captura de movimiento y voz"
+    }
+   },
+   {
+    "actor": "Ross Marquand",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Animated variants in What If...?",
+     "pt": "Variantes animadas em What If...?",
+     "es": "Variantes animadas en ¿Qué pasaría si...?"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "avengers-age-of-ultron",
+    "v": 0,
+    "role": "lead",
+    "note": null
+   },
+   {
+    "t": "what-if",
+    "v": 1,
+    "role": "lead",
+    "note": {
+     "en": "Leads an episode; seasons 1 and 3",
+     "pt": "Protagoniza um episódio; temporadas 1 e 3",
+     "es": "Protagoniza un episodio; temporadas 1 y 3"
+    }
+   },
+   {
+    "t": "visionquest",
+    "v": 0,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Ultron is an artificial intelligence built by Tony Stark and Bruce Banner to protect Earth, which decides humanity is the threat.",
+   "pt": "Ultron é uma inteligência artificial criada por Tony Stark e Bruce Banner para proteger a Terra, que conclui que a ameaça é a humanidade.",
+   "es": "Ultrón es una inteligencia artificial creada por Tony Stark y Bruce Banner para proteger la Tierra, que decide que la amenaza es la humanidad."
+  },
+  "sources": [
+   "https://www.slashfilm.com/2313195/visionquest-avengers-doomsday-post-credits-scene-scarlet-witch/",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/VisionQuest"
+  ],
+  "flags": [
+   "A Wikipedia table row placed Ross Marquand's Ultron in Your Friendly Neighborhood Spider-Man; judged a misalignment with What If...? S3 and excluded.",
+   "Archival only, excluded: WandaVision."
+  ]
+ },
+ {
+  "id": "helmut-zemo",
+  "name": {
+   "en": "Helmut Zemo",
+   "pt": "Helmut Zemo",
+   "es": "Helmut Zemo"
+  },
+  "hero": {
+   "en": "Baron Zemo",
+   "pt": "Barão Zemo",
+   "es": "Barón Zemo"
+  },
+  "group": "villain",
+  "teams": [],
+  "debut": {
+   "issue": "Captain America #168",
+   "year": 1973
+  },
+  "versions": [
+   {
+    "actor": "Daniel Brühl",
+    "earth": "616",
+    "medium": "live",
+    "note": null
+   },
+   {
+    "actor": "Rama Vallury",
+    "earth": null,
+    "medium": "voice",
+    "note": {
+     "en": "Marvel Zombies version",
+     "pt": "Versão de Marvel Zombies",
+     "es": "Versión de Marvel Zombies"
+    }
+   }
+  ],
+  "apps": [
+   {
+    "t": "captain-america-civil-war",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "the-falcon-and-the-winter-soldier",
+    "v": 0,
+    "role": "support",
+    "note": null
+   },
+   {
+    "t": "marvel-zombies",
+    "v": 1,
+    "role": "support",
+    "note": null
+   }
+  ],
+  "doomsday": {
+   "status": "none",
+   "note": null,
+   "source": null
+  },
+  "blurb": {
+   "en": "Helmut Zemo is a Sokovian colonel and baron who seeks revenge on the Avengers by tearing them apart from within.",
+   "pt": "Helmut Zemo é um coronel e barão sokoviano que busca vingança contra os Vingadores dividindo-os por dentro.",
+   "es": "Helmut Zemo es un coronel y barón sokoviano que busca vengarse de los Vengadores dividiéndolos desde dentro."
+  },
+  "sources": [
+   "https://marvelcinematicuniverse.fandom.com/wiki/Marvel_Zombies/Credits",
+   "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_actors_(Marvel_Studios)",
+   "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)"
+  ],
+  "flags": []
+ }
+]
